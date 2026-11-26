@@ -1,0 +1,961 @@
+{
+  "checked": "18 November 2026",
+  "groups": [
+    {
+      "title": "Municipalities & agriculture",
+      "open": true
+    },
+    {
+      "title": "Grid & generation",
+      "open": true
+    },
+    {
+      "title": "Water, conservation & terrain",
+      "open": false
+    },
+    {
+      "title": "Access & jurisdiction",
+      "open": false
+    }
+  ],
+  "basemap": {
+    "id": "basemap",
+    "title": "Canada Basemap Transportation",
+    "type": "tile",
+    "publisher": "Natural Resources Canada",
+    "source": "https://open.canada.ca/data/en/dataset/296de17c-001c-4435-8f9a-f5acab632e85",
+    "note": "Transportation, place names, general land and water context. Geometry and English text are supplied as separate public tile services.",
+    "license": "Open Government Licence – Canada",
+    "credit": "Natural Resources Canada",
+    "maxNativeZoom": 17,
+    "endpoint": "https://maps-cartes.services.geo.ca/server2_serveur2/rest/services/BaseMaps/CBMT_CBCT_GEOM_3857/MapServer",
+    "template": "https://maps-cartes.services.geo.ca/server2_serveur2/rest/services/BaseMaps/CBMT_CBCT_GEOM_3857/MapServer/tile/{z}/{y}/{x}",
+    "labelTemplate": "https://maps-cartes.services.geo.ca/server2_serveur2/rest/services/BaseMaps/CBMT_TXT_3857/MapServer/tile/{z}/{y}/{x}",
+    "sample": [
+      -80.68,
+      43.65,
+      9
+    ]
+  },
+  "layers": [
+    {
+      "id": "municipal",
+      "title": "Lower- & single-tier municipalities",
+      "type": "geojson",
+      "publisher": "Geospatial Ontario",
+      "source": "https://data.ontario.ca/en/dataset/lower-tier-and-single-tier-municipal-boundaries",
+      "note": "Land and island portions of Ontario’s lower- and single-tier municipalities. Red marks direct matches in Wind Concerns Ontario’s September 2025 published list. Blue means no direct listing matched. Upper-tier listings appear separately in hover and click details. Confirm current council resolutions and project-specific support with the municipality.",
+      "group": "Municipalities & agriculture",
+      "pane": "planning-municipal",
+      "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open03/MapServer/14",
+      "license": "Open Government Licence – Ontario",
+      "credit": "Geospatial Ontario",
+      "hostList": "data/public_sources/wco-september-2025.json",
+      "relatedSources": [
+        {
+          "title": "Wind-host source list (September 2025)",
+          "url": "https://www.windconcernsontario.ca/wp-content/uploads/2025/09/Unwilling-Hosts-September-2025.pdf"
+        },
+        {
+          "title": "Project-specific council support",
+          "url": "https://www.ontario.ca/page/schedule-order-council-15532024"
+        }
+      ],
+      "file": "data/snapshots/ontario-municipalities-land.geojson",
+      "fields": {
+        "MUNICIPAL_NAME": "Municipality",
+        "UPPER_TIER_MUNICIPALITY": "Upper tier",
+        "WCO_LISTING": "Wind-host listing",
+        "WCO_UPPER_TIER": "Upper-tier listing"
+      },
+      "context": {
+        "key": "WCO_CATEGORY",
+        "legendTitle": "Municipal wind-host listing",
+        "legendNote": "Wind Concerns Ontario · September 2025 · Project support is site-specific.",
+        "categories": {
+          "listed": {
+            "label": "Listed unwilling",
+            "color": "#ff0000",
+            "stroke": "#8b0000",
+            "opacity": 0.4
+          },
+          "not_listed": {
+            "label": "No direct listing",
+            "color": "#4287f5",
+            "stroke": "#2b6cc4",
+            "opacity": 0.5
+          }
+        }
+      },
+      "legend": [
+        {
+          "label": "Listed unwilling",
+          "color": "#ff0000"
+        },
+        {
+          "label": "No direct listing",
+          "color": "#4287f5"
+        }
+      ],
+      "check": "526 public land and island features representing 414 municipalities. The public list yielded 148 direct and nine upper-tier matches."
+    },
+    {
+      "id": "agricultural_land_base",
+      "title": "Prime agriculture, candidate & specialty crop areas",
+      "publisher": "Ontario Ministry of Agriculture, Food and Agribusiness",
+      "credit": "OMAFA",
+      "license": "Open Government Licence – Ontario",
+      "vintage": "2018",
+      "source": "https://www.arcgis.com/home/item.html?id=dcd2ec8a0da34f3fae280103a46b6a63",
+      "endpoint": "https://ws.gisetl.lrc.gov.on.ca/fmedatadownload/Packages/AgriculturalLandBaseGGH.zip",
+      "note": "Greater Golden Horseshoe Agricultural Land Base published in 2018. This layer covers the published map footprint. Check current designations in municipal official plans and applicable provincial plans. The separate Greenbelt specialty crop layer gives the named areas.",
+      "relatedSources": [
+        {
+          "title": "Current Ontario prime agricultural area guidance",
+          "url": "https://www.ontario.ca/page/prime-agricultural-areas"
+        }
+      ],
+      "type": "geojson",
+      "group": "Municipalities & agriculture",
+      "pane": "planning-agriculture",
+      "file": "data/snapshots/agricultural-land-base-ggh-2018.geojson",
+      "fields": {
+        "LAND_TYPE": "Land designation",
+        "MAPPED_AREA_HA": "Source area (ha)"
+      },
+      "context": {
+        "key": "LAND_TYPE",
+        "legendTitle": "Agricultural Land Base",
+        "legendNote": "Greater Golden Horseshoe · 2018 mapping",
+        "categories": {
+          "Prime Agricultural Area": {
+            "label": "Prime agricultural area",
+            "color": "#734c00",
+            "stroke": "#674500",
+            "opacity": 0.72
+          },
+          "Candidate Area": {
+            "label": "Candidate area",
+            "color": "#d7d79e",
+            "stroke": "#9b9b55",
+            "opacity": 0.76
+          },
+          "Specialty Crop Area": {
+            "label": "Specialty crop area",
+            "color": "#ff00ff",
+            "stroke": "#9e009e",
+            "opacity": 0.7
+          }
+        }
+      },
+      "legend": [
+        {
+          "label": "Prime agricultural area",
+          "color": "#734c00"
+        },
+        {
+          "label": "Candidate area",
+          "color": "#d7d79e"
+        },
+        {
+          "label": "Specialty crop area",
+          "color": "#ff00ff"
+        }
+      ],
+      "check": "Official public download was authenticated by its checksum. Includes 2,776 mapped polygons."
+    },
+    {
+      "id": "specialty_crops",
+      "title": "Greenbelt specialty crop areas",
+      "type": "geojson",
+      "publisher": "Geospatial Ontario",
+      "source": "https://data.ontario.ca/en/dataset/greenbelt-specialty-crop-areas",
+      "note": "Mapped specialty crop areas in the Greenbelt. Confirm current prime agricultural and specialty crop designations in the applicable municipal official plan.",
+      "group": "Municipalities & agriculture",
+      "pane": "planning-agriculture",
+      "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open06/MapServer/19",
+      "license": "Open Government Licence – Ontario",
+      "credit": "Geospatial Ontario",
+      "file": "data/snapshots/greenbelt-specialty-crops.geojson",
+      "fields": {
+        "CROP_LAND_DESIGNATION": "Specialty crop area"
+      },
+      "context": {
+        "key": "CROP_LAND_DESIGNATION",
+        "legendTitle": "Greenbelt specialty crops",
+        "legendNote": "",
+        "categories": {
+          "Holland Marsh": {
+            "label": "Holland Marsh",
+            "color": "#009e73",
+            "stroke": "#006b50",
+            "opacity": 0.65
+          },
+          "Niagara Peninsula Tender Fruit and Grape Area": {
+            "label": "Niagara tender fruit & grape area",
+            "color": "#cc79a7",
+            "stroke": "#8e4577",
+            "opacity": 0.65
+          },
+          "default": {
+            "label": "Other / unspecified",
+            "color": "#7f8c8d",
+            "stroke": "#64748b",
+            "opacity": 0.45
+          }
+        }
+      },
+      "legend": [
+        {
+          "value": "Holland Marsh",
+          "label": "Holland Marsh",
+          "color": "#009e73"
+        },
+        {
+          "value": "Niagara Peninsula Tender Fruit and Grape Area",
+          "label": "Niagara tender fruit & grape area",
+          "color": "#cc79a7"
+        }
+      ],
+      "check": "Four public polygons representing two named specialty crop areas.",
+      "classField": "CROP_LAND_DESIGNATION"
+    },
+    {
+      "id": "soil_cli",
+      "title": "Agricultural soil capability",
+      "type": "arcgis",
+      "publisher": "Ontario AgMaps / OMAFA",
+      "source": "https://data.ontario.ca/en/dataset/soil-survey",
+      "note": "Canada Land Inventory agricultural capability classes 1–7 where soils are mapped. Official-plan designations and agricultural impacts require separate confirmation.",
+      "group": "Municipalities & agriculture",
+      "pane": "screen",
+      "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis4/rest/services/AIA/AIA_Map/MapServer/29",
+      "service": "https://ws.lioservices.lrc.gov.on.ca/arcgis4/rest/services/AIA/AIA_Map/MapServer",
+      "license": "Open Government Licence – Ontario",
+      "credit": "Ontario AgMaps / OMAFA",
+      "sublayers": [
+        29
+      ],
+      "minZoom": 13,
+      "short": "Canada Land Inventory classes",
+      "sample": [
+        -80.5,
+        43.46,
+        -80.46,
+        43.49
+      ]
+    },
+    {
+      "id": "crop_cover",
+      "title": "Crop & land cover",
+      "type": "imageServer",
+      "publisher": "Agriculture and Agri-Food Canada",
+      "source": "https://open.canada.ca/data/en/dataset/89073037-d2fc-4a6d-9ce9-f0b1bcb48745",
+      "note": "Satellite-derived 2025 crop and land-cover classes. This display uses the publisher’s simplified crop groups. Check agricultural designation and actual land use separately.",
+      "group": "Municipalities & agriculture",
+      "pane": "screen",
+      "endpoint": "https://agriculture.canada.ca/imagery-images/rest/services/annual_crop_inventory/2025/ImageServer",
+      "service": "https://agriculture.canada.ca/imagery-images/rest/services/annual_crop_inventory/2025/ImageServer",
+      "license": "Open Government Licence – Canada",
+      "credit": "Agriculture and Agri-Food Canada",
+      "renderingRule": {
+        "rasterFunction": "annual_crop_inventory_simplified"
+      },
+      "minZoom": 8,
+      "opacity": 0.66,
+      "vintage": "2025 growing season",
+      "scale": "30 m source pixels",
+      "sample": [
+        -81.0,
+        43.4,
+        -80.4,
+        43.9
+      ]
+    },
+    {
+      "id": "wind",
+      "title": "Wind speed at 100 m",
+      "type": "raster",
+      "publisher": "DTU Wind and Energy Systems / World Bank",
+      "source": "https://globalwindatlas.info/en/download/gis-files",
+      "note": "Modelled wind speed above ground, using 2008–2017 climatology. The Ontario display is resampled and clipped. Turbine selection, hub height, wakes, losses and a yield model are needed to estimate capacity factor.",
+      "endpoint": "https://globalwindatlas.info/api/gis/country/CAN/wind-speed/100",
+      "credit": "Global Wind Atlas 4.0",
+      "license": "CC BY 4.0 · Global Wind Atlas 4.0",
+      "vintage": "2008–2017",
+      "scale": "Approx. 250 m source grid",
+      "pane": "resource",
+      "resource": "wind",
+      "short": "Mean wind speed at 100 m above ground",
+      "file": "data/snapshots/ontario-wind-100m.png",
+      "metadata": "data/provenance/ontario-wind-100m.json",
+      "legendTitle": "Mean wind speed · 100 m",
+      "ramp": {
+        "colors": [
+          "#182c4e",
+          "#204875",
+          "#28699a",
+          "#2a8fa9",
+          "#4bb1a4",
+          "#a4d185",
+          "#ffe47b"
+        ],
+        "min": "4 m/s",
+        "max": "10 m/s"
+      },
+      "check": "Verified the public GeoTIFF download, 100 m data and Ontario coverage using the publisher’s file.",
+      "inspectionFile": "data/snapshots/ontario-wind-100m-values.png"
+    },
+    {
+      "id": "solar",
+      "title": "Solar irradiation",
+      "type": "raster",
+      "publisher": "Natural Resources Canada",
+      "source": "https://open.canada.ca/data/en/dataset/1ab9f334-1e24-468b-bdc5-c086b3c19c8a",
+      "note": "Daily-average global horizontal insolation (GHI) on a horizontal surface, averaged over the year. The display is clipped to Ontario. PV yield requires local irradiance, temperature, panel orientation, layout and equipment losses.",
+      "endpoint": "https://ftp.maps.canada.ca/pub/nrcan_rncan/Solar-energy_Energie-solaire/average%20daily%20insolation/GeoTIFFs/NRCan_Canada_Daily-Average_Insolation_1998-2022_H+00_S+00.tif.aux.zip",
+      "credit": "Natural Resources Canada",
+      "license": "Open Government Licence – Canada",
+      "vintage": "1998–2022",
+      "scale": "0.1° source grid · approximately 10 km",
+      "pane": "resource",
+      "resource": "solar",
+      "short": "Annual mean of daily GHI, kWh/m²/day",
+      "file": "data/snapshots/ontario-solar-ghi.png",
+      "metadata": "data/provenance/ontario-solar-ghi.json",
+      "legendTitle": "Solar GHI · annual mean",
+      "ramp": {
+        "colors": [
+          "#451d56",
+          "#6f2469",
+          "#9d336e",
+          "#c74760",
+          "#e86f44",
+          "#f8a346",
+          "#ffe180"
+        ],
+        "min": "2.6",
+        "max": "3.8 kWh/m²/day"
+      },
+      "check": "Verified the public GeoTIFF download, annual band, units and Ontario coverage.",
+      "inspectionFile": "data/snapshots/ontario-solar-ghi-values.png"
+    },
+    {
+      "id": "hydro_lines",
+      "title": "Mapped power lines",
+      "type": "geojson",
+      "publisher": "Geospatial Ontario",
+      "source": "https://open.canada.ca/data/en/dataset/f8e9fedb-a014-402a-ae16-679fa2c4f92a",
+      "note": "Ontario Utility Line categories Hydro Line and Submerged Hydro Line. Published line geography has no verified voltage or capacity fields. Use the public LT2 guidance and a connection study for feasibility.",
+      "group": "Grid & generation",
+      "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open05/MapServer/11",
+      "license": "Open Government Licence – Ontario",
+      "credit": "Geospatial Ontario",
+      "file": "data/snapshots/hydro_lines.geojson",
+      "pane": "grid",
+      "style": {
+        "color": "#674381",
+        "weight": 1.45,
+        "opacity": 0.85
+      },
+      "check": "2,019 public records retrieved and checked on 18 November 2026.",
+      "legend": [
+        {
+          "shape": "line",
+          "value": "Hydro Line",
+          "label": "Hydro line",
+          "color": "#674381"
+        },
+        {
+          "shape": "line",
+          "value": "Submerged Hydro Line",
+          "label": "Submerged hydro line",
+          "color": "#0072b2",
+          "dashArray": "4 4"
+        }
+      ],
+      "default": true,
+      "fields": {
+        "type": "Class",
+        "source_id": "Ontario feature ID",
+        "location_accuracy": "Recorded location accuracy"
+      },
+      "classField": "type",
+      "legendTitle": "Mapped power lines · Published type"
+    },
+    {
+      "id": "hydro_sites",
+      "title": "Mapped electrical stations",
+      "type": "geojson",
+      "publisher": "Geospatial Ontario",
+      "source": "https://data.ontario.ca/en/dataset/utility-site",
+      "note": "Locations classified as Hydro Station in the provincial Utility Site inventory. Station identity, operating status, voltage and connection feasibility require verification.",
+      "group": "Grid & generation",
+      "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open05/MapServer/10",
+      "license": "Open Government Licence – Ontario",
+      "credit": "Geospatial Ontario",
+      "file": "data/snapshots/hydro_sites.geojson",
+      "pane": "grid",
+      "style": {
+        "radius": 4.5,
+        "color": "#fff",
+        "weight": 0.8,
+        "fillColor": "#3d2060",
+        "fillOpacity": 0.91
+      },
+      "check": "395 public records retrieved and checked on 18 November 2026.",
+      "legend": [
+        {
+          "shape": "square",
+          "color": "#3d2060"
+        }
+      ],
+      "minZoom": 7,
+      "short": "Station locations",
+      "fields": {
+        "type": "Class",
+        "source_description": "Recorded location",
+        "source_id": "Ontario feature ID"
+      }
+    },
+    {
+      "id": "clean_generation",
+      "title": "Clean power stations",
+      "type": "geojson",
+      "publisher": "Natural Resources Canada",
+      "source": "https://open.canada.ca/data/en/dataset/65d3db23-b83c-4f49-ab93-65c59ee0e6aa",
+      "note": "Historical inventory of wind, solar, hydro, biomass and nuclear stations. Capacity is the nameplate value recorded in the historical inventory. Check current status and coverage separately.",
+      "group": "Grid & generation",
+      "endpoint": "https://geoappext.nrcan.gc.ca/arcgis/rest/services/Energy/clean_energy_generating_stations_fgp/MapServer/0",
+      "license": "Open Government Licence – Canada",
+      "credit": "Natural Resources Canada",
+      "file": "data/snapshots/clean_generation.geojson",
+      "pane": "grid",
+      "style": {
+        "radius": 5.5,
+        "color": "#fff",
+        "weight": 0.75,
+        "fillColor": "#0d8274",
+        "fillOpacity": 0.87
+      },
+      "check": "458 public records retrieved and checked on 18 November 2026.",
+      "legend": [
+        {
+          "shape": "diamond",
+          "value": "Hydro / hydroélectriques",
+          "label": "Hydro",
+          "color": "#0072b2"
+        },
+        {
+          "shape": "diamond",
+          "value": "Solar / énergie solaire",
+          "label": "Solar",
+          "color": "#e69f00"
+        },
+        {
+          "shape": "diamond",
+          "value": "Wind / éolienne",
+          "label": "Wind",
+          "color": "#009e73"
+        },
+        {
+          "shape": "diamond",
+          "value": "Biomass / biomasse",
+          "label": "Biomass",
+          "color": "#8c5a2b"
+        },
+        {
+          "shape": "diamond",
+          "value": "Nuclear / nucléaire",
+          "label": "Nuclear",
+          "color": "#7a5195"
+        }
+      ],
+      "minZoom": 7,
+      "vintage": "2016–2019 mapping inventory",
+      "short": "Historical inventory",
+      "fields": {
+        "name": "Station",
+        "operator": "Recorded operator",
+        "type": "Technology",
+        "published_capacity_mw": "Recorded MW",
+        "commission_date": "Recorded commissioning"
+      },
+      "classField": "type",
+      "legendTitle": "Clean power stations · Technology",
+      "legendNote": "Historical inventory · Counts are station records."
+    },
+    {
+      "id": "wind_turbines",
+      "title": "Existing wind turbine inventory",
+      "type": "geojson",
+      "publisher": "Natural Resources Canada",
+      "source": "https://open.canada.ca/data/en/dataset/79fdad93-9025-49ad-ba16-c26d718cc070",
+      "note": "Ontario turbine inventory records and nameplate attributes. IEC colours use exact model matches to public manufacturer specifications. Unresolved model variants are unverified. These matches describe published models. Each installation's certification and operating status require confirmation.",
+      "group": "Grid & generation",
+      "endpoint": "https://maps-cartes.services.geo.ca/server_serveur/rest/services/NRCan/wind_turbine_database2_en/MapServer/7",
+      "license": "Open Government Licence – Canada",
+      "credit": "Natural Resources Canada",
+      "file": "data/snapshots/wind_turbines.geojson",
+      "iecClasses": "data/public_sources/turbine-iec-classes.json",
+      "classField": "iec_class",
+      "legendTitle": "Wind turbines · IEC model class",
+      "legendNote": "Model specification matches · Click a turbine for its rating source.",
+      "pane": "grid",
+      "style": {
+        "radius": 4,
+        "color": "#185576",
+        "weight": 0.7,
+        "fillColor": "#52b1c7",
+        "fillOpacity": 0.85
+      },
+      "check": "2,712 public records retrieved and checked on 18 November 2026.",
+      "legend": [
+        {
+          "shape": "triangle",
+          "color": "#d55e00",
+          "label": "Class I",
+          "value": "I"
+        },
+        {
+          "shape": "triangle",
+          "color": "#0072b2",
+          "label": "Class II",
+          "value": "II"
+        },
+        {
+          "shape": "triangle",
+          "color": "#009e73",
+          "label": "Class III",
+          "value": "III"
+        },
+        {
+          "shape": "triangle",
+          "color": "#7a5195",
+          "label": "Class S",
+          "value": "S"
+        },
+        {
+          "shape": "triangle",
+          "color": "#7f8c8d",
+          "label": "Unverified",
+          "value": "Unverified"
+        }
+      ],
+      "minZoom": 9,
+      "fields": {
+        "name": "Project",
+        "turbine": "Turbine",
+        "model": "Model",
+        "iec_class": "IEC class",
+        "iec_designation": "Published designation",
+        "iec_basis": "Class basis",
+        "rated_capacity_kw": "Rated kW",
+        "hub_height_m": "Hub height (m)",
+        "commissioning": "Commissioning"
+      }
+    },
+    {
+      "id": "protected",
+      "title": "Protected & conserved areas",
+      "type": "arcgis",
+      "publisher": "Environment and Climate Change Canada",
+      "source": "https://open.canada.ca/data/en/dataset/6c343726-1e92-451a-876a-76e17d398a1c",
+      "note": "Canadian Protected and Conserved Areas Database includes reported protected areas and other effective area-based conservation measures. Confirm site-specific boundaries, managers and rules.",
+      "group": "Water, conservation & terrain",
+      "pane": "screen",
+      "endpoint": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/CWS_SCF/CPCAD/MapServer/0",
+      "service": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/CWS_SCF/CPCAD/MapServer",
+      "license": "Open Government Licence – Canada",
+      "credit": "Environment and Climate Change Canada",
+      "sublayers": [
+        0
+      ],
+      "minZoom": 6,
+      "sample": [
+        -81.9,
+        42.0,
+        -78.4,
+        45.0
+      ]
+    },
+    {
+      "id": "wetlands",
+      "title": "Mapped wetlands",
+      "type": "arcgis",
+      "publisher": "Geospatial Ontario",
+      "source": "https://data.ontario.ca/en/dataset/wetlands",
+      "note": "Mapped evaluated and unevaluated wetlands, with significance where available. Confirm local coverage, status and delineation. Apply any regulatory buffers using verified geometry.",
+      "group": "Water, conservation & terrain",
+      "pane": "screen",
+      "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer/15",
+      "service": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer",
+      "license": "Open Government Licence – Ontario",
+      "credit": "Geospatial Ontario",
+      "sublayers": [
+        15
+      ],
+      "minZoom": 9,
+      "sample": [
+        -81.0,
+        43.4,
+        -80.4,
+        43.9
+      ]
+    },
+    {
+      "id": "water",
+      "title": "Waterbodies",
+      "type": "arcgis",
+      "publisher": "Geospatial Ontario",
+      "source": "https://data.ontario.ca/en/dataset/ontario-hydro-network-waterbody",
+      "note": "Ontario Hydro Network waterbody polygons. Confirm shoreline and feature detail at the project scale.",
+      "group": "Water, conservation & terrain",
+      "pane": "screen",
+      "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer/25",
+      "service": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer",
+      "license": "Open Government Licence – Ontario",
+      "credit": "Geospatial Ontario",
+      "sublayers": [
+        25
+      ],
+      "minZoom": 9,
+      "sample": [
+        -81.0,
+        43.4,
+        -80.4,
+        43.9
+      ]
+    },
+    {
+      "id": "streams",
+      "title": "Watercourses",
+      "type": "arcgis",
+      "publisher": "Geospatial Ontario",
+      "source": "https://data.ontario.ca/en/dataset/ontario-hydro-network-watercourse",
+      "note": "Ontario Hydro Network stream and river lines. Field-check waterways and confirm project-specific setbacks and crossings.",
+      "group": "Water, conservation & terrain",
+      "pane": "screen",
+      "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer/26",
+      "service": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer",
+      "license": "Open Government Licence – Ontario",
+      "credit": "Geospatial Ontario",
+      "sublayers": [
+        26
+      ],
+      "minZoom": 10,
+      "sample": [
+        -81.0,
+        43.4,
+        -80.4,
+        43.9
+      ]
+    },
+    {
+      "id": "ansi",
+      "title": "Areas of natural & scientific interest",
+      "type": "arcgis",
+      "publisher": "Geospatial Ontario",
+      "source": "https://data.ontario.ca/en/dataset/areas-of-natural-and-scientific-interest",
+      "note": "Designated or identified ANSI values where mapped. Check significance, local policy, site surveys and habitat records.",
+      "group": "Water, conservation & terrain",
+      "pane": "screen",
+      "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open05/MapServer/3",
+      "service": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open05/MapServer",
+      "license": "Open Government Licence – Ontario",
+      "credit": "Geospatial Ontario",
+      "sublayers": [
+        3
+      ],
+      "minZoom": 8,
+      "sample": [
+        -81.9,
+        42.0,
+        -78.4,
+        45.0
+      ]
+    },
+    {
+      "id": "natural_heritage",
+      "title": "Provincial natural heritage systems",
+      "type": "arcgis",
+      "publisher": "Geospatial Ontario",
+      "source": "https://data.ontario.ca/en/dataset/natural-heritage-system-areas",
+      "note": "Mapped natural heritage system areas associated with provincial plans. Consult the applicable plan and municipal official-plan schedules for current coverage.",
+      "group": "Water, conservation & terrain",
+      "pane": "screen",
+      "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open06/MapServer/22",
+      "service": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open06/MapServer",
+      "license": "Open Government Licence – Ontario",
+      "credit": "Geospatial Ontario",
+      "sublayers": [
+        22
+      ],
+      "minZoom": 8,
+      "sample": [
+        -81.9,
+        42.0,
+        -78.4,
+        45.0
+      ]
+    },
+    {
+      "id": "slope",
+      "title": "Terrain slope",
+      "type": "wms",
+      "publisher": "Natural Resources Canada",
+      "source": "https://open.canada.ca/data/en/dataset/18752265-bda3-498c-a4ba-9dfe68cb98da",
+      "note": "National medium-resolution terrain model. Slope is in degrees from horizontal. Use project-specific elevation, geotechnical and grading information for design.",
+      "group": "Water, conservation & terrain",
+      "pane": "screen",
+      "endpoint": "https://datacube.services.geo.ca/ows/mrdem",
+      "service": "https://datacube.services.geo.ca/ows/mrdem",
+      "license": "Open Government Licence – Canada",
+      "credit": "Natural Resources Canada",
+      "layerName": "dtm-slope",
+      "styleName": "slope_color",
+      "minZoom": 8,
+      "opacity": 0.71,
+      "scale": "30 m source pixels",
+      "sample": [
+        -81.0,
+        43.4,
+        -80.4,
+        43.9
+      ],
+      "legendTitle": "Terrain slope (°)"
+    },
+    {
+      "id": "roads",
+      "title": "Ontario road network",
+      "type": "arcgis",
+      "publisher": "Geospatial Ontario",
+      "source": "https://data.ontario.ca/en/dataset/ontario-road-network-road-net-element",
+      "note": "Public road network. Check seasonal access, road rights, heavy-haul restrictions and actual routes for construction.",
+      "group": "Access & jurisdiction",
+      "pane": "boundaries",
+      "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open09/MapServer/0",
+      "service": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open09/MapServer",
+      "license": "Open Government Licence – Ontario",
+      "credit": "Geospatial Ontario",
+      "sublayers": [
+        0
+      ],
+      "minZoom": 9,
+      "sample": [
+        -81.0,
+        43.4,
+        -80.4,
+        43.9
+      ]
+    },
+    {
+      "id": "built_up",
+      "title": "Built-up areas",
+      "type": "arcgis",
+      "publisher": "Geospatial Ontario",
+      "source": "https://data.ontario.ca/en/dataset/built-up-area",
+      "note": "Mapped concentrations of settlement and development. Verify individual receptors and municipal requirements when evaluating setback or noise limits.",
+      "group": "Access & jurisdiction",
+      "pane": "screen",
+      "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer/35",
+      "service": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer",
+      "license": "Open Government Licence – Ontario",
+      "credit": "Geospatial Ontario",
+      "sublayers": [
+        35
+      ],
+      "minZoom": 8,
+      "sample": [
+        -81.9,
+        42.0,
+        -78.4,
+        45.0
+      ]
+    },
+    {
+      "id": "buildings",
+      "title": "Mapped building footprints",
+      "type": "arcgis",
+      "publisher": "Geospatial Ontario",
+      "source": "https://data.ontario.ca/en/dataset/building-to-scale",
+      "note": "Available building footprints in the provincial inventory. Confirm coverage, building use, individual receptors and setback distances on site.",
+      "group": "Access & jurisdiction",
+      "pane": "screen",
+      "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer/34",
+      "service": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer",
+      "license": "Open Government Licence – Ontario",
+      "credit": "Geospatial Ontario",
+      "sublayers": [
+        34
+      ],
+      "minZoom": 12,
+      "sample": [
+        -81.0,
+        43.4,
+        -80.4,
+        43.9
+      ]
+    },
+    {
+      "id": "airports",
+      "title": "Airports & aerodromes",
+      "type": "arcgis",
+      "publisher": "Geospatial Ontario",
+      "source": "https://data.ontario.ca/en/dataset/official-airports",
+      "note": "Mapped public aerodrome features. Check Transport Canada and NAV CANADA processes for aviation or radar review and project-specific clearance.",
+      "group": "Access & jurisdiction",
+      "pane": "screen",
+      "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open05/MapServer/0",
+      "service": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open05/MapServer",
+      "license": "Open Government Licence – Ontario",
+      "credit": "Geospatial Ontario",
+      "sublayers": [
+        0
+      ],
+      "minZoom": 9,
+      "sample": [
+        -81.9,
+        42.0,
+        -78.4,
+        45.0
+      ]
+    },
+    {
+      "id": "crown",
+      "title": "Crown land use policy areas",
+      "type": "arcgis",
+      "publisher": "Geospatial Ontario",
+      "source": "https://data.ontario.ca/en/dataset/crown-land-use-policy-area-provincial",
+      "note": "Illustrates the public provincial land use policy area mapping. Check policy reports, overlapping policies, tenure and permissions separately.",
+      "group": "Access & jurisdiction",
+      "pane": "screen",
+      "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open06/MapServer/5",
+      "service": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open06/MapServer",
+      "license": "Open Government Licence – Ontario",
+      "credit": "Geospatial Ontario",
+      "sublayers": [
+        5
+      ],
+      "minZoom": 8,
+      "sample": [
+        -80.11,
+        44.68,
+        -78.75,
+        45.65
+      ]
+    },
+    {
+      "id": "reserve",
+      "title": "First Nation reserve boundaries",
+      "type": "arcgis",
+      "publisher": "Geospatial Ontario",
+      "source": "https://open.canada.ca/data/en/dataset/80e642cc-c153-4b6d-9b10-92f4d4aaff4e",
+      "note": "Reserve geography for orientation. Identify potentially affected communities, traditional territories and treaties through separate engagement and official guidance.",
+      "group": "Access & jurisdiction",
+      "pane": "boundaries",
+      "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open03/MapServer/12",
+      "service": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open03/MapServer",
+      "license": "Open Government Licence – Ontario",
+      "credit": "Geospatial Ontario",
+      "sublayers": [
+        12
+      ],
+      "minZoom": 8,
+      "sample": [
+        -80.4,
+        42.94,
+        -79.83,
+        43.23
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "lt2",
+      "title": "LT2 Window 2 connection guidance",
+      "type": "reference",
+      "publisher": "IESO · Public procurement",
+      "source": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/LT2-Window-2-Guidance-20261015.pdf",
+      "note": "Public procurement guidance dated 15 October 2026. Read the original circuit and area tables before assuming MW capability. A candidate needs a shared network and deliverability assessment.",
+      "vintage": "15 October 2026"
+    },
+    {
+      "id": "deliverability",
+      "title": "LT2 deliverability test methodology",
+      "type": "reference",
+      "publisher": "IESO · Public procurement",
+      "source": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/LT2-Window-2-Methodology-20261030.pdf",
+      "note": "Public methodology for the procurement’s evaluation-stage deliverability test. It guides interpretation of the procurement assumptions.",
+      "vintage": "30 October 2026"
+    },
+    {
+      "id": "distribution",
+      "title": "Distribution capacity information",
+      "type": "reference",
+      "publisher": "Ontario Energy Board",
+      "source": "https://www.oeb.ca/ontarios-energy-sector/centralized-capacity-information-map",
+      "note": "Distributor-provided capacity information for distributed energy resources and new load. Confirm with the distributor for the specific site and project size."
+    },
+    {
+      "id": "prime_ag",
+      "title": "Prime agricultural designations",
+      "type": "reference",
+      "publisher": "Ontario · Ministry of Agriculture, Food and Agribusiness",
+      "source": "https://www.ontario.ca/page/prime-agricultural-areas",
+      "note": "Current municipal official plans establish designated prime agricultural and specialty crop areas. For LT2, designated specialty crop areas are ineligible, and new ground-mounted solar is ineligible in designated prime agricultural areas. Other eligible LT2 resources on designated prime agricultural land require an Agricultural Impact Assessment. Check the current designation and applicable procurement rules at the proposed site.",
+      "relatedSources": [
+        {
+          "title": "Ontario LT2 direction, Schedule 5.7",
+          "url": "https://www.ontario.ca/page/schedule-order-council-15532024"
+        }
+      ]
+    },
+    {
+      "id": "land",
+      "title": "Crown land policy and permissions",
+      "type": "reference",
+      "publisher": "Ontario · Ministry of Natural Resources",
+      "source": "https://www.ontario.ca/page/crown-land-use-policy-atlas",
+      "note": "Use the policy area reports and confirm land tenure, applicable policies and authorizations for the proposed site."
+    },
+    {
+      "id": "engagement",
+      "title": "Renewable energy approvals and consultation",
+      "type": "reference",
+      "publisher": "Ontario · Ministry of the Environment, Conservation and Parks",
+      "source": "https://www.ontario.ca/page/renewable-energy-approvals",
+      "note": "Consult the provincial renewable energy approval materials and applicable local rules for receptors, setbacks, heritage, species, consultation and project-specific approvals."
+    },
+    {
+      "id": "wind_terms",
+      "title": "Global Wind Atlas data licence",
+      "type": "reference",
+      "publisher": "DTU Wind and Energy Systems / World Bank",
+      "source": "https://globalwindatlas.info/about/TermsOfUse",
+      "note": "Global Wind Atlas 4.0 by DTU Wind and Energy Systems and the World Bank Group, utilizing data provided by Vortex, with funding provided by ESMAP. Ontario preview cropped, reprojected and colour-rendered. Recommended source citation: Davis et al. (2023), DOI 10.1175/BAMS-D-21-0075.1.",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "planning",
+      "title": "Ontario electricity system map",
+      "type": "reference",
+      "publisher": "IESO · Public system map",
+      "source": "https://www.ieso.ca/-/media/Images/Maps/OES/index.html",
+      "note": "Use the publisher’s own public viewer for nominal-voltage and regional planning context."
+    }
+  ],
+  "focus": {
+    "id": "ontario",
+    "title": "Ontario focus boundary",
+    "type": "geojson",
+    "publisher": "Geospatial Ontario",
+    "source": "https://open.canada.ca/data/en/dataset/a8e92b4b-45bf-440e-b48b-30971cfbe7db",
+    "note": "The generalized Geospatial Ontario boundary defines where the map’s outside-Ontario shading starts.",
+    "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open03/MapServer/0",
+    "license": "Open Government Licence – Ontario",
+    "credit": "Geospatial Ontario",
+    "file": "data/snapshots/ontario.geojson",
+    "check": "1 public records retrieved and checked on 18 November 2026."
+  }
+}

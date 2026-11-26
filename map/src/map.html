@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="Public-data screening map for potential wind and solar development in Ontario.">
+  <title>@@PAGE_TITLE@@</title>
+  <link rel="icon" href="data:,">
+  <style>@@LEAFLET_CSS@@</style>
+  <style>@@MAP_HEADER_CSS@@</style>
+  <style>@@MAP_CSS@@</style>
+  <script>@@LEAFLET_JS@@</script>
+  {{ this.header.render(**kwargs) }}
+</head>
+<body>
+  @@MAP_HEADER@@
+  <main class="map-viewport" aria-label="Interactive map of Ontario">
+    {{ this.html.render(**kwargs) }}
+    <div class="map-top">
+      <button type="button" id="ontario-view" class="map-button">Ontario view</button>
+      <label class="map-button region-label"><span class="sr-only">Zoom to a region</span><select id="region"><option value="">Zoom to a region</option><option value="southwest">Southwestern Ontario</option><option value="central">Central Ontario</option><option value="east">Eastern Ontario</option><option value="north">Northern Ontario</option></select></label>
+      <button type="button" id="open-coordinate-search" class="map-button" aria-haspopup="dialog" aria-controls="coordinate-search">Go to coordinates</button>
+      <button type="button" id="open-sources" class="map-button" aria-haspopup="dialog" aria-controls="sources">Sources</button>
+    </div>
+    <details id="map-legend" class="map-legend" aria-label="Map legend" open hidden>
+      <summary>Legend</summary>
+      <div id="legend-content" class="legend-content" tabindex="0"></div>
+    </details>
+    <p class="base-status" id="base-status" role="status" hidden>Some public basemap tiles are unavailable.</p>
+    <img id="google-maps-logo" alt="Google Maps" src="@@GOOGLE_MAPS_LOGO@@" hidden>
+    <div class="map-bottom"><output id="coordinates" aria-label="Map coordinates">Click the map for details</output></div>
+  </main>
+  <div id="layer-panel-tools" class="layer-panel-tools" hidden>
+    <div class="layer-tools-row">
+      <label class="sr-only" for="layer-filter">Find a layer</label>
+      <input id="layer-filter" type="search" placeholder="Find a layer" autocomplete="off">
+      <button type="button" id="clear-overlays">Clear overlays</button>
+    </div>
+    <p id="layer-panel-empty" role="status" hidden>No matching layers.</p>
+  </div>
+  <div id="layer-settings" hidden>
+    <div id="opacity-row" class="opacity" hidden>
+      <label for="opacity">Resource opacity</label>
+      <input type="range" id="opacity" min="15" max="95" value="64">
+    </div>
+    <p id="resource-note" class="resource-note" hidden></p>
+  </div>
+  <dialog id="coordinate-search" class="source-panel coordinate-search" aria-labelledby="coordinate-search-title">
+    <div class="source-header">
+      <h2 id="coordinate-search-title">Go to coordinates</h2>
+      <form method="dialog"><button class="map-button" type="submit">Close</button></form>
+    </div>
+    <form id="coordinate-search-form" class="source-scroll">
+      <label for="coordinate-input">Latitude, longitude</label>
+      <input id="coordinate-input" name="position" type="text" placeholder="43.6500, -79.3800"
+             autocomplete="off" aria-describedby="coordinate-error" required>
+      <p id="coordinate-error" role="alert" hidden></p>
+      <button class="map-button" type="submit">Inspect location</button>
+    </form>
+  </dialog>
+  <dialog id="sources" class="source-panel" aria-labelledby="sources-title">
+    <div class="source-header">
+      <h2 id="sources-title">Public data catalogue</h2>
+      <form method="dialog"><button class="map-button" type="submit">Close</button></form>
+    </div>
+    <div class="source-scroll">
+      <p id="catalogue-note" class="source-intro"></p>
+      <p class="source-intro">Use these layers for preliminary screening. Confirm site conditions, planning requirements and connection feasibility before choosing a site.</p>
+      <div id="source-list"></div>
+      <h3>Basemap sources</h3>
+      <div id="basemap-sources"></div>
+      <h3>Planning references and gaps</h3>
+      <div id="reference-list"></div>
+    </div>
+  </dialog>
+  <noscript>This map requires JavaScript to display Ontario and the available layers.</noscript>
+  <script type="application/json" id="catalogue">@@CATALOGUE@@</script>
+  <script>{{ this.script.render(**kwargs) }}</script>
+  <script>
+    @@BINDINGS@@
+    @@INSPECT_LAYERS_JS@@
+    @@INSPECT_MAP_JS@@
+    @@CONTEXT_LAYERS_JS@@
+    @@LAYER_PANEL_JS@@
+    @@COORDINATE_SEARCH_JS@@
+    @@MAP_JS@@
+    @@BASEMAP_JS@@
+  </script>
+</body>
+</html>

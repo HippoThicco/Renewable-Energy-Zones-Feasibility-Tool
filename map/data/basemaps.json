@@ -1,0 +1,122 @@
+[
+  {
+    "id": "openstreetmap",
+    "title": "openstreetmap",
+    "template": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+    "credit": "&copy; <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap contributors</a>",
+    "source": "https://operations.osmfoundation.org/policies/tiles/",
+    "publisher": "OpenStreetMap Foundation",
+    "license": "ODbL data · OSMF tile usage policy",
+    "note": "OpenStreetMap Standard streets and place names. Its tile policy requires an HTTP referrer in web viewers.",
+    "maxNativeZoom": 19
+  },
+  {
+    "id": "black_marble",
+    "title": "Black Marble",
+    "template": "https://openinframap.org/black-marble-2023/{z}/{x}/{y}.webp",
+    "credit": "<a href=\"https://blackmarble.gsfc.nasa.gov/\">NASA Black Marble</a> · <a href=\"https://github.com/openinframap/black-marble\">OpenInfraMap</a>",
+    "source": "https://github.com/openinframap/black-marble",
+    "publisher": "NASA / OpenInfraMap",
+    "license": "NASA Earth science open data · live OpenInfraMap rendering",
+    "note": "2023 night-light background rendered from NASA VIIRS Black Marble by OpenInfraMap.",
+    "maxNativeZoom": 8
+  },
+  {
+    "id": "voyager",
+    "title": "Voyager",
+    "provider": "carto",
+    "style": "rastertiles/voyager",
+    "template": "https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png",
+    "credit": "&copy; <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap contributors</a> &copy; <a href=\"https://carto.com/attribution/\">CARTO</a>",
+    "source": "https://carto.com/basemaps/",
+    "publisher": "CARTO / OpenStreetMap contributors",
+    "license": "CARTO Basemaps terms · ODbL underlying OpenStreetMap data",
+    "note": "CARTO Voyager raster tiles with the browser key embedded in the map HTML.",
+    "maxNativeZoom": 18
+  },
+  {
+    "id": "opentopomap",
+    "title": "OpenTopoMap",
+    "template": "https://tile.opentopomap.org/{z}/{x}/{y}.png",
+    "credit": "Map data &copy; <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap contributors</a>, SRTM · Map style &copy; <a href=\"https://a.opentopomap.org/about\">OpenTopoMap (CC BY-SA)</a>",
+    "source": "https://a.opentopomap.org/about",
+    "publisher": "OpenTopoMap",
+    "license": "CC BY-SA map rendering",
+    "note": "Topographic rendering with roads, relief and elevation contours.",
+    "maxNativeZoom": 17
+  },
+  {
+    "id": "google_satellite",
+    "title": "Google Satellite",
+    "provider": "google",
+    "template": "https://mt1.google.com/vt/lyrs=s&x={x}&y={y}&z={z}",
+    "credit": "Map data &copy; Google",
+    "source": "https://developers.google.com/maps/documentation/tile/2d-tiles-overview",
+    "publisher": "Google",
+    "license": "Google Maps Platform service terms",
+    "note": "Direct satellite tiles use the same HTTPS source as the Ontario Lines and Generation Map. The local viewer uses the authenticated Maps Tiles API when a key is configured.",
+    "maxNativeZoom": 19,
+    "authenticatedTemplate": "/_map_basemap/google/satellite/{z}/{x}/{y}.png"
+  },
+  {
+    "id": "esri_satellite",
+    "title": "ESRI Satellite",
+    "template": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+    "credit": "Imagery &copy; <a href=\"https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9\">Esri</a>, Vantor, Earthstar Geographics, and the GIS User Community",
+    "source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+    "publisher": "Esri",
+    "license": "Esri ArcGIS Online service terms",
+    "note": "Public World Imagery tiles for visual context under the provider’s service terms. Current vintage and detail vary by location.",
+    "maxNativeZoom": 19
+  },
+  {
+    "id": "dark_mode",
+    "title": "Dark Mode",
+    "provider": "carto",
+    "style": "dark_all",
+    "template": "https://basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
+    "credit": "&copy; <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap contributors</a> &copy; <a href=\"https://carto.com/attribution/\">CARTO</a>",
+    "source": "https://carto.com/basemaps/",
+    "publisher": "CARTO / OpenStreetMap contributors",
+    "license": "CARTO Basemaps terms · ODbL underlying OpenStreetMap data",
+    "note": "CARTO Dark Mode raster tiles with the browser key embedded in the map HTML.",
+    "maxNativeZoom": 20
+  },
+  {
+    "id": "grey_light",
+    "title": "Grey Light",
+    "provider": "carto",
+    "style": "light_all",
+    "template": "https://basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+    "credit": "&copy; <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap contributors</a> &copy; <a href=\"https://carto.com/attribution/\">CARTO</a>",
+    "source": "https://carto.com/basemaps/",
+    "publisher": "CARTO / OpenStreetMap contributors",
+    "license": "CARTO Basemaps terms · ODbL underlying OpenStreetMap data",
+    "note": "CARTO Grey Light raster tiles with the browser key embedded in the map HTML.",
+    "maxNativeZoom": 20,
+    "default": true
+  },
+  {
+    "id": "grey_no_labels",
+    "title": "Grey No Labels",
+    "provider": "carto",
+    "style": "light_nolabels",
+    "template": "https://basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png",
+    "credit": "&copy; <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap contributors</a> &copy; <a href=\"https://carto.com/attribution/\">CARTO</a>",
+    "source": "https://carto.com/basemaps/",
+    "publisher": "CARTO / OpenStreetMap contributors",
+    "license": "CARTO Basemaps terms · ODbL underlying OpenStreetMap data",
+    "note": "CARTO Grey No Labels raster tiles with the browser key embedded in the map HTML.",
+    "maxNativeZoom": 18
+  },
+  {
+    "id": "white",
+    "title": "White",
+    "template": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGP4//8/AAX+Av4N70a4AAAAAElFTkSuQmCC",
+    "credit": "Local blank canvas",
+    "publisher": "Ontario REZ Screening Map",
+    "license": "Local blank canvas",
+    "note": "Blank white tile embedded with the map. Uses no external map service.",
+    "maxNativeZoom": 19
+  }
+]

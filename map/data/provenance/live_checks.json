@@ -1,0 +1,394 @@
+{
+  "method": "One public map image request for each listed representative sample. Visible pixel colours are rendered colours, not class counts.",
+  "checks": {
+    "basemap": {
+      "url": "https://maps-cartes.services.geo.ca/server2_serveur2/rest/services/BaseMaps/CBMT_CBCT_GEOM_3857/MapServer/tile/9/186/141",
+      "effective_url": "https://maps-cartes.services.geo.ca/server2_serveur2/rest/services/BaseMaps/CBMT_CBCT_GEOM_3857/MapServer/tile/9/186/141",
+      "http_status": 200,
+      "content_type": "image/jpeg",
+      "retrieved_utc": "2026-11-18T17:48:38+00:00",
+      "bytes": 16194,
+      "sha256": "e05f40b24d5738df01eac4bee62f1eef1da9e1e03bc661ce3ade97f59df59def",
+      "id": "basemap",
+      "sample": [
+        -80.68,
+        43.65,
+        9
+      ],
+      "passed": true,
+      "dimensions": [
+        256,
+        256
+      ],
+      "nontransparent_pixels": 65536,
+      "distinct_visible_rgba_colors": 12375
+    },
+    "basemap_labels": {
+      "url": "https://maps-cartes.services.geo.ca/server2_serveur2/rest/services/BaseMaps/CBMT_TXT_3857/MapServer/tile/9/186/141",
+      "effective_url": "https://maps-cartes.services.geo.ca/server2_serveur2/rest/services/BaseMaps/CBMT_TXT_3857/MapServer/tile/9/186/141",
+      "http_status": 200,
+      "content_type": "image/png",
+      "retrieved_utc": "2026-11-18T17:48:38+00:00",
+      "bytes": 10134,
+      "sha256": "0fc4e9cab3871e038311a48d43e802f327c6529b5f7d3b51e70c925e673e4a4d",
+      "id": "basemap_labels",
+      "sample": [
+        -80.68,
+        43.65,
+        9
+      ],
+      "passed": true,
+      "dimensions": [
+        256,
+        256
+      ],
+      "nontransparent_pixels": 5037,
+      "distinct_visible_rgba_colors": 61
+    },
+    "soil_cli": {
+      "url": "https://ws.lioservices.lrc.gov.on.ca/arcgis4/rest/services/AIA/AIA_Map/MapServer/export?bbox=-8961219.009%2C5382252.710%2C-8956766.229%2C5386854.751&bboxSR=3857&imageSR=3857&size=495%2C512&format=png32&transparent=true&f=image&layers=show%3A29",
+      "effective_url": "https://ws.lioservices.lrc.gov.on.ca/arcgis4/rest/services/AIA/AIA_Map/MapServer/export?bbox=-8961219.009%2C5382252.710%2C-8956766.229%2C5386854.751&bboxSR=3857&imageSR=3857&size=495%2C512&format=png32&transparent=true&f=image&layers=show%3A29",
+      "http_status": 200,
+      "content_type": "image/png",
+      "retrieved_utc": "2026-11-18T17:48:38+00:00",
+      "bytes": 26904,
+      "sha256": "2cb927c9d5d88a14de63b100ba1a04020d1eb0290395b127c9c8b1db9741b203",
+      "id": "soil_cli",
+      "sample": [
+        -80.5,
+        43.46,
+        -80.46,
+        43.49
+      ],
+      "passed": true,
+      "dimensions": [
+        495,
+        512
+      ],
+      "nontransparent_pixels": 253440,
+      "distinct_visible_rgba_colors": 1048
+    },
+    "crop_cover": {
+      "url": "https://agriculture.canada.ca/imagery-images/rest/services/annual_crop_inventory/2025/ImageServer/exportImage?bbox=-9016878.754%2C5373055.472%2C-8950087.060%2C5449979.972&bboxSR=3857&imageSR=3857&size=445%2C512&format=png32&transparent=true&f=image&renderingRule=%7B%22rasterFunction%22%3A%22annual_crop_inventory_simplified%22%7D",
+      "effective_url": "https://agriculture.canada.ca/imagery-images/rest/services/annual_crop_inventory/2025/ImageServer/exportImage?bbox=-9016878.754%2C5373055.472%2C-8950087.060%2C5449979.972&bboxSR=3857&imageSR=3857&size=445%2C512&format=png32&transparent=true&f=image&renderingRule=%7B%22rasterFunction%22%3A%22annual_crop_inventory_simplified%22%7D",
+      "http_status": 200,
+      "content_type": "image/png",
+      "retrieved_utc": "2026-11-18T17:48:39+00:00",
+      "bytes": 117094,
+      "sha256": "1033d7048bad61583ac91015a8bb15fc1ae45141a67aab02e45af5b2165a7f3c",
+      "id": "crop_cover",
+      "sample": [
+        -81.0,
+        43.4,
+        -80.4,
+        43.9
+      ],
+      "passed": true,
+      "dimensions": [
+        445,
+        512
+      ],
+      "nontransparent_pixels": 227840,
+      "distinct_visible_rgba_colors": 12
+    },
+    "protected": {
+      "url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/CWS_SCF/CPCAD/MapServer/export?bbox=-9117066.296%2C5160979.444%2C-8727448.078%2C5621521.486&bboxSR=3857&imageSR=3857&size=433%2C512&format=png32&transparent=true&f=image&layers=show%3A0",
+      "effective_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/CWS_SCF/CPCAD/MapServer/export?bbox=-9117066.296%2C5160979.444%2C-8727448.078%2C5621521.486&bboxSR=3857&imageSR=3857&size=433%2C512&format=png32&transparent=true&f=image&layers=show%3A0",
+      "http_status": 200,
+      "content_type": "image/png",
+      "retrieved_utc": "2026-11-18T17:48:38+00:00",
+      "bytes": 18385,
+      "sha256": "b7982e81039c8d4e6c98d11d487095d441af904b5afd9e746b4bb683cff7f6ba",
+      "id": "protected",
+      "sample": [
+        -81.9,
+        42.0,
+        -78.4,
+        45.0
+      ],
+      "passed": true,
+      "dimensions": [
+        433,
+        512
+      ],
+      "nontransparent_pixels": 6304,
+      "distinct_visible_rgba_colors": 14
+    },
+    "wetlands": {
+      "url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer/export?bbox=-9016878.754%2C5373055.472%2C-8950087.060%2C5449979.972&bboxSR=3857&imageSR=3857&size=445%2C512&format=png32&transparent=true&f=image&layers=show%3A15",
+      "effective_url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer/export?bbox=-9016878.754%2C5373055.472%2C-8950087.060%2C5449979.972&bboxSR=3857&imageSR=3857&size=445%2C512&format=png32&transparent=true&f=image&layers=show%3A15",
+      "http_status": 200,
+      "content_type": "image/png",
+      "retrieved_utc": "2026-11-18T17:48:38+00:00",
+      "bytes": 20060,
+      "sha256": "053ddc1d1eec2ef889e6859c0bd28e2e390cd4242721d9e98632c4bd5dcfd9f3",
+      "id": "wetlands",
+      "sample": [
+        -81.0,
+        43.4,
+        -80.4,
+        43.9
+      ],
+      "passed": true,
+      "dimensions": [
+        445,
+        512
+      ],
+      "nontransparent_pixels": 14010,
+      "distinct_visible_rgba_colors": 1
+    },
+    "water": {
+      "url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer/export?bbox=-9016878.754%2C5373055.472%2C-8950087.060%2C5449979.972&bboxSR=3857&imageSR=3857&size=445%2C512&format=png32&transparent=true&f=image&layers=show%3A25",
+      "effective_url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer/export?bbox=-9016878.754%2C5373055.472%2C-8950087.060%2C5449979.972&bboxSR=3857&imageSR=3857&size=445%2C512&format=png32&transparent=true&f=image&layers=show%3A25",
+      "http_status": 200,
+      "content_type": "image/png",
+      "retrieved_utc": "2026-11-18T17:48:39+00:00",
+      "bytes": 10867,
+      "sha256": "61c5e9748ac6c0debe0c7af3b15d85959d6e39b78951b2ef762e7a5856df2b08",
+      "id": "water",
+      "sample": [
+        -81.0,
+        43.4,
+        -80.4,
+        43.9
+      ],
+      "passed": true,
+      "dimensions": [
+        445,
+        512
+      ],
+      "nontransparent_pixels": 4817,
+      "distinct_visible_rgba_colors": 2
+    },
+    "streams": {
+      "url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer/export?bbox=-9016878.754%2C5373055.472%2C-8950087.060%2C5449979.972&bboxSR=3857&imageSR=3857&size=445%2C512&format=png32&transparent=true&f=image&layers=show%3A26",
+      "effective_url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer/export?bbox=-9016878.754%2C5373055.472%2C-8950087.060%2C5449979.972&bboxSR=3857&imageSR=3857&size=445%2C512&format=png32&transparent=true&f=image&layers=show%3A26",
+      "http_status": 200,
+      "content_type": "image/png",
+      "retrieved_utc": "2026-11-18T17:48:39+00:00",
+      "bytes": 34707,
+      "sha256": "2b24f3e3a195b85f075ec7a42786613a4b54d445b364b625d16b97e68c90233c",
+      "id": "streams",
+      "sample": [
+        -81.0,
+        43.4,
+        -80.4,
+        43.9
+      ],
+      "passed": true,
+      "dimensions": [
+        445,
+        512
+      ],
+      "nontransparent_pixels": 26060,
+      "distinct_visible_rgba_colors": 1
+    },
+    "ansi": {
+      "url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open05/MapServer/export?bbox=-9117066.296%2C5160979.444%2C-8727448.078%2C5621521.486&bboxSR=3857&imageSR=3857&size=433%2C512&format=png32&transparent=true&f=image&layers=show%3A3",
+      "effective_url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open05/MapServer/export?bbox=-9117066.296%2C5160979.444%2C-8727448.078%2C5621521.486&bboxSR=3857&imageSR=3857&size=433%2C512&format=png32&transparent=true&f=image&layers=show%3A3",
+      "http_status": 200,
+      "content_type": "image/png",
+      "retrieved_utc": "2026-11-18T17:48:39+00:00",
+      "bytes": 13173,
+      "sha256": "ce0c7274c58535a598283d8fe84fbef8ec8fe01a69626869d85b9848de2e6d0b",
+      "id": "ansi",
+      "sample": [
+        -81.9,
+        42.0,
+        -78.4,
+        45.0
+      ],
+      "passed": true,
+      "dimensions": [
+        433,
+        512
+      ],
+      "nontransparent_pixels": 8741,
+      "distinct_visible_rgba_colors": 1
+    },
+    "natural_heritage": {
+      "url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open06/MapServer/export?bbox=-9117066.296%2C5160979.444%2C-8727448.078%2C5621521.486&bboxSR=3857&imageSR=3857&size=433%2C512&format=png32&transparent=true&f=image&layers=show%3A22",
+      "effective_url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open06/MapServer/export?bbox=-9117066.296%2C5160979.444%2C-8727448.078%2C5621521.486&bboxSR=3857&imageSR=3857&size=433%2C512&format=png32&transparent=true&f=image&layers=show%3A22",
+      "http_status": 200,
+      "content_type": "image/png",
+      "retrieved_utc": "2026-11-18T17:48:42+00:00",
+      "bytes": 19974,
+      "sha256": "78901c7d6e64439c189b6dc1f936bf940dc4e61b0c17c584cb7f2db9983f9b53",
+      "id": "natural_heritage",
+      "sample": [
+        -81.9,
+        42.0,
+        -78.4,
+        45.0
+      ],
+      "passed": true,
+      "dimensions": [
+        433,
+        512
+      ],
+      "nontransparent_pixels": 21850,
+      "distinct_visible_rgba_colors": 1
+    },
+    "slope": {
+      "url": "https://datacube.services.geo.ca/ows/mrdem?service=WMS&version=1.3.0&request=GetMap&layers=dtm-slope&styles=slope_color&crs=EPSG%3A3857&bbox=-9016878.754%2C5373055.472%2C-8950087.060%2C5449979.972&width=445&height=512&format=image%2Fpng&transparent=true",
+      "effective_url": "https://datacube.services.geo.ca/ows/mrdem?service=WMS&version=1.3.0&request=GetMap&layers=dtm-slope&styles=slope_color&crs=EPSG%3A3857&bbox=-9016878.754%2C5373055.472%2C-8950087.060%2C5449979.972&width=445&height=512&format=image%2Fpng&transparent=true",
+      "http_status": 200,
+      "content_type": "image/png",
+      "retrieved_utc": "2026-11-18T17:48:40+00:00",
+      "bytes": 531410,
+      "sha256": "33dc4f91b99e4514405c91a064891dfc3a983a5010ceae0358617fab51d5b683",
+      "id": "slope",
+      "sample": [
+        -81.0,
+        43.4,
+        -80.4,
+        43.9
+      ],
+      "passed": true,
+      "dimensions": [
+        445,
+        512
+      ],
+      "nontransparent_pixels": 227840,
+      "distinct_visible_rgba_colors": 626
+    },
+    "roads": {
+      "url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open09/MapServer/export?bbox=-9016878.754%2C5373055.472%2C-8950087.060%2C5449979.972&bboxSR=3857&imageSR=3857&size=445%2C512&format=png32&transparent=true&f=image&layers=show%3A0",
+      "effective_url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open09/MapServer/export?bbox=-9016878.754%2C5373055.472%2C-8950087.060%2C5449979.972&bboxSR=3857&imageSR=3857&size=445%2C512&format=png32&transparent=true&f=image&layers=show%3A0",
+      "http_status": 200,
+      "content_type": "image/png",
+      "retrieved_utc": "2026-11-18T17:48:45+00:00",
+      "bytes": 29972,
+      "sha256": "fbd8bfa472485df52c55946178b7923a6cfa66a99c1f5ddbdf9ba1f827a862cb",
+      "id": "roads",
+      "sample": [
+        -81.0,
+        43.4,
+        -80.4,
+        43.9
+      ],
+      "passed": true,
+      "dimensions": [
+        445,
+        512
+      ],
+      "nontransparent_pixels": 31106,
+      "distinct_visible_rgba_colors": 1
+    },
+    "built_up": {
+      "url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer/export?bbox=-9117066.296%2C5160979.444%2C-8727448.078%2C5621521.486&bboxSR=3857&imageSR=3857&size=433%2C512&format=png32&transparent=true&f=image&layers=show%3A35",
+      "effective_url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer/export?bbox=-9117066.296%2C5160979.444%2C-8727448.078%2C5621521.486&bboxSR=3857&imageSR=3857&size=433%2C512&format=png32&transparent=true&f=image&layers=show%3A35",
+      "http_status": 200,
+      "content_type": "image/png",
+      "retrieved_utc": "2026-11-18T17:48:41+00:00",
+      "bytes": 17756,
+      "sha256": "3552c71be2075407d01bb44826b92669ddfbeff79ad511ce3b94ce97493970b1",
+      "id": "built_up",
+      "sample": [
+        -81.9,
+        42.0,
+        -78.4,
+        45.0
+      ],
+      "passed": true,
+      "dimensions": [
+        433,
+        512
+      ],
+      "nontransparent_pixels": 12481,
+      "distinct_visible_rgba_colors": 1
+    },
+    "buildings": {
+      "url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer/export?bbox=-9016878.754%2C5373055.472%2C-8950087.060%2C5449979.972&bboxSR=3857&imageSR=3857&size=445%2C512&format=png32&transparent=true&f=image&layers=show%3A34",
+      "effective_url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer/export?bbox=-9016878.754%2C5373055.472%2C-8950087.060%2C5449979.972&bboxSR=3857&imageSR=3857&size=445%2C512&format=png32&transparent=true&f=image&layers=show%3A34",
+      "http_status": 200,
+      "content_type": "image/png",
+      "retrieved_utc": "2026-11-18T17:48:39+00:00",
+      "bytes": 4645,
+      "sha256": "09c81016cee6f0808fe2dbfa936b1810e3bc7dd5c991dd69cfce76992881bab6",
+      "id": "buildings",
+      "sample": [
+        -81.0,
+        43.4,
+        -80.4,
+        43.9
+      ],
+      "passed": true,
+      "dimensions": [
+        445,
+        512
+      ],
+      "nontransparent_pixels": 1073,
+      "distinct_visible_rgba_colors": 1
+    },
+    "airports": {
+      "url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open05/MapServer/export?bbox=-9117066.296%2C5160979.444%2C-8727448.078%2C5621521.486&bboxSR=3857&imageSR=3857&size=433%2C512&format=png32&transparent=true&f=image&layers=show%3A0",
+      "effective_url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open05/MapServer/export?bbox=-9117066.296%2C5160979.444%2C-8727448.078%2C5621521.486&bboxSR=3857&imageSR=3857&size=433%2C512&format=png32&transparent=true&f=image&layers=show%3A0",
+      "http_status": 200,
+      "content_type": "image/png",
+      "retrieved_utc": "2026-11-18T17:48:39+00:00",
+      "bytes": 3320,
+      "sha256": "9a0df73fa13d3d25ed6869e2e5d5a17ded1025e49fe87d3d095b19bb3e05b856",
+      "id": "airports",
+      "sample": [
+        -81.9,
+        42.0,
+        -78.4,
+        45.0
+      ],
+      "passed": true,
+      "dimensions": [
+        433,
+        512
+      ],
+      "nontransparent_pixels": 471,
+      "distinct_visible_rgba_colors": 1
+    },
+    "crown": {
+      "url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open06/MapServer/export?bbox=-8917804.407%2C5571283.934%2C-8766409.900%2C5724437.781&bboxSR=3857&imageSR=3857&size=506%2C512&format=png32&transparent=true&f=image&layers=show%3A5",
+      "effective_url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open06/MapServer/export?bbox=-8917804.407%2C5571283.934%2C-8766409.900%2C5724437.781&bboxSR=3857&imageSR=3857&size=506%2C512&format=png32&transparent=true&f=image&layers=show%3A5",
+      "http_status": 200,
+      "content_type": "image/png",
+      "retrieved_utc": "2026-11-18T17:48:41+00:00",
+      "bytes": 19348,
+      "sha256": "b4fa1e550cf60422cdd9c8b0fba963b572c5ab535470e80c7a3506a2f0fdf150",
+      "id": "crown",
+      "sample": [
+        -80.11,
+        44.68,
+        -78.75,
+        45.65
+      ],
+      "passed": true,
+      "dimensions": [
+        506,
+        512
+      ],
+      "nontransparent_pixels": 15196,
+      "distinct_visible_rgba_colors": 1
+    },
+    "reserve": {
+      "url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open03/MapServer/export?bbox=-8950087.060%2C5302843.690%2C-8886634.950%2C5347045.975&bboxSR=3857&imageSR=3857&size=512%2C357&format=png32&transparent=true&f=image&layers=show%3A12",
+      "effective_url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open03/MapServer/export?bbox=-8950087.060%2C5302843.690%2C-8886634.950%2C5347045.975&bboxSR=3857&imageSR=3857&size=512%2C357&format=png32&transparent=true&f=image&layers=show%3A12",
+      "http_status": 200,
+      "content_type": "image/png",
+      "retrieved_utc": "2026-11-18T17:48:40+00:00",
+      "bytes": 5510,
+      "sha256": "be43c4041a282df821c331bdf061f9d294d24b823cc992ddcd0a5de5765094e0",
+      "id": "reserve",
+      "sample": [
+        -80.4,
+        42.94,
+        -79.83,
+        43.23
+      ],
+      "passed": true,
+      "dimensions": [
+        512,
+        357
+      ],
+      "nontransparent_pixels": 2978,
+      "distinct_visible_rgba_colors": 1
+    }
+  }
+}

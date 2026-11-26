@@ -1,0 +1,661 @@
+{
+  "checked": "2026-11-18",
+  "method": "Category values and feature counts were read from public Geospatial Ontario ArcGIS layer metadata and grouped statistics queries. Uniform translucent fills are also configured for polygon layers with transparent publisher interiors. Colours and fill opacity are map presentation choices. Existing services provide the rendered geometry. Unknown or missing category values use the fallback colour.",
+  "layers": {
+    "wetlands": {
+      "classField": "WETLAND_TYPE",
+      "legendTitle": "Wetland types",
+      "legendNote": "Published wetland type · Significance is available in click details.",
+      "fallbackColor": "#7f8c8d",
+      "legend": [
+        {
+          "value": "Marsh",
+          "label": "Marsh",
+          "color": "#1b9e77"
+        },
+        {
+          "value": "Fen",
+          "label": "Fen",
+          "color": "#d95f02"
+        },
+        {
+          "value": "Bog",
+          "label": "Bog",
+          "color": "#7570b3"
+        },
+        {
+          "value": "Swamp",
+          "label": "Swamp",
+          "color": "#2e7d32"
+        },
+        {
+          "value": "Open Water",
+          "label": "Open water",
+          "color": "#1f78b4"
+        },
+        {
+          "value": "Unknown",
+          "label": "Unknown",
+          "color": "#7f8c8d"
+        }
+      ],
+      "provenance": {
+        "publisher": "Geospatial Ontario",
+        "source": "https://data.ontario.ca/en/dataset/wetlands",
+        "service": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer",
+        "layer": 15,
+        "metadata": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer/15?f=pjson",
+        "checked": "2026-11-18",
+        "field": "WETLAND_TYPE",
+        "statistics": {
+          "where": "1=1",
+          "groupByFieldsForStatistics": "WETLAND_TYPE",
+          "statisticType": "count",
+          "onStatisticField": "OBJECTID",
+          "returnGeometry": false
+        },
+        "categoryCounts": {
+          "Marsh": 266259,
+          "Fen": 1205435,
+          "Bog": 754615,
+          "Swamp": 1279964,
+          "Unknown": 117406,
+          "Open Water": 9653
+        },
+        "totalFeatures": 3633332,
+        "supportsDynamicLayers": true,
+        "renderCheck": {
+          "checked": "2026-11-18",
+          "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer/export",
+          "method": "POST",
+          "bbox_epsg4326": [
+            -81.0,
+            43.4,
+            -80.4,
+            43.9
+          ],
+          "bboxSR": 3857,
+          "size": [
+            512,
+            512
+          ],
+          "httpStatus": 200,
+          "contentType": "image/png",
+          "testedOrigin": "null",
+          "accessControlAllowOrigin": "null",
+          "bytes": 47955,
+          "visiblePixels": 20784,
+          "configuredColourPixels": {
+            "Marsh": 1238,
+            "Fen": 0,
+            "Bog": 47,
+            "Swamp": 14590,
+            "Open water": 79,
+            "Unknown": 4320
+          },
+          "rendererSha256": "0cce180aae73620f73a2cb85d990b0746dc9eda53f1472dc657813cebde64d19",
+          "rendering": "tools/category_styles.py output; fill alpha 0.38; outline alpha 0.85 and width 0.7"
+        }
+      }
+    },
+    "ansi": {
+      "classField": "CLASS_SUBTYPE",
+      "legendTitle": "Natural & scientific interest areas",
+      "legendNote": "Published ANSI subtype · Significance is available in click details.",
+      "fallbackColor": "#7f8c8d",
+      "legend": [
+        {
+          "value": "ANSI, Earth Science",
+          "label": "Earth science ANSI",
+          "color": "#7570b3"
+        },
+        {
+          "value": "ANSI, Life Science",
+          "label": "Life science ANSI",
+          "color": "#1b9e77"
+        },
+        {
+          "value": "Candidate ANSI, Earth Science",
+          "label": "Candidate earth science ANSI",
+          "color": "#d95f02"
+        },
+        {
+          "value": "Candidate ANSI, Life Science",
+          "label": "Candidate life science ANSI",
+          "color": "#e6ab02"
+        }
+      ],
+      "provenance": {
+        "publisher": "Geospatial Ontario",
+        "source": "https://data.ontario.ca/en/dataset/areas-of-natural-and-scientific-interest",
+        "service": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open05/MapServer",
+        "layer": 3,
+        "metadata": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open05/MapServer/3?f=pjson",
+        "checked": "2026-11-18",
+        "field": "CLASS_SUBTYPE",
+        "statistics": {
+          "where": "1=1",
+          "groupByFieldsForStatistics": "CLASS_SUBTYPE",
+          "statisticType": "count",
+          "onStatisticField": "OBJECTID",
+          "returnGeometry": false
+        },
+        "categoryCounts": {
+          "ANSI, Earth Science": 471,
+          "Candidate ANSI, Earth Science": 188,
+          "Candidate ANSI, Life Science": 297,
+          "ANSI, Life Science": 673
+        },
+        "totalFeatures": 1629,
+        "supportsDynamicLayers": true,
+        "renderCheck": {
+          "checked": "2026-11-18",
+          "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open05/MapServer/export",
+          "method": "POST",
+          "bbox_epsg4326": [
+            -81.9,
+            42.0,
+            -78.4,
+            45.0
+          ],
+          "bboxSR": 3857,
+          "size": [
+            512,
+            512
+          ],
+          "httpStatus": 200,
+          "contentType": "image/png",
+          "testedOrigin": "http://127.0.0.1:8000",
+          "accessControlAllowOrigin": "http://127.0.0.1:8000",
+          "bytes": 30294,
+          "visiblePixels": 11586,
+          "configuredColourPixels": {
+            "Earth science ANSI": 1739,
+            "Life science ANSI": 7270,
+            "Candidate earth science ANSI": 174,
+            "Candidate life science ANSI": 1514
+          },
+          "rendererSha256": "21f94b4e3d9b2e43e610ece17af3f22a8336d8aeb3832c97d206fb9b2caa411a",
+          "rendering": "tools/category_styles.py output; fill alpha 0.38; outline alpha 0.85 and width 0.7"
+        }
+      }
+    },
+    "crown": {
+      "classField": "DESIGNATION_ENG",
+      "legendTitle": "Crown land policy designations",
+      "legendNote": "Published policy designation · Policy reports describe permitted uses.",
+      "fallbackColor": "#64748b",
+      "legend": [
+        {
+          "value": "General Use Area",
+          "label": "General use area",
+          "color": "#8c564b"
+        },
+        {
+          "value": "Provincial Park",
+          "label": "Provincial park",
+          "color": "#2ca02c"
+        },
+        {
+          "value": "Conservation Reserve",
+          "label": "Conservation reserve",
+          "color": "#9467bd"
+        },
+        {
+          "value": "Enhanced Management Area",
+          "label": "Enhanced management area",
+          "color": "#ff7f0e"
+        },
+        {
+          "value": "Wilderness Area",
+          "label": "Wilderness area",
+          "color": "#1f77b4"
+        },
+        {
+          "value": "Forest Reserve",
+          "label": "Forest reserve",
+          "color": "#17becf"
+        },
+        {
+          "value": "Provincial Wildlife Area",
+          "label": "Provincial wildlife area",
+          "color": "#d62728"
+        },
+        {
+          "value": "Protected Area - Far North",
+          "label": "Protected area — Far North",
+          "color": "#e377c2"
+        },
+        {
+          "value": "Recommended Provincial Park",
+          "label": "Recommended provincial park",
+          "color": "#bcbd22"
+        },
+        {
+          "value": "Recommended Conservation Reserve",
+          "label": "Recommended conservation reserve",
+          "color": "#d4a017"
+        },
+        {
+          "value": null,
+          "label": "Unspecified",
+          "color": "#64748b",
+          "default": true
+        }
+      ],
+      "provenance": {
+        "publisher": "Geospatial Ontario",
+        "source": "https://data.ontario.ca/en/dataset/crown-land-use-policy-area-provincial",
+        "service": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open06/MapServer",
+        "layer": 5,
+        "metadata": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open06/MapServer/5?f=pjson",
+        "checked": "2026-11-18",
+        "field": "DESIGNATION_ENG",
+        "statistics": {
+          "where": "1=1",
+          "groupByFieldsForStatistics": "DESIGNATION_ENG",
+          "statisticType": "count",
+          "onStatisticField": "OBJECTID",
+          "returnGeometry": false
+        },
+        "categoryCounts": {
+          "Recommended Provincial Park": 18,
+          "Enhanced Management Area": 143,
+          "Protected Area - Far North": 9,
+          "Wilderness Area": 33,
+          "Conservation Reserve": 305,
+          "Provincial Park": 342,
+          "General Use Area": 345,
+          "Forest Reserve": 31,
+          "Provincial Wildlife Area": 17,
+          "Recommended Conservation Reserve": 14
+        },
+        "missingCategoryFeatures": 4,
+        "totalFeatures": 1261,
+        "supportsDynamicLayers": true,
+        "renderCheck": {
+          "checked": "2026-11-18",
+          "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open06/MapServer/export",
+          "method": "POST",
+          "bbox_epsg4326": [
+            -80.11,
+            44.68,
+            -78.75,
+            45.65
+          ],
+          "bboxSR": 3857,
+          "size": [
+            512,
+            512
+          ],
+          "httpStatus": 200,
+          "contentType": "image/png",
+          "testedOrigin": "null",
+          "accessControlAllowOrigin": "null",
+          "bytes": 48650,
+          "visiblePixels": 235234,
+          "configuredColourPixels": {
+            "General use area": 188845,
+            "Provincial park": 19568,
+            "Conservation reserve": 9415,
+            "Enhanced management area": 8737,
+            "Wilderness area": 0,
+            "Forest reserve": 10,
+            "Provincial wildlife area": 620,
+            "Protected area — Far North": 0,
+            "Recommended provincial park": 6,
+            "Recommended conservation reserve": 0,
+            "Unspecified": 0
+          },
+          "rendererSha256": "0c27842e1bb8b9bd1aa88fedfe57f5e0cc24c1b8cde2b85254a857a08e70cb2b",
+          "rendering": "tools/category_styles.py output; fill alpha 0.38; outline alpha 0.85 and width 0.7"
+        }
+      }
+    },
+    "built_up": {
+      "legendTitle": "Built-up areas",
+      "legendNote": "",
+      "legend": [
+        {
+          "shape": "polygon",
+          "label": "Built-up areas",
+          "color": "#d98f39",
+          "fillOpacity": 0.35,
+          "strokeColor": "#9e611b"
+        }
+      ],
+      "provenance": {
+        "publisher": "Geospatial Ontario",
+        "source": "https://data.ontario.ca/en/dataset/built-up-area",
+        "service": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer",
+        "layer": 35,
+        "metadata": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer/35?f=pjson",
+        "checked": "2026-11-18",
+        "geometryType": "esriGeometryPolygon",
+        "publisherRendererFillRGBA": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "method": "Translucent simple fill over the existing public polygon geometry. Colour is a map presentation choice.",
+        "supportsDynamicLayers": true,
+        "metadataSha256": "b53c66fa45fbda5b9e403dbef5e9c3def0414b5350713232c6467f9ee023b6d7",
+        "retrievedUTC": "2026-11-18T19:53:32+00:00",
+        "renderCheck": {
+          "checked": "2026-11-18",
+          "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer/export",
+          "method": "POST",
+          "bbox_epsg4326": [
+            -80.6,
+            43.35,
+            -79.0,
+            44.0
+          ],
+          "bboxSR": 3857,
+          "size": [
+            512,
+            512
+          ],
+          "httpStatus": 200,
+          "contentType": "image/png",
+          "testedOrigin": "null",
+          "accessControlAllowOrigin": "null",
+          "bytes": 75162,
+          "imageSha256": "240e663e9d2de0969088f08f51d70dfb4f696ab58f5edb9d7194ce21d5d3a8c8",
+          "visiblePixels": 48718,
+          "interiorFillPixels": 18798,
+          "expectedFillRGBA": [
+            217,
+            143,
+            57,
+            89
+          ],
+          "expectedOutlineRGBA": [
+            158,
+            97,
+            27,
+            217
+          ],
+          "rendererSha256": "798ecfedba209736ea641d4e8fd0abc6102c080bca6b2db9401779d40e9adc6a"
+        }
+      }
+    },
+    "buildings": {
+      "legendTitle": "Mapped building footprints",
+      "legendNote": "",
+      "legend": [
+        {
+          "shape": "polygon",
+          "label": "Mapped building footprints",
+          "color": "#596f87",
+          "fillOpacity": 0.6,
+          "strokeColor": "#34485e"
+        }
+      ],
+      "provenance": {
+        "publisher": "Geospatial Ontario",
+        "source": "https://data.ontario.ca/en/dataset/building-to-scale",
+        "service": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer",
+        "layer": 34,
+        "metadata": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer/34?f=pjson",
+        "checked": "2026-11-18",
+        "geometryType": "esriGeometryPolygon",
+        "publisherRendererFillRGBA": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "method": "Translucent simple fill over the existing public polygon geometry. Colour is a map presentation choice.",
+        "supportsDynamicLayers": true,
+        "metadataSha256": "1e9513b0b7727bf202b39c10d9f86e79cb38e904d43aad9c3d656c33727821ed",
+        "retrievedUTC": "2026-11-18T19:53:32+00:00",
+        "renderCheck": {
+          "checked": "2026-11-18",
+          "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer/export",
+          "method": "POST",
+          "bbox_epsg4326": [
+            -79.39,
+            43.64,
+            -79.37,
+            43.66
+          ],
+          "bboxSR": 3857,
+          "size": [
+            512,
+            512
+          ],
+          "httpStatus": 200,
+          "contentType": "image/png",
+          "testedOrigin": "null",
+          "accessControlAllowOrigin": "null",
+          "bytes": 4087,
+          "imageSha256": "9d2b3fff84307f3a6cdffd608eebbb7c71f3a63329e29481c8a8acb652b340f8",
+          "visiblePixels": 3928,
+          "interiorFillPixels": 3225,
+          "expectedFillRGBA": [
+            89,
+            111,
+            135,
+            153
+          ],
+          "expectedOutlineRGBA": [
+            52,
+            72,
+            94,
+            217
+          ],
+          "rendererSha256": "3e1a73bd21e92666a36d305f4b40ed7ed548e260c3deb083c6c5ebf29a8b0859"
+        }
+      }
+    },
+    "airports": {
+      "legendTitle": "Airports & aerodromes",
+      "legendNote": "",
+      "legend": [
+        {
+          "shape": "polygon",
+          "label": "Airports & aerodromes",
+          "color": "#4f83cc",
+          "fillOpacity": 0.35,
+          "strokeColor": "#28598f"
+        }
+      ],
+      "provenance": {
+        "publisher": "Geospatial Ontario",
+        "source": "https://data.ontario.ca/en/dataset/official-airports",
+        "service": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open05/MapServer",
+        "layer": 0,
+        "metadata": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open05/MapServer/0?f=pjson",
+        "checked": "2026-11-18",
+        "geometryType": "esriGeometryPolygon",
+        "publisherRendererFillRGBA": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "method": "Translucent simple fill over the existing public polygon geometry. Colour is a map presentation choice.",
+        "supportsDynamicLayers": true,
+        "metadataSha256": "8c1ed1e6ff9008d0b46336dda8cbdf71e8d318f4c9b21926582a47b8f4e5f185",
+        "retrievedUTC": "2026-11-18T19:53:32+00:00",
+        "renderCheck": {
+          "checked": "2026-11-18",
+          "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open05/MapServer/export",
+          "method": "POST",
+          "bbox_epsg4326": [
+            -79.66,
+            43.65,
+            -79.57,
+            43.71
+          ],
+          "bboxSR": 3857,
+          "size": [
+            512,
+            512
+          ],
+          "httpStatus": 200,
+          "contentType": "image/png",
+          "testedOrigin": "null",
+          "accessControlAllowOrigin": "null",
+          "bytes": 5310,
+          "imageSha256": "8a91914abbe937c2bf41960794d4dec1d23b42e80cdfa2b22803547fb5368a81",
+          "visiblePixels": 75855,
+          "interiorFillPixels": 74909,
+          "expectedFillRGBA": [
+            79,
+            131,
+            204,
+            89
+          ],
+          "expectedOutlineRGBA": [
+            40,
+            89,
+            143,
+            217
+          ],
+          "rendererSha256": "14e3807f1d5fa184119a6361f8907cac42d2d03eb367aa0bf618038603236884"
+        }
+      }
+    },
+    "reserve": {
+      "legendTitle": "First Nation reserve boundaries",
+      "legendNote": "",
+      "legend": [
+        {
+          "shape": "polygon",
+          "label": "First Nation reserve boundaries",
+          "color": "#b84f85",
+          "fillOpacity": 0.35,
+          "strokeColor": "#85325d"
+        }
+      ],
+      "provenance": {
+        "publisher": "Geospatial Ontario",
+        "source": "https://open.canada.ca/data/en/dataset/80e642cc-c153-4b6d-9b10-92f4d4aaff4e",
+        "service": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open03/MapServer",
+        "layer": 12,
+        "metadata": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open03/MapServer/12?f=pjson",
+        "checked": "2026-11-18",
+        "geometryType": "esriGeometryPolygon",
+        "publisherRendererFillRGBA": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "method": "Translucent simple fill over the existing public polygon geometry. Colour is a map presentation choice.",
+        "supportsDynamicLayers": true,
+        "metadataSha256": "c579b36d572b5008459d6f538140c0a100046050b4e0f291913522614e30178b",
+        "retrievedUTC": "2026-11-18T19:53:32+00:00",
+        "renderCheck": {
+          "checked": "2026-11-18",
+          "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open03/MapServer/export",
+          "method": "POST",
+          "bbox_epsg4326": [
+            -80.4,
+            42.94,
+            -79.83,
+            43.23
+          ],
+          "bboxSR": 3857,
+          "size": [
+            512,
+            512
+          ],
+          "httpStatus": 200,
+          "contentType": "image/png",
+          "testedOrigin": "null",
+          "accessControlAllowOrigin": "null",
+          "bytes": 8771,
+          "imageSha256": "d7ef52903d8bd634da7a48b695dfe8ac8209c06d9dc1800c7a5f7b22a79716be",
+          "visiblePixels": 26549,
+          "interiorFillPixels": 23561,
+          "expectedFillRGBA": [
+            184,
+            79,
+            133,
+            89
+          ],
+          "expectedOutlineRGBA": [
+            133,
+            50,
+            93,
+            217
+          ],
+          "rendererSha256": "99f962c139e33cd1d1c54cc0fda56ad270fbc6a7697c04190916adcea89b894b"
+        }
+      }
+    },
+    "natural_heritage": {
+      "legendTitle": "Provincial natural heritage systems",
+      "legendNote": "",
+      "legend": [
+        {
+          "shape": "polygon",
+          "label": "Provincial natural heritage systems",
+          "color": "#4d8d50",
+          "fillOpacity": 0.32,
+          "strokeColor": "#2d6031"
+        }
+      ],
+      "provenance": {
+        "publisher": "Geospatial Ontario",
+        "source": "https://data.ontario.ca/en/dataset/natural-heritage-system-areas",
+        "service": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open06/MapServer",
+        "layer": 22,
+        "metadata": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open06/MapServer/22?f=pjson",
+        "checked": "2026-11-18",
+        "geometryType": "esriGeometryPolygon",
+        "publisherRendererFillRGBA": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "method": "Translucent simple fill over the existing public polygon geometry. Colour is a map presentation choice.",
+        "supportsDynamicLayers": true,
+        "metadataSha256": "1f15f23f565dee8ff28f6ca2264f2c679c0f26e04aff196d18b85764b6b6bed6",
+        "retrievedUTC": "2026-11-18T19:53:32+00:00",
+        "renderCheck": {
+          "checked": "2026-11-18",
+          "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open06/MapServer/export",
+          "method": "POST",
+          "bbox_epsg4326": [
+            -81.9,
+            42.0,
+            -78.4,
+            45.0
+          ],
+          "bboxSR": 3857,
+          "size": [
+            512,
+            512
+          ],
+          "httpStatus": 200,
+          "contentType": "image/png",
+          "testedOrigin": "null",
+          "accessControlAllowOrigin": "null",
+          "bytes": 48575,
+          "imageSha256": "38ff664a47f817f536e689fb7bd6685bd167e182943eed64febd5c18087eca5b",
+          "visiblePixels": 45386,
+          "interiorFillPixels": 22092,
+          "expectedFillRGBA": [
+            77,
+            141,
+            80,
+            82
+          ],
+          "expectedOutlineRGBA": [
+            45,
+            96,
+            49,
+            217
+          ],
+          "rendererSha256": "02df3d10f8231bce84b6c4740c4bba496bc63c457853d72f3bdb1f1aed86510e"
+        }
+      }
+    }
+  }
+}

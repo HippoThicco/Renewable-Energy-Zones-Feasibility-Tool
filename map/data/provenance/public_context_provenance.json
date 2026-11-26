@@ -1,0 +1,58 @@
+{
+  "prepared_utc": "2026-11-18T17:32:19+00:00",
+  "provider": "Geospatial Ontario / Ontario Ministry of Agriculture, Food and Agribusiness",
+  "layers": {
+    "agri_base_ggh": {
+      "catalogue": "https://www.arcgis.com/sharing/rest/content/items/dcd2ec8a0da34f3fae280103a46b6a63/info/metadata/metadata.xml?format=default&output=html",
+      "download": "https://ws.gisetl.lrc.gov.on.ca/fmedatadownload/Packages/AgriculturalLandBaseGGH.zip",
+      "source_geodatabase_layer": "Agricultural_Land_Base_GGH",
+      "source_archive_sha256": "66e4e4811ef920103ebe37b01a1c39e01cc40d7340e31aebf30e448571641c66",
+      "designation_field": "Identification",
+      "release": "2018-02-09",
+      "licence": "Open Government Licence – Ontario",
+      "generalization": "20 metres in source CRS, topology-preserving; WGS84 coordinates",
+      "source_geometry_repairs": 30,
+      "projected_geometry_repairs": 3,
+      "category_counts": {
+        "Prime Agricultural Area": 781,
+        "Specialty Crop Area": 26,
+        "Candidate Area": 1969
+      },
+      "feature_count": 2776,
+      "snapshot_file": "agricultural-land-base-ggh-2018.geojson",
+      "snapshot_sha256": "69d63c9de6d21b67cd428ffa5d5b4846bb3d94614ebf3c0d02514ce00f531fae",
+      "snapshot_bytes": 3803056
+    },
+    "municipal": {
+      "catalogue": "https://data.ontario.ca/en/dataset/lower-tier-and-single-tier-municipal-boundaries",
+      "layer": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open03/MapServer/14",
+      "query_url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open03/MapServer/14/query?f=geojson&where=1%3D1&outFields=OBJECTID%2CMUNICIPAL_NAME%2CMUNICIPAL_NAME_SHORTFORM%2CMUNICIPAL_TYPE%2CMUNICIPAL_AREA_EXTENT_TYPE%2CUPPER_TIER_MUNICIPALITY%2CMUNID%2CMAH_CODE%2COGF_ID&outSR=4326&returnGeometry=true&maxAllowableOffset=0.001&geometryPrecision=5&orderByFields=OBJECTID+ASC&resultRecordCount=1000",
+      "licence": "Open Government Licence – Ontario",
+      "source_feature_count": 685,
+      "excluded_properties": {
+        "MUNICIPAL_AREA_EXTENT_TYPE": "Water"
+      },
+      "source_response_sha256": "615163f2be362777b8493ac15b3620126c4c3db923536ca5114e98253f66cadc",
+      "display_geometry_repairs": 127,
+      "unique_municipal_ids": 414,
+      "feature_count": 526,
+      "snapshot_file": "ontario-municipalities-land.geojson",
+      "snapshot_sha256": "696b8689c64ae7879363544561252dbe2a346af97d547dca8c0d80960eae128a",
+      "snapshot_bytes": 3382205
+    },
+    "specialty": {
+      "catalogue": "https://data.ontario.ca/en/dataset/greenbelt-specialty-crop-areas",
+      "layer": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open06/MapServer/19",
+      "query_url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open06/MapServer/19/query?f=geojson&where=1%3D1&outFields=OBJECTID%2CCROP_LAND_DESIGNATION%2COGF_ID&outSR=4326&returnGeometry=true&maxAllowableOffset=0.0001&geometryPrecision=5&orderByFields=OBJECTID+ASC&resultRecordCount=1000",
+      "licence": "Open Government Licence – Ontario",
+      "source_feature_count": 4,
+      "excluded_properties": {},
+      "source_response_sha256": "b6ed8f79a79aab618daa6f92ecc8f7dbd7bbfb1f9da07a661ae97498133313f1",
+      "display_geometry_repairs": 0,
+      "feature_count": 4,
+      "snapshot_file": "greenbelt-specialty-crops.geojson",
+      "snapshot_sha256": "9276a8c23ef491912f4f19297d23a320d96560a84f325a8e7de1f42fa762d507",
+      "snapshot_bytes": 30459
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "ontario": {
+    "service": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open03/MapServer/0",
+    "where": "1=1",
+    "query": {
+      "where": "1=1",
+      "f": "geojson",
+      "outSR": 4326,
+      "returnGeometry": "true",
+      "geometryPrecision": 5,
+      "outFields": "OBJECTID,OFFICIAL_NAME",
+      "orderByFields": "OBJECTID ASC",
+      "maxAllowableOffset": 0.002
+    },
+    "source_feature_count": 1,
+    "display_feature_count": 1,
+    "file": "ontario.geojson",
+    "bytes": 30753,
+    "sha256": "545fa39d4213a8504237eb4347823f58820f129bff37001503f2414acc7cd243",
+    "retrieved_utc": "2026-11-18T16:12:07+00:00"
+  },
+  "hydro_lines": {
+    "service": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open05/MapServer/11",
+    "where": "CLASS_SUBTYPE_NUM IN (1114,1429)",
+    "query": {
+      "where": "CLASS_SUBTYPE_NUM IN (1114,1429)",
+      "f": "geojson",
+      "outSR": 4326,
+      "returnGeometry": "true",
+      "geometryPrecision": 5,
+      "outFields": "OBJECTID,CLASS_SUBTYPE,OGF_ID,OPERATING_STATUS_IND,LOCATION_ACCURACY",
+      "orderByFields": "OBJECTID ASC",
+      "maxAllowableOffset": 0.00045
+    },
+    "source_feature_count": 2019,
+    "display_feature_count": 2019,
+    "file": "hydro_lines.geojson",
+    "bytes": 640020,
+    "sha256": "bcdd1263f6813acb47aa051b905445590a54388e8e5561b169523faec9228177",
+    "retrieved_utc": "2026-11-18T16:12:07+00:00"
+  },
+  "hydro_sites": {
+    "service": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open05/MapServer/10",
+    "where": "CLASS_SUBTYPE_NUM=1115",
+    "query": {
+      "where": "CLASS_SUBTYPE_NUM=1115",
+      "f": "geojson",
+      "outSR": 4326,
+      "returnGeometry": "true",
+      "geometryPrecision": 5,
+      "outFields": "OBJECTID,CLASS_SUBTYPE,OGF_ID,LOCATION_DESCR,OPERATING_STATUS_IND,LOCATION_ACCURACY",
+      "orderByFields": "OBJECTID ASC"
+    },
+    "source_feature_count": 395,
+    "display_feature_count": 395,
+    "file": "hydro_sites.geojson",
+    "bytes": 78166,
+    "sha256": "3028108e846a6ef1eb1d06217ad22575b1b35c4bf4ef1cef621f62f79ab445ff",
+    "retrieved_utc": "2026-11-18T16:12:07+00:00"
+  },
+  "wind_turbines": {
+    "service": "https://maps-cartes.services.geo.ca/server_serveur/rest/services/NRCan/wind_turbine_database2_en/MapServer/7",
+    "where": "1=1",
+    "query": {
+      "where": "1=1",
+      "f": "geojson",
+      "outSR": 4326,
+      "returnGeometry": "true",
+      "geometryPrecision": 5,
+      "outFields": "OBJECTID,Project_Name,Turbine_Identifier,Model,Turbine_Rated_Capacity_kW,Hub_Height_m,Commissioning",
+      "orderByFields": "OBJECTID ASC"
+    },
+    "source_feature_count": 2712,
+    "display_feature_count": 2712,
+    "file": "wind_turbines.geojson",
+    "bytes": 659042,
+    "sha256": "ff41a73dfab3f299c6fe4cf7749adfaf856e99c36f88b516e10b685df17ae124",
+    "retrieved_utc": "2026-11-18T16:12:08+00:00"
+  },
+  "clean_generation": {
+    "service": "https://geoappext.nrcan.gc.ca/arcgis/rest/services/Energy/clean_energy_generating_stations_fgp/MapServer/0",
+    "where": "PROVTERR='ON'",
+    "query": {
+      "where": "PROVTERR='ON'",
+      "f": "geojson",
+      "outSR": 4326,
+      "returnGeometry": "true",
+      "geometryPrecision": 5,
+      "outFields": "OBJECTID,STATION,STATION_OW,MEGAWATTS,CLEAN_TYPE,COM_DATE2",
+      "orderByFields": "OBJECTID ASC"
+    },
+    "source_feature_count": 458,
+    "display_feature_count": 458,
+    "file": "clean_generation.geojson",
+    "bytes": 124660,
+    "sha256": "0abdfe93a2d295ceeb9b3825dc5a64f676756464dbc56ba7db06b0e65076199f",
+    "retrieved_utc": "2026-11-18T16:13:08+00:00"
+  }
+}

@@ -1,0 +1,13 @@
+@font-face{font-family:IESOHeader;src:url("__FONT_REGULAR__") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:IESOHeader;src:url("__FONT_BOLD__") format("woff2");font-weight:700;font-display:swap}
+html,body{height:100%;width:100%;margin:0}
+body{display:flex;flex-direction:column;overflow:hidden}
+.ieso-map-header{box-sizing:border-box;flex:0 0 auto;position:relative;z-index:1100;display:grid;grid-template-columns:170px minmax(0,1fr) 170px;align-items:center;min-height:95px;padding:10px 18px;background:#fff;color:#333;border-bottom:1px solid #ddd;font-family:IESOHeader,Arial,sans-serif}
+.ieso-map-logo{display:block;width:150px;height:69px;object-fit:contain;object-position:left center}
+.ieso-map-heading{text-align:center;grid-column:2;min-width:0}
+.ieso-map-heading h1{margin:0;font-size:24px;font-weight:700;line-height:1.15}
+.ieso-map-classification{margin:6px 0 0;font-size:13px;line-height:1.35;color:#444}
+.map-viewport{position:relative;flex:1 1 auto;min-height:0;isolation:isolate}
+#map{height:100%;width:100%}
+@media(max-width:900px){.ieso-map-header{grid-template-columns:150px minmax(0,1fr) 150px}.ieso-map-heading h1{font-size:21px}}
+@media(max-width:640px){.ieso-map-header{grid-template-columns:minmax(0,1fr);gap:6px;min-height:132px;padding:8px 12px}.ieso-map-logo{width:122px;height:56px}.ieso-map-heading{grid-column:1}.ieso-map-heading h1{font-size:20px}.ieso-map-classification{font-size:12px;margin-top:4px}}

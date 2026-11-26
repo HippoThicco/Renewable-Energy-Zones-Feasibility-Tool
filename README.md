@@ -10,6 +10,12 @@ ENG 4000 Capstone, Group 17, Lassonde School of Engineering, York University. Fa
 
 Ontario's 2026 Annual Planning Outlook projects demand rising to ~250 TWh by 2050. Midgard's review of IESO planning recommended evaluating REZs as part of least-regrets planning. The relevant public data (resource atlases, IESO guidance, Ontario geospatial layers) is spread across sources with different formats, periods and resolutions. This tool brings them into one traceable, explainable early-stage comparison.
 
+## Repository layout
+
+| Path | Contents |
+|---|---|
+| [map/](map/) | Ontario REZ Screening Map: Folium builder, interactive viewer, public data snapshots with provenance. See [map/README.md](map/README.md) for setup. |
+
 ## Architecture (planned)
 
 Selected concept: **GIS screening plus selected connection and energy case studies** (Concept C). The fallback is screening only (Concept B).
@@ -60,7 +66,7 @@ The exact software packages and level of network detail are still under review.
 - Global Solar Atlas, NASA POWER hourly API
 - Ontario Hydro Network (waterbodies), Ontario Utility Line dataset
 
-Licences and permitted reuse are checked before any dataset is used. Raw datasets are not committed to this repository.
+Licences and permitted reuse are checked before any dataset is used. Only small, openly licensed snapshots (with provenance records) are committed; credentials and generated outputs are not.
 
 ## Team
 

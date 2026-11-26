@@ -1,0 +1,40 @@
+{
+  "source_url": "https://ftp.maps.canada.ca/pub/nrcan_rncan/Solar-energy_Energie-solaire/average%20daily%20insolation/GeoTIFFs/NRCan_Canada_Daily-Average_Insolation_1998-2022_H+00_S+00.tif.aux.zip",
+  "source_archive_sha256": "b8ef59e89b56d5dfe39e7bbba5748f6386bda88173fadf266e74a4b065061e08",
+  "source_raster": "NRCan_Canada_Daily-Average_Insolation_1998-2022_H+00_S+00.tif",
+  "source_band": 1,
+  "source_data_version": "1998\u20132022 annual average, horizontal surface",
+  "source_reference": "https://open.canada.ca/data/dataset/1ab9f334-1e24-468b-bdc5-c086b3c19c8a",
+  "license": "Open Government Licence \u2013 Canada",
+  "license_url": "https://open.canada.ca/en/open-government-licence-canada",
+  "units": "kWh/m\u00b2/day",
+  "source_pixel_spacing_degrees": 0.09999999999999432,
+  "display_crs": "EPSG:3857",
+  "display_bounds_epsg4326": [
+    -95.25,
+    41.6,
+    -74.3,
+    57.05
+  ],
+  "display_bounds_epsg3857": [
+    -10603181.498059308,
+    5101248.438166104,
+    -8271038.165940226,
+    7770345.112766894
+  ],
+  "display_width": 1660,
+  "display_height": 1900,
+  "valid_display_pixels": 1335828,
+  "display_percentiles": {
+    "min": 2.8202452659606934,
+    "p05": 3.0089214563369753,
+    "median": 3.3196332454681396,
+    "p95": 3.7720499634742737,
+    "max": 3.934436559677124
+  },
+  "boundary_clipped": true,
+  "boundary_sha256": "545fa39d4213a8504237eb4347823f58820f129bff37001503f2414acc7cd243",
+  "output_sha256": "316576546a64f5111ab043e6fdbf04a087d6638edac60bd03c8fc8bacc83c672",
+  "values_sha256": "29579deb005e18e579a372d4aaebac8381efadc07a0fa765d25f51cfe2178ecf",
+  "values_encoding": "Unsigned 16-bit value stored in red then green, divided by 100. Zero alpha marks nodata."
+}

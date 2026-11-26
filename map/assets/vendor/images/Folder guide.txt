@@ -1,0 +1,3 @@
+Inside: Marker, layer-button and shadow pictures.
+Purpose: Supplies default Leaflet icons.
+Map effect: Shows map markers and layer-button images.

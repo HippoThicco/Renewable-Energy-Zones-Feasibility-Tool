@@ -1,0 +1,102 @@
+{
+  "date": "2026-11-18",
+  "sample_format": "zoom, x, y",
+  "providers": {
+    "carto": true,
+    "google": false
+  },
+  "checks": {
+    "voyager": {
+      "status": 200,
+      "sample": [
+        8,
+        71,
+        93
+      ],
+      "sha256": "21d1ece15da8bb239fdbe4b3f06ea1202af9c6b0aa6f5262629517c3908c7f76",
+      "bytes": 18141
+    },
+    "dark_mode": {
+      "status": 200,
+      "sample": [
+        8,
+        71,
+        93
+      ],
+      "sha256": "cb3d426b4abf37514a815606d5d887b8b45314d4a51641b1c1960bcd79408ccd",
+      "bytes": 13996
+    },
+    "grey_light": {
+      "status": 200,
+      "sample": [
+        8,
+        71,
+        93
+      ],
+      "sha256": "a0323571eb6c6e8bd4d9e2a422cfdef5d07073b0ef34f55517eca1ccbe109c44",
+      "bytes": 13327
+    },
+    "grey_no_labels": {
+      "status": 200,
+      "sample": [
+        8,
+        71,
+        93
+      ],
+      "sha256": "78ca66f770c70a64585ec1d5135cc68b4bc0e1f71a5c7ecc0f0e0ea07ccad70b",
+      "bytes": 10662
+    },
+    "opentopomap": {
+      "status": 200,
+      "sample": [
+        8,
+        71,
+        93
+      ],
+      "sha256": "75c9c800f601648cadf4217a36bdcb32deaac203993c7f4aa3c4c21092ee2d70",
+      "bytes": 34267
+    }
+  },
+  "google_satellite_authenticated": "Official client passed simulated session, tile and copyright checks. A configured credential is needed to check the live Google provider.",
+  "google_satellite_direct": {
+    "date": "2026-11-18",
+    "template": "https://mt1.google.com/vt/lyrs=s&x={x}&y={y}&z={z}",
+    "checks": [
+      {
+        "location": "Toronto",
+        "sample": [
+          9,
+          143,
+          186
+        ],
+        "status": 200,
+        "format": "image/jpeg",
+        "dimensions": [
+          256,
+          256
+        ],
+        "bytes": 14390
+      },
+      {
+        "location": "Ottawa",
+        "sample": [
+          9,
+          148,
+          183
+        ],
+        "status": 200,
+        "format": "image/jpeg",
+        "dimensions": [
+          256,
+          256
+        ],
+        "bytes": 19861
+      }
+    ],
+    "browser_preview": {
+      "selected_basemap": "Google Satellite",
+      "loaded_direct_tiles": 16,
+      "attribution": "Map data © Google"
+    }
+  }
+}

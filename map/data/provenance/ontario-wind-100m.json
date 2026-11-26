@@ -1,0 +1,37 @@
+{
+  "source_url": "https://gwa.cdn.nazkamapps.com/country_tifs_v4/CAN_wind-speed_100m.tif",
+  "source_data_version": "Global Wind Atlas 4.0 (2008\u20132017 climatology)",
+  "source_reference": "https://globalwindatlas.info/en/download/gis-files",
+  "license": "CC BY 4.0",
+  "license_url": "https://globalwindatlas.info/about/TermsOfUse",
+  "units": "m/s at 100 m above ground",
+  "source_pixel_spacing_degrees": 0.0025,
+  "display_crs": "EPSG:3857",
+  "display_bounds_epsg4326": [
+    -95.25,
+    41.6,
+    -74.3,
+    57.05
+  ],
+  "display_bounds_epsg3857": [
+    -10603181.498059308,
+    5101248.438166104,
+    -8271038.165940226,
+    7770345.112766894
+  ],
+  "display_width": 1660,
+  "display_height": 1900,
+  "valid_display_pixels": 1334877,
+  "display_percentiles": {
+    "min": 4.159029006958008,
+    "p05": 5.778586769104004,
+    "median": 6.63226318359375,
+    "p95": 8.110118675231933,
+    "max": 9.579310417175293
+  },
+  "boundary_clipped": true,
+  "boundary_sha256": "545fa39d4213a8504237eb4347823f58820f129bff37001503f2414acc7cd243",
+  "output_sha256": "d3b9aa0d76aeee4e3b90cb608f5d9dd15eaa557c7776bd58092cf971d53225f0",
+  "values_sha256": "1daeffe46463a8e7f99e5fc2848a309c19a67325697948c67fa9cfae7e35059e",
+  "values_encoding": "Unsigned 16-bit value stored in red then green, divided by 100. Zero alpha marks nodata."
+}

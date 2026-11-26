@@ -1,0 +1,410 @@
+{
+  "layers": {
+    "soil_cli": {
+      "legend": [
+        {
+          "label": "Unclassified",
+          "file": "assets/legends/soil_cli-1.png"
+        },
+        {
+          "label": "Class 1",
+          "file": "assets/legends/soil_cli-2.png"
+        },
+        {
+          "label": "Class 2",
+          "file": "assets/legends/soil_cli-3.png"
+        },
+        {
+          "label": "Class 3",
+          "file": "assets/legends/soil_cli-4.png"
+        },
+        {
+          "label": "Class 4",
+          "file": "assets/legends/soil_cli-5.png"
+        },
+        {
+          "label": "Class 5",
+          "file": "assets/legends/soil_cli-6.png"
+        },
+        {
+          "label": "Class 6",
+          "file": "assets/legends/soil_cli-7.png"
+        },
+        {
+          "label": "Class 7",
+          "file": "assets/legends/soil_cli-8.png"
+        },
+        {
+          "label": "Organic Soil",
+          "file": "assets/legends/soil_cli-9.png"
+        },
+        {
+          "label": "Water",
+          "file": "assets/legends/soil_cli-10.png"
+        }
+      ],
+      "requests": [
+        {
+          "url": "https://ws.lioservices.lrc.gov.on.ca/arcgis4/rest/services/AIA/AIA_Map/MapServer/legend?f=json",
+          "effective_url": "https://ws.lioservices.lrc.gov.on.ca/arcgis4/rest/services/AIA/AIA_Map/MapServer/legend?f=json",
+          "http_status": 200,
+          "content_type": "application/json;charset=UTF-8",
+          "retrieved_utc": "2026-11-18T17:48:40+00:00",
+          "bytes": 44608,
+          "sha256": "338a1bc89f06d2a0d06738ffad85f56b290f9d7f909454eb76e70f66c38cbcb2"
+        }
+      ]
+    },
+    "crop_cover": {
+      "legend": [
+        {
+          "label": "Wheats",
+          "file": "assets/legends/crop_cover-1.png"
+        },
+        {
+          "label": "Cereals",
+          "file": "assets/legends/crop_cover-2.png"
+        },
+        {
+          "label": "Oilseeds",
+          "file": "assets/legends/crop_cover-3.png"
+        },
+        {
+          "label": "Pulses",
+          "file": "assets/legends/crop_cover-4.png"
+        },
+        {
+          "label": "Vegetables",
+          "file": "assets/legends/crop_cover-5.png"
+        },
+        {
+          "label": "Fruits",
+          "file": "assets/legends/crop_cover-6.png"
+        },
+        {
+          "label": "Grasses and Forages",
+          "file": "assets/legends/crop_cover-7.png"
+        },
+        {
+          "label": "Other agriculture",
+          "file": "assets/legends/crop_cover-8.png"
+        },
+        {
+          "label": "Wetland",
+          "file": "assets/legends/crop_cover-9.png"
+        },
+        {
+          "label": "Water",
+          "file": "assets/legends/crop_cover-10.png"
+        },
+        {
+          "label": "Forest",
+          "file": "assets/legends/crop_cover-11.png"
+        },
+        {
+          "label": "Other",
+          "file": "assets/legends/crop_cover-12.png"
+        }
+      ],
+      "requests": [
+        {
+          "url": "https://agriculture.canada.ca/imagery-images/rest/services/annual_crop_inventory/2025/ImageServer/legend?f=json&renderingRule=%7B%22rasterFunction%22%3A%22annual_crop_inventory_simplified%22%7D",
+          "effective_url": "https://agriculture.canada.ca/imagery-images/rest/services/annual_crop_inventory/2025/ImageServer/legend?f=json&renderingRule=%7B%22rasterFunction%22%3A%22annual_crop_inventory_simplified%22%7D",
+          "http_status": 200,
+          "content_type": "application/json;charset=UTF-8",
+          "retrieved_utc": "2026-11-18T17:48:40+00:00",
+          "bytes": 4248,
+          "sha256": "cf0b05e4c673a984f45f4ba14342f033cfed942531fe23a857b597dd91f19e6b"
+        }
+      ]
+    },
+    "protected": {
+      "legend": [
+        {
+          "label": "Terrestrial protected area",
+          "file": "assets/legends/protected-1.png"
+        },
+        {
+          "label": "Terrestrial other effective area-based conservation measure",
+          "file": "assets/legends/protected-2.png"
+        },
+        {
+          "label": "Marine protected area",
+          "file": "assets/legends/protected-3.png"
+        },
+        {
+          "label": "Marine other effective area-based conservation measure",
+          "file": "assets/legends/protected-4.png"
+        },
+        {
+          "label": "Not included in statistics",
+          "file": "assets/legends/protected-5.png"
+        }
+      ],
+      "requests": [
+        {
+          "url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/CWS_SCF/CPCAD/MapServer/legend?f=json",
+          "effective_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/CWS_SCF/CPCAD/MapServer/legend?f=json",
+          "http_status": 200,
+          "content_type": "application/json; charset=UTF-8",
+          "retrieved_utc": "2026-11-18T17:48:40+00:00",
+          "bytes": 2317,
+          "sha256": "34261236b103e313bffb00c863c5f0e4ba4bbf7ef89f47555a423a3f6b9fc281"
+        }
+      ]
+    },
+    "wetlands": {
+      "legend": [
+        {
+          "label": "Mapped wetlands",
+          "file": "assets/legends/wetlands-1.png"
+        }
+      ],
+      "requests": [
+        {
+          "url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer/legend?f=json",
+          "effective_url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer/legend?f=json",
+          "http_status": 200,
+          "content_type": "application/json;charset=UTF-8",
+          "retrieved_utc": "2026-11-18T17:48:40+00:00",
+          "bytes": 7891,
+          "sha256": "15a4f313d622eb3c36ce8bc2237b87a2363f88172c25afcdba634b52d858d67f"
+        }
+      ]
+    },
+    "water": {
+      "legend": [
+        {
+          "label": "Waterbodies",
+          "file": "assets/legends/water-1.png"
+        }
+      ],
+      "requests": [
+        {
+          "url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer/legend?f=json",
+          "effective_url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer/legend?f=json",
+          "http_status": 200,
+          "content_type": "application/json;charset=UTF-8",
+          "retrieved_utc": "2026-11-18T17:48:40+00:00",
+          "bytes": 7891,
+          "sha256": "15a4f313d622eb3c36ce8bc2237b87a2363f88172c25afcdba634b52d858d67f"
+        }
+      ]
+    },
+    "streams": {
+      "legend": [
+        {
+          "label": "Watercourses",
+          "file": "assets/legends/streams-1.png"
+        }
+      ],
+      "requests": [
+        {
+          "url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer/legend?f=json",
+          "effective_url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer/legend?f=json",
+          "http_status": 200,
+          "content_type": "application/json;charset=UTF-8",
+          "retrieved_utc": "2026-11-18T17:48:40+00:00",
+          "bytes": 7891,
+          "sha256": "15a4f313d622eb3c36ce8bc2237b87a2363f88172c25afcdba634b52d858d67f"
+        }
+      ]
+    },
+    "ansi": {
+      "legend": [
+        {
+          "label": "Areas of natural & scientific interest",
+          "file": "assets/legends/ansi-1.png"
+        }
+      ],
+      "requests": [
+        {
+          "url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open05/MapServer/legend?f=json",
+          "effective_url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open05/MapServer/legend?f=json",
+          "http_status": 200,
+          "content_type": "application/json;charset=UTF-8",
+          "retrieved_utc": "2026-11-18T17:48:40+00:00",
+          "bytes": 10762,
+          "sha256": "f4be3cdb753ddfa3ce7f2319701f180fe284a27242b3062c9d46b68b4c02f95a"
+        }
+      ]
+    },
+    "natural_heritage": {
+      "legend": [
+        {
+          "label": "Provincial natural heritage systems",
+          "file": "assets/legends/natural_heritage-1.png"
+        }
+      ],
+      "requests": [
+        {
+          "url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open06/MapServer/legend?f=json",
+          "effective_url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open06/MapServer/legend?f=json",
+          "http_status": 200,
+          "content_type": "application/json;charset=UTF-8",
+          "retrieved_utc": "2026-11-18T17:48:40+00:00",
+          "bytes": 9855,
+          "sha256": "bf4140703b6d77b40a3c62cbe996f46defec3c11c102342b3c87f4c331c2c17f"
+        }
+      ]
+    },
+    "slope": {
+      "ramp": {
+        "file": "assets/legends/slope.png",
+        "alt": "Publisher terrain slope legend, degrees from horizontal"
+      },
+      "requests": [
+        {
+          "url": "https://datacube.services.geo.ca/ows/mrdem?service=WMS&version=1.3.0&request=GetLegendGraphic&layer=dtm-slope&style=slope_color&format=image%2Fpng",
+          "effective_url": "https://datacube.services.geo.ca/ows/mrdem?service=WMS&version=1.3.0&request=GetLegendGraphic&layer=dtm-slope&style=slope_color&format=image%2Fpng",
+          "http_status": 400,
+          "content_type": "text/plain; charset=UTF-8",
+          "retrieved_utc": "2026-11-18T17:48:40+00:00",
+          "bytes": 121,
+          "sha256": "260cca9167e8658a5b54b3bf6616211dc1070bee44993e0e5efb5274ed55de5c",
+          "passed": false,
+          "error": "Parameter 'request' has an invalid value of 'GetLegendGraphic'. Needs to be one of: getcapabilities,getmap,getfeatureinfo"
+        },
+        {
+          "url": "https://datacube.services.geo.ca/ows/mrdem?service=WMS&version=1.3.0&request=GetCapabilities",
+          "effective_url": "https://datacube.services.geo.ca/ows/mrdem?service=WMS&version=1.3.0&request=GetCapabilities",
+          "http_status": 200,
+          "content_type": "application/xml; charset=UTF-8",
+          "retrieved_utc": "2026-11-18T17:48:41+00:00",
+          "bytes": 20431,
+          "sha256": "f65f953dcd4b555af57b2bd95834b10a927b10c0412632b7f3e7f288cf6b3988"
+        },
+        {
+          "url": "https://datacube.services.geo.ca/assets/legend/legend_elevation_slope_color.png",
+          "effective_url": "https://datacube.services.geo.ca/assets/legend/legend_elevation_slope_color.png",
+          "http_status": 200,
+          "content_type": "image/png",
+          "retrieved_utc": "2026-11-18T17:48:41+00:00",
+          "bytes": 2240,
+          "sha256": "144fe99cdf984e74b002735298d46035432408d2269a9a74c62a34e876ac6660",
+          "passed": true,
+          "dimensions": [
+            71,
+            176
+          ],
+          "nontransparent_pixels": 12496,
+          "distinct_visible_rgba_colors": 40
+        }
+      ]
+    },
+    "roads": {
+      "legend": [
+        {
+          "label": "Ontario road network",
+          "file": "assets/legends/roads-1.png"
+        }
+      ],
+      "requests": [
+        {
+          "url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open09/MapServer/legend?f=json",
+          "effective_url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open09/MapServer/legend?f=json",
+          "http_status": 200,
+          "content_type": "application/json;charset=UTF-8",
+          "retrieved_utc": "2026-11-18T17:48:41+00:00",
+          "bytes": 12182,
+          "sha256": "73739e6e4f54ae92fd80db6cf822dd6e20447cfd0583cd6f54da4dd9b6afe6e2"
+        }
+      ]
+    },
+    "built_up": {
+      "legend": [
+        {
+          "label": "Built-up areas",
+          "file": "assets/legends/built_up-1.png"
+        }
+      ],
+      "requests": [
+        {
+          "url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer/legend?f=json",
+          "effective_url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer/legend?f=json",
+          "http_status": 200,
+          "content_type": "application/json;charset=UTF-8",
+          "retrieved_utc": "2026-11-18T17:48:40+00:00",
+          "bytes": 7891,
+          "sha256": "15a4f313d622eb3c36ce8bc2237b87a2363f88172c25afcdba634b52d858d67f"
+        }
+      ]
+    },
+    "buildings": {
+      "legend": [
+        {
+          "label": "Mapped building footprints",
+          "file": "assets/legends/buildings-1.png"
+        }
+      ],
+      "requests": [
+        {
+          "url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer/legend?f=json",
+          "effective_url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer/legend?f=json",
+          "http_status": 200,
+          "content_type": "application/json;charset=UTF-8",
+          "retrieved_utc": "2026-11-18T17:48:40+00:00",
+          "bytes": 7891,
+          "sha256": "15a4f313d622eb3c36ce8bc2237b87a2363f88172c25afcdba634b52d858d67f"
+        }
+      ]
+    },
+    "airports": {
+      "legend": [
+        {
+          "label": "Airports & aerodromes",
+          "file": "assets/legends/airports-1.png"
+        }
+      ],
+      "requests": [
+        {
+          "url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open05/MapServer/legend?f=json",
+          "effective_url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open05/MapServer/legend?f=json",
+          "http_status": 200,
+          "content_type": "application/json;charset=UTF-8",
+          "retrieved_utc": "2026-11-18T17:48:40+00:00",
+          "bytes": 10762,
+          "sha256": "f4be3cdb753ddfa3ce7f2319701f180fe284a27242b3062c9d46b68b4c02f95a"
+        }
+      ]
+    },
+    "crown": {
+      "legend": [
+        {
+          "label": "Crown land use policy areas",
+          "file": "assets/legends/crown-1.png"
+        }
+      ],
+      "requests": [
+        {
+          "url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open06/MapServer/legend?f=json",
+          "effective_url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open06/MapServer/legend?f=json",
+          "http_status": 200,
+          "content_type": "application/json;charset=UTF-8",
+          "retrieved_utc": "2026-11-18T17:48:40+00:00",
+          "bytes": 9855,
+          "sha256": "bf4140703b6d77b40a3c62cbe996f46defec3c11c102342b3c87f4c331c2c17f"
+        }
+      ]
+    },
+    "reserve": {
+      "legend": [
+        {
+          "label": "First Nation reserve boundaries",
+          "file": "assets/legends/reserve-1.png"
+        }
+      ],
+      "requests": [
+        {
+          "url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open03/MapServer/legend?f=json",
+          "effective_url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open03/MapServer/legend?f=json",
+          "http_status": 200,
+          "content_type": "application/json;charset=UTF-8",
+          "retrieved_utc": "2026-11-18T17:48:41+00:00",
+          "bytes": 9243,
+          "sha256": "4912f497238b538cabbf56fc371e63e654a57996a90b26d9e15141504ef47769"
+        }
+      ]
+    }
+  }
+}

@@ -1,6 +1,10 @@
 # Local Claude Code settings
 .claude/
 
+# Screening map: credentials and generated output (the built HTML embeds the CARTO key)
+map/assets/carto_basemaps.json
+map/outputs/
+
 # Secrets and environment
 .env
 .env.*

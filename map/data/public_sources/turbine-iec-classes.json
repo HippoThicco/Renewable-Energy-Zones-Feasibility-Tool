@@ -1,0 +1,107 @@
+{
+  "checked": "2026-11-18",
+  "method": "Exact recorded-model lookup against publicly accessible manufacturer-authored specifications. Letters following the Roman class remain in the published designation. Multiple variants spanning different Roman classes remain unverified. No class is inferred from rated capacity, hub height or local wind speed. The lookup describes published model specifications, with installation certificates unverified.",
+  "sources": {
+    "ge_1_5": {
+      "publisher": "GE Energy",
+      "document": "1.5 MW wind turbine, GEA14954C, June 2009",
+      "url": "https://geosci.uchicago.edu/~moyer/GEOS24705/Readings/GEA14954C15-MW-Broch.pdf#page=4",
+      "evidence": "Page 4 technical table pairs 1.5sle with IIA and 1.5xle with IIIB.",
+      "host": "University of Chicago public copy"
+    },
+    "siemens_2_3": {
+      "publisher": "Siemens",
+      "document": "Siemens wind turbine presentation, July 2010",
+      "url": "https://www.cigre.cl/wp-content/uploads/2017/03/SIEMENS_JULIO2010.pdf#page=19",
+      "evidence": "Page 19 identifies SWT-2.3-93 as IIA and SWT-2.3-101 as IIB.",
+      "host": "CIGRE Chile public copy"
+    },
+    "siemens_d3": {
+      "publisher": "Siemens AG",
+      "document": "D3 platform, WPON-B10010-00-7600, 2015",
+      "url": "https://datasheet.datasheetarchive.com/originals/crawler/siemens.com/bb821ee1fa169e09326e46656bb90c9f.pdf#page=4",
+      "evidence": "PDF page 4, printed spread 6–7, lists SWT-3.0-113 and SWT-3.2-113 as IIA.",
+      "host": "Public archive of the manufacturer document"
+    },
+    "vestas_2mw": {
+      "publisher": "Vestas",
+      "document": "2 MW platform brochure, 2014",
+      "url": "https://www.edp.com/sites/default/files/document/2025-04/Arkwright-Summit-ArkwrightApplication_Exhibit7_DrawingsandSpecificationsforVestasV110.pdf",
+      "evidence": "PDF page 16 rates V90-1.8 at IIA. Page 14 rates V100-1.8 at S, with IIIA average and IIA extreme conditions. V100-2.0 on page 12 is IIB, with other platform variants requiring a configuration match.",
+      "host": "EDP public project filing"
+    },
+    "vestas_v82": {
+      "publisher": "Vestas",
+      "document": "V82-1.65 MW MK II general specification, TSD 4000258-01 EN, 2004-10-11",
+      "url": "https://manuals.plus/m/a5c38c19e4cfe8837a922e41ef1e723448e4821867f6284e705c50cffb1315d0.pdf#page=9",
+      "evidence": "Section 31 on page 9 rates both frequency variants at IIb. Other V82 versions have IIA specifications, which remain within Roman Class II.",
+      "host": "Public mirror of the manufacturer specification"
+    },
+    "vestas_v82_lca": {
+      "publisher": "Vestas",
+      "document": "Life cycle assessment of V82-1.65 MW, 2006",
+      "url": "https://www.vestas.com/content/dam/vestas-com/global/en/sustainability/reports-and-ratings/lcas/LCA%20V82165%20MW%20onshore2007.pdf.coredownload.inline.pdf",
+      "evidence": "Manufacturing of tower section describes the 80 m tower as designed for IIA conditions and acknowledges other tower options."
+    },
+    "vestas_v80": {
+      "publisher": "Vestas",
+      "document": "V80-1.8 MW turbine facts",
+      "url": "https://www.pse.com/-/media/PDFs/Vestas_turbine_facts.pdf?hash=7B07463200C2A2454DF8ED3A659C1A99&modified=20210513154430&rev=cecf94a7951e48e8b64a9178fd0807fc",
+      "evidence": "Separate IA and IIA specifications are offered for the same recorded model family.",
+      "host": "Puget Sound Energy public copy"
+    },
+    "vestas_v136": {
+      "publisher": "Vestas",
+      "document": "V136-3.45 MW official specification",
+      "url": "https://www.vestas.ca/en-ca/onshore-wind-turbines/4-mw-platform/V136-3-45-MW",
+      "evidence": "The wind-class specification lists IIIA and IIB. The 3.6 MW power mode is site-specific. Inventory records lack installation certificates."
+    },
+    "enercon_e82": {
+      "publisher": "ENERCON",
+      "document": "E-82 EP2 E2 technical data",
+      "url": "https://assets-global.website-files.com/64c38ca9b1a2e59bd5b7d64a/656d71e0ccc6bb0b43502ef5_ENERCON%20E-82%20EP2%20E2.pdf",
+      "evidence": "Single-page technical specification pairs 2,000/2,300 kW versions with IIA.",
+      "host": "ENERCON document CDN"
+    },
+    "enercon_overview": {
+      "publisher": "ENERCON",
+      "document": "ENERCON product overview, E-44 through E-126",
+      "url": "https://pdf4pro.com/cdn/e-44-e-48-e-53-66e764.pdf",
+      "evidence": "Page 3 rates the 800 kW E-48 at IIA.",
+      "host": "Public mirror of the manufacturer brochure"
+    },
+    "enercon_e101": {
+      "publisher": "ENERCON",
+      "document": "E-101 WEC characteristics in Niagara Region Wind Farm project report",
+      "url": "https://www.boralex.com/sites/default/files/2025-11/nrwf-main-report-appendices-part-2.pdf",
+      "evidence": "Manufacturer characteristics identify the 3,000 kW E-101 model as IIA.",
+      "host": "Boralex public project filing"
+    },
+    "enercon_e92": {
+      "publisher": "ENERCON",
+      "document": "E-92 technical specification in Gaetz Brook Wind Farm filing",
+      "url": "https://novascotia.ca/nse/ea/gaetz-brook-wind-farm/Appendix-A.pdf#page=3",
+      "evidence": "PDF page 3 rates the E-92 2.35 MW model at IEC/EN IIA.",
+      "host": "Government of Nova Scotia public filing"
+    }
+  },
+  "models": {
+    "GE 1.5SLE": {"class": "II", "designation": "IIA", "source": "ge_1_5", "basis": "Published model specification"},
+    "GE 1.5XLE": {"class": "III", "designation": "IIIB", "source": "ge_1_5", "basis": "Published model specification"},
+    "SWT 2.3-93": {"class": "II", "designation": "IIA", "source": "siemens_2_3", "basis": "Published model specification"},
+    "SWT 2.3-101": {"class": "II", "designation": "IIB", "source": "siemens_2_3", "basis": "Published model specification"},
+    "SWT 3.0-113": {"class": "II", "designation": "IIA", "source": "siemens_d3", "basis": "Published model specification"},
+    "SWT 3.2-113": {"class": "II", "designation": "IIA", "source": "siemens_d3", "basis": "Published model specification"},
+    "V90-1.8": {"class": "II", "designation": "IIA", "source": "vestas_2mw", "basis": "Published model specification"},
+    "V82-1.65": {"class": "II", "designation": "IIA / IIB variants", "source": "vestas_v82", "basis": "Published V82 specifications agree on Roman Class II. Mark/version is absent from the inventory.", "supplementary_sources": ["vestas_v82_lca"]},
+    "V100-1.8": {"class": "S", "designation": "S (IIIA average / IIA extreme)", "source": "vestas_2mw", "basis": "Published model specification"},
+    "V80-1.8": {"class": "Unverified", "designation": "IA / IIA variants", "source": "vestas_v80", "basis": "The inventory does not identify the installed IEC variant."},
+    "V100-2.0": {"class": "Unverified", "designation": "IIB / S variants", "source": "vestas_2mw", "basis": "The inventory does not identify the installed IEC variant."},
+    "V136-3.45": {"class": "Unverified", "designation": "IIIA / IIB variants", "source": "vestas_v136", "basis": "The inventory does not identify the installed IEC variant."},
+    "V136-3.6": {"class": "Unverified", "designation": "IIIA / IIB variants", "source": "vestas_v136", "basis": "The site-specific power mode does not resolve the installed IEC variant."},
+    "E82-2.0": {"class": "II", "designation": "IIA", "source": "enercon_e82", "basis": "Published model specification"},
+    "E101-3.0": {"class": "II", "designation": "IIA", "source": "enercon_e101", "basis": "Published 3,000 kW model specification"},
+    "E48-800": {"class": "II", "designation": "IIA", "source": "enercon_overview", "basis": "Published 800 kW model specification"},
+    "E92-2.35": {"class": "II", "designation": "IIA", "source": "enercon_e92", "basis": "Published 2.35 MW model specification"}
+  }
+}

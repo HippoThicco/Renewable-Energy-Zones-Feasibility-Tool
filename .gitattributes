@@ -1,0 +1,9 @@
+* text=auto
+
+# Launchers must keep their native line endings
+*.sh      text eol=lf
+*.command text eol=lf
+*.bat     text eol=crlf
+
+*.png   binary
+*.woff2 binary

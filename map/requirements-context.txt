@@ -1,0 +1,5 @@
+geopandas
+pypdf
+pyogrio
+requests
+shapely>=2
