@@ -2,120 +2,155 @@
 
 > **First-time setup after cloning:** the CARTO key, large raw/prepared screening datasets (`data/screening/raw/`, `data/screening/prepared/`), local run pointers (`current_siting_run.json`, `current_screened_run.json`), and generated `outputs/` (including built HTML maps that embed the CARTO key) are not stored in git. Copy `assets/carto_basemaps.example.json` to `assets/carto_basemaps.json` and add the team's CARTO browser key (or set `REZ_CARTO_KEY`), then run **Build REZ Screening Map** (`python3 build_map.py`) to generate `outputs/Ontario REZ Screening Map.html`.
 
-## Exclusion Sensitivity Explorer, Central Shield 50 m OSM Study & SW Ontario Data Sources Map — 29 November – 1 December 2026
+Public-data geospatial screening, interactive exclusion exploration, and Renewable Energy Zone (REZ) clustering toolkit for onshore wind and ground-mounted utility-scale solar across Ontario.
 
-- **Exclusion Sensitivity Explorer (1 December 2026)**: [build_exclusion_explorer.py](tools/screening/build_exclusion_explorer.py) (launcher: **Open Exclusion Sensitivity Explorer**) builds a standalone real-time interactive exclusion bitmask explorer covering All of Ontario (`986,005 km²`, 14 layers), Central Shield (`42,099 km²`, 13 layers), and Southwestern Ontario (`38,086 km²`, 13 layers) from local screening rasters and manifests.
-- **Central Shield 50 m Hybrid OSM REZ Study (29 November 2026)**: [acquire_central_shield.py](tools/screening/acquire_central_shield.py) and [run_central_shield_screen.py](tools/screening/run_central_shield_screen.py) (launchers: **Open Central Shield OSM REZ Test** and **Open Central Shield Wind No-550m Test**) extend the 50 m OSM + official hybrid screening and clustering pipeline across Parry Sound–Pembroke–North Bay–Orillia (strict `550 m` baseline: `147.88 km²` Solar across 3 HDBSCAN REZs, `6.55 km²` Wind across 3 HDBSCAN REZs; Wind No-550m sensitivity: `42.28 km²` Wind across 5 HDBSCAN REZs).
-- **SW Ontario Data Sources Map (29 November 2026)**: [build_sw_data_sources_map.py](tools/screening/build_sw_data_sources_map.py) (launcher: **Open SW Ontario Data Sources Map**) generates an interactive data-source inventory viewer for the 16-county Southwestern Ontario study domain.
+> **Preliminary screening only.** Outputs are early-stage regional screening results derived from public inventories. They do not represent project approvals, municipal or Indigenous consent, land tenure, environmental/aviation clearances, or confirmed transmission/distribution headroom.
 
-## Southwestern Ontario 50 m Hybrid OSM REZ Screening & Map Update — 29 November 2026
+---
 
-Open **Open REZ Screening Map**, or [the updated single-file map](<outputs/Ontario REZ Screening Map.html>), to inspect all 24 original provincial layers, the provincial siting results, the 11 Nov 28 OSM pilot layers, and **8 Southwestern Ontario 50 m regional layers** (both the strict baseline and the Wind no-550 m building-setback sensitivity layers) together in one place. Use **Zoom to a region → Southwest** to frame all 16 Southwestern Ontario counties/regions from Pelee Island to Tobermory.
+## Quick Start — Launchers & Viewers
 
-To explore the dedicated 4-stage interactive clustering viewers across all **105 Southwestern Ontario municipalities (`37,974.1 km²` land)**:
-- **Strict Baseline (`550 m` Wind setback)**: double-click **Open SW Ontario OSM REZ Test** or open [the strict SW Ontario clustering viewer](<outputs/clustering/2026-11-29-sw-ontario-osm-01/REZ%20Screened%20Clustering.html>) ([County Summary CSV](<outputs/clustering/2026-11-29-sw-ontario-osm-01/County%20Summary.csv>), [Shared Grid Corridors CSV](<outputs/clustering/2026-11-29-sw-ontario-osm-01/Shared%20Grid%20Corridors.csv>)).
-- **Wind No-550 m Building Setback Sensitivity (`0 m` physical buildings only)**: double-click **Open SW Ontario Wind No-550m Test** or open [the Wind no-550 m sensitivity viewer](<outputs/clustering/2026-11-29-sw-ontario-osm-02-wind-no550m/REZ%20Screened%20Clustering.html>) ([County Summary CSV](<outputs/clustering/2026-11-29-sw-ontario-osm-02-wind-no550m/County%20Summary.csv>), [Shared Grid Corridors CSV](<outputs/clustering/2026-11-29-sw-ontario-osm-02-wind-no550m/Shared%20Grid%20Corridors.csv>)) — yields **`94.46 km²` across `177` Wind patches (`≥ 25 ha`, `16` HDBSCAN Wind REZs, `~377.84 MW` illustrative)** while preserving `0 m` physical building footprints, `66/105` WCO unwilling-host exclusions, CLI `1–3` soils, and `O. Reg. 359/09` receptor review flags.
+### Core Launchers (Project Root)
 
-- **Inputs & Clearances (`50 m`, `EPSG:26917`)**: Geofabrik Ontario OSM PBF (`94,916` occupied landuse polygons, `772,388` OSM buildings, `264,602` road/rail segments, `1,224` power lines, `2,159` wind turbines), unified with `4.31M` StatCan ODB v3 + `122k` LIO buildings (`50 m` Solar / `550 m` O. Reg. 359/09 Wind clearances), StatCan 2021 Pop Centres, AAFC 2025 developed cover, `53,553` OMAFA CLI soil polygons (excluding Classes `1–3`), NRCan MRDEM 30 m slope, GGH prime agriculture (Solar), and Sept 2025 WCO unwilling-host exclusions (`66` of `105` municipalities for Wind).
-- **Solar Results (`≥ 5 ha` patches)**: `1,191.68 km²` viable across `4,680` contiguous patches (`246.68 km²` `< 5 ha` filtered slivers; `~41,708.9 MW` illustrative at `~35 MW/km²`, not project approvals). Patch-coherent HDBSCAN ($\alpha = 0.35$) groups dense pockets into **13 regional Solar REZ corridors (`593.91 km²`)** led by Grey, Bruce, Huron, Middlesex, Perth, and Oxford, plus `2,760` standalone outlier patches (`597.77 km²`).
-- **Wind Results (`≥ 25 ha` patches)**: Combining `550 m` residential/building setbacks, `66` WCO unwilling municipalities, and CLI `1–3` prime soil rules leaves **`1.705 km²` (`170.5 ha`) across 6 standalone contiguous pockets** (`~6.82 MW` illustrative at `~4 MW/km²`; `7.41 km²` `< 25 ha` slivers) in Leamington (`2` pockets), Chatham-Kent, Melancthon, Brant, and Thames Centre, with **3 Wind+Solar shared-grid co-location pairs (`≤ 15 km`)**. Zero overlap with developed land, building footprints, or unwilling wind hosts (`0.0000`).
+| Launcher (Mac `.command` / Windows `.bat`) | Target Output / Action |
+|---|---|
+| `Open REZ Screening Map` | Serves and opens the main single-file viewer ([Ontario REZ Screening Map.html](<outputs/Ontario REZ Screening Map.html>)) |
+| `Open Exclusion Sensitivity Explorer` | Opens the interactive real-time exclusion bitmask explorer ([Exclusion Sensitivity Explorer.html](<outputs/screening/2026-11-30-exclusion-explorer/Exclusion Sensitivity Explorer.html>)) |
+| `Build REZ Screening Map` | Rebuilds `outputs/Ontario REZ Screening Map.html` from `build_map.py`, `data/catalogue.json`, and `src/` |
 
-## OpenStreetMap Hybrid Screening, HDBSCAN REZs & Main Map Update — 28 November 2026
+### Regional Viewers (`launchers/regional/`)
 
-Open **Open REZ Screening Map**, or [the updated single-file map](<outputs/Ontario REZ Screening Map.html>), to inspect all 24 original provincial layers, the provincial siting results, and **11 new OpenStreetMap + StatCan 2021 settlement + pilot REZ layers** together in one place. Use the top **Zoom to a region** menu to jump straight to **Pilot: Wellington–Dufferin (OSM)** or **Pilot: Huntsville 100 km² (OSM)**.
+| Launcher | Target Output |
+|---|---|
+| `Open SW Ontario OSM REZ Test` | [SW Ontario strict baseline clustering viewer](<outputs/clustering/2026-11-29-sw-ontario-osm-01/REZ Screened Clustering.html>) |
+| `Open SW Ontario Wind No-550m Test` | [SW Ontario Wind No-550 m sensitivity clustering viewer](<outputs/clustering/2026-11-29-sw-ontario-osm-02-wind-no550m/REZ Screened Clustering.html>) |
+| `Open SW Ontario Data Sources Map` | [SW Ontario Data Sources Map](<outputs/screening/2026-11-29-sw-ontario-data-sources/SW Ontario Data Sources Map.html>) |
+| `Open Central Shield OSM REZ Test` | [Central Shield strict baseline clustering viewer](<outputs/clustering/2026-11-29-central-shield-osm-01/REZ Screened Clustering.html>) |
+| `Open Central Shield Wind No-550m Test` | [Central Shield Wind No-550 m sensitivity clustering viewer](<outputs/clustering/2026-11-29-central-shield-osm-02-wind-no550m/REZ Screened Clustering.html>) |
 
-To inspect the standalone 4-stage clustering viewers directly, open **Open Wellington-Dufferin OSM REZ Test** ([viewer](<outputs/clustering/2026-11-28-wellington-dufferin-osm-02/REZ%20Screened%20Clustering.html>)) or **Open Huntsville OSM REZ Test** ([viewer](<outputs/clustering/2026-11-28-huntsville-osm-02/REZ%20Screened%20Clustering.html>)).
+### Offline Pipeline Runner (`launchers/pipeline/`)
 
-What changed from the Nov 27 tests (eliminating urban/suburban false-positive clusters):
-- **Urban & Occupied Land Use**: Added OpenStreetMap (`residential`, `commercial`, `industrial`, `retail`, `park`, `golf_course`, `school`, `hospital`, `quarry`, `cemetery`, `railway`) via [acquire_osm_pilot.py](tools/screening/acquire_osm_pilot.py), all 298 Ontario 2021 Statistics Canada Population Centres, and AAFC 2025 satellite `Urban / Developed` cover (codes `34`, `35`).
-- **Realistic Physical Clearances**: Excludes mapped ODB + LIO + OSM buildings + `50 m` (solar) or `550 m` O. Reg. 359/09 proxy (wind), physical roads + `20 m` local / `50 m` major highway & active railway corridors, `100 m` existing wind turbines, `30 m` transmission corridors, and `0 m` outward airport buffer (airport grounds only).
-- **Minimum Contiguous Patch Filter & Dual Clustering**: Filters open slivers (`< 5 ha` solar / `< 25 ha` wind) into Amber before clustering, then runs both **Connected Spatial Ward** and **Patch-Coherent Blended HDBSCAN** ($\alpha = 0.35$). Result: **0% developed/building/road overlap** across all surviving candidates (**128.40 km²** solar across 13 HDBSCAN REZs and **0.89 km²** wind in Wellington–Dufferin; **1.58 km²** solar across 2 HDBSCAN REZs + 2 outliers and **0 km²** wind in Huntsville). All historical runs remain preserved untouched.
+- `Run Ontario Siting`: Runs the offline 250 m provincial siting workflow ([provincial.py](tools/screening/provincial.py)).
 
-## Huntsville 100 km² test — 27 November 2026
+*(Superseded Nov 25–28 pilot launchers and viewers remain preserved in `launchers/legacy/` and `outputs/archive/`.)*
 
-Open **Open Huntsville REZ Test**, or [the latest Huntsville footprint comparison](<outputs/clustering/2026-11-27-huntsville-100km2-02/REZ Screened Clustering.html>). It uses the same **10 km × 10 km square** centred near Huntsville Town Hall. The current Ontario map, Wellington–Dufferin outputs and [initial Huntsville test](<outputs/clustering/2026-11-27-huntsville-100km2-01/REZ Screened Clustering.html>) are preserved.
+---
 
-The latest user-directed comparison removes the blanket airport buffer, keeps airport grounds excluded, and excludes all mapped building footprints and physical road crossings. Other reviewed exclusions remain; small fragments are retained. **Wind and solar each retain 9.7308 km²**, with 90.2692 km² excluded. Select either technology and move from **Screening → Geographic groups → Feature groups**. There are no scores or site-approval claims.
+## Latest Capabilities & Regional Results
 
-The public building inventory combines 7,765 ODB and 250 LIO source features; overlaps are unioned when screening. Roads use 758 physical ORN elements. No house setback or road-width buffer is invented. **The 20 m touched-cell representation can exclude land beside actual building edges and is not measured pavement width.** Missing soil and agricultural-designation coverage remain nonblocking review flags. [Latest method, sources and comparison](<outputs/screening/2026-11-27-huntsville-100km2-02/Screening Review.html>) · [Rebuild guide](<docs/clustering/Huntsville Test.md>).
+### 1. Exclusion Sensitivity Explorer (1 December 2026)
 
-## Reviewed Wellington–Dufferin pilot — 27 November 2026
+Built by [build_exclusion_explorer.py](tools/screening/build_exclusion_explorer.py) from local saved screening rasters and manifests with lossless 24-bit `EPSG:3857` RGBA bitmask PNGs, allowing real-time toggling across four rule presets and individual constraint layers:
+- **All of Ontario** (`986,005 km²` native, `~857 m` Web Mercator, `14` consolidated exclusion layers, `414` municipalities, `148` WCO unwilling-host listings).
+- **Central Shield** (`42,099 km²` UTM 50 m, `~131 m` Web Mercator, `13` layers including NRCan MRDEM 30 m slope, `80` municipalities, `28` WCO unwilling-host listings).
+- **Southwestern Ontario** (`38,086 km²` UTM 50 m, `~230 m` Web Mercator, `13` layers including slope, `105` municipalities, `66` WCO unwilling-host listings).
 
-Use **Open Reviewed REZ Test** on Mac or Windows, or open the [separate reviewed test map](<outputs/clustering/2026-11-27-wellington-dufferin-reviewed-02/REZ Screened Clustering.html>). Select **Wind** or **Solar**, then **Screening → Geographic groups → Feature groups**. The current Ontario map, its active screening pointer and the earlier prototypes remain unchanged.
+### 2. Southwestern Ontario 50 m Hybrid OSM REZ Study & Data Sources Map (29 November 2026)
 
-The reviewed rules retain **41.86 km² for wind** and **195.68 km² for solar** in the same 3,960 km² study rectangle. These are grid-based screening areas, not approved sites or available project capacity. Only retained land enters the location tables and clustering; there are no suitability scores or rankings. Nonblocking review flags travel with each candidate row.
+Covers **105 Southwestern Ontario municipalities (`37,974.1 km²` land across 16 counties / 24 upper- and single-tier regions)** on a `50 m` `EPSG:26917` grid:
+- **Hybrid OSM + Official Inputs**: Geofabrik Ontario OSM PBF (`94,916` occupied landuse polygons, `772,388` OSM buildings, `264,602` road/rail segments, `1,224` power lines, `2,159` wind turbines), unified with `4.31M` StatCan ODB v3 + `122k` LIO buildings (`50 m` Solar / `550 m` O. Reg. 359/09 Wind clearances), StatCan 2021 Population Centres, AAFC 2025 developed cover, `53,553` OMAFA CLI soil polygons (excluding Classes `1–3`), NRCan MRDEM 30 m slope, GGH prime agriculture (Solar), and September 2025 WCO unwilling-host exclusions (`66` of `105` municipalities for Wind).
+- **Solar (`≥ 5 ha` patches)**: `1,191.68 km²` viable across `4,680` contiguous patches (`246.68 km²` `< 5 ha` filtered slivers; `~41,708.9 MW` illustrative at `~35 MW/km²`, not project approvals). Patch-coherent HDBSCAN (`α = 0.35`) groups dense pockets into **13 regional Solar REZ corridors (`593.91 km²`)** led by Grey, Bruce, Huron, Middlesex, Perth, and Oxford, plus `2,760` standalone outlier patches (`597.77 km²`).
+- **Wind Strict Baseline (`550 m` setback, `≥ 25 ha` patches)**: **`1.705 km²` (`170.5 ha`) across 6 standalone contiguous pockets** (`~6.82 MW` illustrative at `~4 MW/km²`; `7.41 km²` `< 25 ha` slivers) in Leamington (`2` pockets), Chatham-Kent, Melancthon, Brant, and Thames Centre, with **3 Wind+Solar shared-grid co-location pairs (`≤ 15 km`)**. Zero overlap with developed land, building footprints, or unwilling wind hosts (`0.0000`). See [County Summary CSV](<outputs/clustering/2026-11-29-sw-ontario-osm-01/County Summary.csv>) and [Shared Grid Corridors CSV](<outputs/clustering/2026-11-29-sw-ontario-osm-01/Shared Grid Corridors.csv>).
+- **Wind No-550 m Building Setback Sensitivity (`0 m` physical buildings only)**: **`94.46 km²` across `177` Wind patches (`≥ 25 ha`, `16` HDBSCAN Wind REZs, `~377.84 MW` illustrative)** while preserving `0 m` physical building footprints, `66/105` WCO unwilling-host exclusions, CLI `1–3` soils, and `O. Reg. 359/09` receptor review flags. See [Sensitivity County Summary CSV](<outputs/clustering/2026-11-29-sw-ontario-osm-02-wind-no550m/County Summary.csv>) and [Sensitivity Corridors CSV](<outputs/clustering/2026-11-29-sw-ontario-osm-02-wind-no550m/Shared Grid Corridors.csv>).
+- **SW Ontario Data Sources Map**: Interactive source-coverage viewer ([SW Ontario Data Sources Map.html](<outputs/screening/2026-11-29-sw-ontario-data-sources/SW Ontario Data Sources Map.html>)) and [inventory CSV](<outputs/screening/2026-11-29-sw-ontario-data-sources/Data Sources Inventory.csv>).
 
-Start with the [screening review and before/after comparison](<outputs/screening/2026-11-27-wellington-dufferin-reviewed-02/Screening Review.html>) for the five steps, public sources, representative checks and unresolved geometry. Public equipment footprints and highway/transmission widths remain incomplete: known point/line cells are unresolved indicators, while their wider unknown footprints are not declared cleared. Three historical station-site polygons were added; their source dates are 1989–1990. [Rebuild and interpretation guide](<docs/clustering/Reviewed Pilot.md>).
+### 3. Central Shield 50 m Hybrid OSM REZ Study (29 November 2026)
 
-## Screened clustering test — 27 November 2026
+Applies the same 50 m OSM + official hybrid methodology across **Parry Sound–Pembroke–North Bay–Orillia (`80` municipalities, `42,099 km²`, `28` WCO unwilling-host listings)**:
+- **Strict Baseline (`550 m` Wind setback)**: `147.88 km²` Solar across `1,060` patches (`3` HDBSCAN REZs, `187` outliers, `~5,175.71 MW` illustrative) and `6.55 km²` Wind across `18` patches (`3` HDBSCAN REZs, `2` outliers, `~26.21 MW` illustrative), with `3` shared-grid corridor pairs. See [County Summary CSV](<outputs/clustering/2026-11-29-central-shield-osm-01/County Summary.csv>).
+- **Wind No-550 m Building Setback Sensitivity**: `42.28 km²` Wind across `98` patches (`5` HDBSCAN REZs, `14` outliers, `~169.13 MW` illustrative), with `6` shared-grid corridor pairs. See [Sensitivity County Summary CSV](<outputs/clustering/2026-11-29-central-shield-osm-02-wind-no550m/County Summary.csv>).
 
-Use **Open Screened Clustering** on Mac or Windows, or open the [revised test case](<outputs/clustering/2026-11-27-wellington-dufferin-screened-01/REZ Screened Clustering.html>). Start with Solar and switch from **Screening** to **Geographic groups** to **Feature groups**. Only potentially buildable land under the saved regional screen enters clustering; excluded and uncertain areas remain separate. The test uses coordinates first, then connected feature groups, with averages weighted by retained land area. [Method and limitations](docs/clustering/README.md) · [Solar location table with group IDs](<outputs/clustering/2026-11-27-wellington-dufferin-screened-01/solar/Location Clusters.csv>).
+### 4. Provincial Ontario REZ Screening Map & 250 m Siting Screen
 
-The solar pilot retains about **114.85 km²**, divided into 734 separate patches before clustering. Wind has **no potentially buildable area in this study window under the saved screen**, so its view reports that result without fitting clusters. These are regional screening outputs, not site approvals. The November 25 unfiltered prototype remains available through **Open Clustering Prototype** for comparison.
+Open [Ontario REZ Screening Map.html](<outputs/Ontario REZ Screening Map.html>) (or run `Open REZ Screening Map`) to explore:
+- **24 original provincial overlays & 10 basemaps** (Grey Light default; IESO Energy map basemap ordering; live public ArcGIS/ImageServer/WMS overlays; wind/solar resource rasters with opacity slider; coordinate search; click inspection).
+- **250 m Provincial Siting Results** (`Siting` selector: Wind / Solar / Off) backed by the [completed regional siting report](<outputs/screening/2026-11-25-ontario-siting-02/Ontario Siting Results.html>) (**1,329,774 preliminary wind cells** and **1,811,266 preliminary solar cells** with no mapped regional conflict; unranked preliminary screening only).
+- **11 OSM Pilot Layers (Nov 28)** for **Pilot: Wellington–Dufferin (OSM)** (`128.40 km²` solar across 13 HDBSCAN REZs, `0.89 km²` wind) and **Pilot: Huntsville 100 km² (OSM)** (`1.58 km²` solar across 2 HDBSCAN REZs + 2 outliers, `0 km²` wind).
+- **8 Southwestern Ontario 50 m Regional Layers (Nov 29)** framed via **Zoom to a region → Southwest**.
+- **Municipalities, Agriculture & Grid Context**: Geospatial Ontario boundaries joined with Wind Concerns Ontario's September 2025 compilation, 2018 GGH Agricultural Land Base, Greenbelt specialty crops (Holland Marsh and Niagara Peninsula tender fruit/grape area), and wind turbine IEC classes (`1,888` Class II, `70` Class III, `10` Class S, `744` unverified).
 
-Future offshore context is retained separately in the [waterbody catalogue](data/clustering/offshore_waterbody_catalog.json) and [all-location water context table](<outputs/clustering/2026-11-27-offshore-context-01/Location Water Context.csv>). Lake Ontario, Lake Huron and Georgian Bay are flagged for future research; offshore feasibility is not assessed and offshore analysis remains disabled. The [completed rule-review record](data/screening/config/rule_review_2026-11-27.json) covers all 24 named layers through accepted decisions or the earlier deferred-resource scope. The new reviewed pilot above applies those decisions to available geometry and records the remaining footprint gaps. The current provincial map and the older screened test in this section retain their previous rules and outputs. [Reviewed decisions](docs/clustering/README.md).
+---
 
-The [airport height review](<docs/screening/Airport Height Review.md>) records airport-footprint exclusions for both technologies and an adjustable **10 km outward wind exclusion** selected under the user's delegation for the 200 m, 250 m and 300 m blade-tip scenarios. This is an interim study assumption; locations outside it retain aviation review and are not declared safe or approved. Exact local height fit remains unresolved pending current airport-specific height surfaces. No map or completed clustering result has been changed by this review.
+## Project Structure
 
-## Ontario screening map
+```text
+.
+├── Open REZ Screening Map.{command,bat}
+├── Open Exclusion Sensitivity Explorer.{command,bat}
+├── Build REZ Screening Map.{command,bat}
+├── launchers/
+│   ├── regional/          # SW Ontario & Central Shield viewers and data sources map
+│   ├── pipeline/          # Run Ontario Siting launcher
+│   └── legacy/            # Preserved Nov 25–28 pilot launchers
+├── build_map.py           # Main single-file Folium HTML map builder
+├── map_project.json       # Viewer title, output path, and preferred port (8774)
+├── src/                   # Viewer HTML, CSS, and client-side JS modules
+├── assets/                # Branding, Leaflet vendor files, legends, review-pack UI, CARTO config
+├── data/
+│   ├── catalogue.json     # Overlay & reference catalogue
+│   ├── basemaps.json      # 10 basemap definitions
+│   ├── snapshots/         # Embedded GeoJSON & resource PNG snapshots
+│   ├── provenance/        # Download, check, and layer provenance manifests
+│   ├── public_sources/    # Category renderers, IEC turbine lookup, WCO Sept 2025 table
+│   ├── clustering/        # Offshore waterbody catalog, scope context, screened pointer
+│   └── screening/         # Rules config, manifests, raw downloads, and prepared rasters/vectors
+├── tools/
+│   ├── screening/         # Acquisition, regional/provincial screening, explorer & report builders
+│   ├── clustering/        # Location tables, Ward/HDBSCAN clustering, workbook & viewer builders
+│   └── *.py / *.sh / *.bat# Map viewer server, context/grid/resource refreshers, live probe
+├── docs/
+│   ├── INDEX.md           # Categorized guide to all documentation and pipeline scripts
+│   ├── screening/         # Provincial siting matrix, evidence review, data gaps, validation
+│   ├── clustering/        # OSM Hybrid Fix and clustering methodology
+│   └── archive/           # Historical Nov 25–27 pilot guides and notes
+├── outputs/
+│   ├── Ontario REZ Screening Map.html
+│   ├── screening/         # Active provincial siting, Nov 29 regional screens, SW sources, Explorer
+│   ├── clustering/        # Active Nov 29 SW Ontario & Central Shield clustering runs
+│   └── archive/           # Preserved Nov 25–28 pilot screening & clustering outputs
+└── tests/                 # Python unit/integration tests and Node.js viewer tests
+```
 
-Open the [single-file HTML](<outputs/Ontario REZ Screening Map.html>) directly or use **Open REZ Screening Map** on Mac or Windows. Grey Light is the default in both. Live basemaps and publisher-served overlays require internet access. The launcher provides the HTTP referrer for OpenStreetMap.
+---
 
-Open **Layers** at the top right. Use **Find a layer** to search, open a category to see its checkboxes, or use **Clear overlays** to turn them off together. Open **Basemaps** to switch backgrounds. The ten basemap choices follow the IESO Energy map’s names and order, with Grey Light selected on startup. The Lines and Generation map’s dark surround highlights Ontario using the verified Geospatial Ontario boundary. Wind and solar are listed together, and enabling either switches the resource overlay and reveals its opacity slider. Use **Zoom to a region** for a closer view. **Go to coordinates** accepts a latitude and longitude and opens the inspection popup at that point. Hover over a mapped line, station, power site or wind turbine for its name or type. Click a feature or any map location to see its coordinates and available details from selected layers. The location popup can show published feature attributes, crop class, terrain slope and resampled wind or solar values. Live overlay images stay in place while the next view loads. The layer picker reports when a checked layer needs a closer zoom.
+## Basemap Access, Build & Refresh
 
-Visible overlays share one legend at the bottom centre. Click **Legend** to collapse or expand it. Your choice is retained as you change layers. Use **Sources** or a layer’s **Info** link to see its publisher, licence and interpretation. The [source catalogue](<docs/Source Catalogue.md>) documents the ten basemap options and 24 screening overlays. The [wind and solar notes](docs/RESOURCE-SOURCES.md) include the original raster sources, units and preparation records.
+### Basemap Access
 
-Grid symbols match across the map, layer picker and legend. Electrical stations use purple squares. Generation diamonds use blue for hydro, gold for solar, green for wind, brown for biomass and purple for nuclear. Power lines distinguish the published Hydro Line category from submerged lines, which are blue and dashed. Wind turbine triangles use orange for IEC Class I, blue for II, green for III, purple for S, and grey for unverified models or unresolved variants. The current model lookup matches 1,888 Class II, 70 Class III and 10 Class S records. It leaves 744 unverified, with zero verified Class I matches. Click a turbine for its published designation and specification link. The [IEC source lookup](data/public_sources/turbine-iec-classes.json) records the model matches and public manufacturer documents. These are model-specification matches, with individual installation certificates unverified.
+The builder embeds the CARTO browser key into HTTPS tile URLs for Voyager, Dark Mode, Grey Light, and Grey No Labels by reading `assets/carto_basemaps.json` (or `REZ_CARTO_KEY_FILE` / `REZ_CARTO_KEY`).
 
-Greenbelt specialty crops distinguish Holland Marsh and Niagara's tender fruit and grape area. Wetlands show six published types. ANSI colours distinguish Earth Science, Life Science and their candidate categories. Crown policy areas show ten named designations and an unspecified category. These live category images come from the existing public services, using the fields and render checks in the [public category styles](data/public_sources/public-layer-categories.json). They use POST requests to accommodate the services' URL limits. The live-source verifier checks the same renderer definitions.
+Google Satellite loads directly via HTTPS tiles, with a fallback link to Google Maps if tiles fail to load. Setting `REZ_GOOGLE_MAPS_TILE_KEY` in the launcher environment selects the authenticated Maps Tiles API in `tools/map_viewer.py`.
 
-Built-up areas, building footprints, airports, First Nation reserve areas and natural heritage systems have see-through fills with darker borders. Urban areas, airports and reserves use 35% fill opacity, buildings 60%, and natural heritage 32%. The basemap remains visible beneath the fills. Their legend swatches use the same colours and opacity.
-
-This map supports regional screening for the Renewable Energy Zones capstone. Public hydro geography represents mapped lines and stations. The governing electrical capability, shared export constraints, planning designations, public and Indigenous engagement, local receptors and land tenure require site-level work. The public planning references in the map include the LT2 Window 2 guidance and the Ontario Energy Board’s distribution capacity viewer.
-
-## Municipalities and agriculture
-
-These layers appear first under **Municipalities & agriculture** in the overlay menu. Turn on the municipality or agricultural land-base checkbox to see filled polygons and a compact colour key along the bottom. Hover to see the overlapping selected planning layers together. Click to keep the details open and access the publisher records. Crop and soil layers fetch the value after the pointer settles at a visible zoom.
-
-The municipality layer uses Geospatial Ontario land and island boundaries. Red represents a direct listing in Wind Concerns Ontario’s September 2025 compilation. Blue indicates no direct listing matched. A county listing appears separately in the details where applicable. Current council support is project-specific. Agricultural Land Base shows the 2018 Greater Golden Horseshoe footprint. The separate Greenbelt specialty crop layer adds the names Holland Marsh and Niagara Peninsula Tender Fruit and Grape Area. [Published wind-host list](https://www.windconcernsontario.ca/wp-content/uploads/2025/09/Unwilling-Hosts-September-2025.pdf) · [Ontario prime agriculture guidance](https://www.ontario.ca/page/prime-agricultural-areas)
-
-## Basemap access
-
-The builder embeds the same CARTO browser key used by the other IESO maps into the HTTPS tile URLs for Voyager, Dark Mode, Grey Light and Grey No Labels. It reads `assets/carto_basemaps.json` by default. To use a different configuration at build time, set `REZ_CARTO_KEY_FILE` to a JSON file with an `api_key` field or set `REZ_CARTO_KEY`.
-
-Google Satellite loads directly inside the map using the HTTPS tile source from the Ontario Lines and Generation Map. If the tiles fail to load, the map offers a link to open the current view in Google Maps. An authorized `REZ_GOOGLE_MAPS_TILE_KEY` in the launcher environment selects the authenticated Maps Tiles API in the local viewer. Start a new local viewer after changing credentials.
-
-## Build and refresh
-
-The HTML is built with Folium and includes the local Leaflet library, Source Sans 3 fonts, header and verified snapshots. Use the Build REZ Screening Map launcher or run the following from this folder with Python 3.9 or later. Install the dependencies once in the chosen Python environment.
+### Build the Main Map
 
 ```sh
 python3 -m pip install -r requirements.txt
 python3 build_map.py
 ```
 
-The launchers honor `MAP_PYTHON` and a project-local `.venv`. Use `--output /path/to/map.html` for a separate output. Check reproducibility by building into a temporary folder and comparing the output with the delivered HTML.
+The launchers honor `MAP_PYTHON` and a project-local `.venv`. Use `python3 build_map.py --output /path/to/map.html` to write to a separate destination without touching `outputs/Ontario REZ Screening Map.html`.
 
-The prebuilt HTML and the local viewer do not need Folium. Only the builder needs the packages in `requirements.txt`. The viewer serves generated outputs on this computer. It can run another local port when the preferred one is occupied.
+### Refresh Public Inputs & Run Tests
 
-The public snapshots and their preparation records are in `data/snapshots/` and `data/provenance/`. Refresh intentionally because publisher records and services can change. Save the retrieved outputs and checksums together. If the official boundary changes, regenerate both resource PNGs against it.
+- **Optional dependency files**: `requirements-refresh.txt` (resource PNGs & live verification), `requirements-context.txt` (municipal/agricultural snapshots), `requirements-screening.txt` (offline screening pipelines), `requirements-clustering.txt` (Ward/HDBSCAN clustering).
+- **Grid & generation snapshots**: `python3 tools/download_grid.py /path/to/scratch ontario hydro_lines hydro_sites clean_generation wind_turbines`
+- **Wind & solar rasters**: `tools/prepare_wind.py` and `tools/prepare_solar.py` (pass `--values-output` to refresh numeric inspection PNGs).
+- **Public planning context**: `tools/prepare_public_context.py` and `tools/extract_wco.py`.
+- **Live service checks**: `python3 tools/verify_live.py` (requires HTTPS access).
+- **Active verification suites**:
+  ```sh
+  ./tools/run_python.sh -m unittest tests/test_exclusion_explorer.py tests/test_sw_ontario_rez.py tests/test_central_shield_rez.py
+  node tests/test_exclusion_explorer.cjs && node tests/test_sw_data_sources_map.cjs
+  ```
 
-- Grid and generation snapshots use the public REST queries in `tools/download_grid.py`. Run `python3 tools/download_grid.py /path/to/scratch ontario hydro_lines hydro_sites clean_generation wind_turbines`. Review the result before replacing the GeoJSON files and `grid_provenance.json`.
-- Resource refresh uses `tools/prepare_wind.py` and `tools/prepare_solar.py`. Pass `--values-output` to refresh the numeric inspection grid alongside each display PNG. Run either with `--help` for arguments. Install the optional dependencies with `python3 -m pip install -r requirements-refresh.txt`.
-- `tools/verify_live.py` probes the public tile and imagery services from `data/catalogue.json`. Run it with Python and the optional requirements. The script reports representative Ontario extents, received image content and publisher legends. HTTPS access is required.
+### Licences
 
-For a planning data refresh, install `requirements-context.txt`. Run `tools/prepare_public_context.py` with a scratch output directory to fetch and prepare the three datasets from their publishers. Review the feature counts and copy the GeoJSON snapshots and provenance manifest together. `tools/extract_wco.py` extracts the dated publisher PDF and accepts official lower- and upper-tier boundary query responses for its join. Review name aliases and unmatched records each time the published list changes. The normal map build uses the bundled matched list, snapshots and Folium dependencies.
+Leaflet is bundled under [assets/vendor/leaflet-LICENSE.txt](assets/vendor/leaflet-LICENSE.txt). Ontario datasets carry the [Open Government Licence – Ontario](https://www.ontario.ca/page/open-government-licence-ontario), federal datasets carry the [Open Government Licence – Canada](https://open.canada.ca/en/open-government-licence-canada), and OpenStreetMap extracts carry ODbL 1.0, subject to layer-specific attribution. The map links to public IESO guidance and does not copy IESO geometry or request-gated data.
 
-Leaflet is included locally under its [licence](assets/vendor/leaflet-LICENSE.txt). Ontario datasets carry the [Open Government Licence – Ontario](https://www.ontario.ca/page/open-government-licence-ontario), and federal datasets carry the [Open Government Licence – Canada](https://open.canada.ca/en/open-government-licence-canada), subject to layer-specific attribution. The map links to public IESO guidance and does not copy IESO geometry or request-gated data.
+---
 
-## Current siting matrix and historical pilot
+## Documentation & Historical Archive
 
-The [Ontario siting guide](<docs/screening/Ontario Siting Results.md>) describes the **unranked preliminary regional screen**, separately for wind and ground-mounted solar. Green means no mapped regional conflict and a location worth investigating further; planning, tenure, receptors, ecology and aviation approvals remain outstanding. Directly listed red municipalities are excluded for wind under the user's study policy, without transferring the wind list to solar. Dense built-up land and actual road-crossing cells are conservative regional exclusions. No resource, road-distance, grid-distance or cost score decides the result. The [regional evidence review](<docs/screening/Regional Screening Evidence Review.md>) explains the public inventories and distinction between regional screening and project clearance. The [completed regional report](<outputs/screening/2026-11-25-ontario-siting-02/Ontario Siting Results.html>) contains **1,329,774 preliminary wind cells and 1,811,266 preliminary solar cells** with no mapped regional conflict. The full result and native display audit passed; cell counts are not project counts or usable hectares. The [active-run pointer](data/screening/config/current_siting_run.json) identifies the result embedded in the map. Use the top **Siting** selector to switch Wind, Solar or Off; 24 public context layers remain alongside two results. General Ontario screening is separate from LT2 procurement eligibility. See the [matrix](<docs/screening/Screening Matrix.md>) and [gap register](<docs/screening/Data Gaps.md>). **Run Screening Pilot** still runs the historical scored model.
-
-The material below is retained historical work and does not implement the revised siting matrix.
-
-For a guided review, open [Ten Location Review](<outputs/screening/2026-11-25-ten-location-review/Ten Location Review.html>) in your ordinary browser. It provides five wind and five solar examples, satellite boundaries, saved source maps and review notes that can be downloaded and loaded again. [Start-here instructions](<outputs/screening/2026-11-25-ten-location-review/START HERE.txt>) explain each step. This separate review pack does not change the map or pilot results.
-
-The [local screening guide](docs/screening/README.md) describes a public-data analytical pilot for parts of Wellington and Dufferin. Its [historical matrix](<docs/screening/Scored Pilot Matrix 2026-11-25.md>) and [historical data-gap review](<docs/screening/Pilot Data Gaps 2026-11-25.md>) distinguish exclusions, draft preference scores and unresolved requirements for wind and ground-mounted solar.
-
-Use **Run Screening Pilot** to prepare the saved public inputs and create a new report under `outputs/screening/`. This uses the additional dependencies in `requirements-screening.txt` and runs offline after acquisition. Original source downloads are kept separate from prepared analysis copies under `data/screening/`. Results remain provisional and do not establish approvals, grid capacity, land availability or engineering layouts. This workflow does not alter the map, its controls or its generated HTML.
+- Start with the [Documentation Index](docs/INDEX.md) for a complete map of guides, methodology documents, and pipeline entry points.
+- Core references: [Source Catalogue](<docs/Source Catalogue.md>), [Resource Sources](docs/RESOURCE-SOURCES.md), [Screening Overview](docs/screening/README.md), [Screening Matrix](<docs/screening/Screening Matrix.md>), [OSM Hybrid Fix](<docs/clustering/OSM Hybrid Fix.md>), and [Clustering Overview](docs/clustering/README.md).
+- Superseded Nov 25–28 pilot artifacts and documentation are preserved under `docs/archive/`, `launchers/legacy/`, and `outputs/archive/`.

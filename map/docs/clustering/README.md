@@ -2,11 +2,11 @@
 
 ## Huntsville 100 km² test — 27 November 2026
 
-The [latest Huntsville comparison](<../../outputs/clustering/2026-11-27-huntsville-100km2-02/REZ Screened Clustering.html>) uses the same **10 km × 10 km** square near Town Hall and `HV` location IDs. At the user's direction, it removes the blanket airport safeguard, retains airport grounds, and excludes mapped building footprints and all physical road crossings. Other exclusions remain and there is no minimum-area removal. Both technologies retain 9.7308 km². The 20 m road/building cell representation has explicit boundary limitations. Existing Ontario, Wellington–Dufferin and initial Huntsville outputs are preserved. See the [Huntsville guide](<Huntsville Test.md>) and [latest review](<../../outputs/screening/2026-11-27-huntsville-100km2-02/Screening Review.html>).
+The [latest Huntsville comparison](<../../outputs/archive/clustering/2026-11-27-huntsville-100km2-02/REZ Screened Clustering.html>) uses the same **10 km × 10 km** square near Town Hall and `HV` location IDs. At the user's direction, it removes the blanket airport safeguard, retains airport grounds, and excludes mapped building footprints and all physical road crossings. Other exclusions remain and there is no minimum-area removal. Both technologies retain 9.7308 km². The 20 m road/building cell representation has explicit boundary limitations. Existing Ontario, Wellington–Dufferin and initial Huntsville outputs are preserved. See the [Huntsville guide](<../archive/Huntsville Test.md>) and [latest review](<../../outputs/archive/screening/2026-11-27-huntsville-100km2-02/Screening Review.html>).
 
 ## Reviewed pilot with separate screening input — 27 November 2026
 
-The completed rule review is now applied in a separate [Wellington–Dufferin test](<../../outputs/clustering/2026-11-27-wellington-dufferin-reviewed-02/REZ Screened Clustering.html>). Its [screening review](<../../outputs/screening/2026-11-27-wellington-dufferin-reviewed-02/Screening Review.html>) contains the five-step methodology, old/new area comparison, representative source checks, Crown policy audit and public infrastructure limitations. See [Reviewed Pilot](<Reviewed Pilot.md>) for reproducible commands and interpretation. This run retains 41.86 km² of wind and 195.6776 km² of solar screening area; it does not replace either the current Ontario map or the earlier prototypes below.
+The completed rule review is now applied in a separate [Wellington–Dufferin test](<../../outputs/archive/clustering/2026-11-27-wellington-dufferin-reviewed-02/REZ Screened Clustering.html>). Its [screening review](<../../outputs/archive/screening/2026-11-27-wellington-dufferin-reviewed-02/Screening Review.html>) contains the five-step methodology, old/new area comparison, representative source checks, Crown policy audit and public infrastructure limitations. See [Reviewed Pilot](<../archive/Reviewed Pilot.md>) for reproducible commands and interpretation. This run retains 41.86 km² of wind and 195.6776 km² of solar screening area; it does not replace either the current Ontario map or the earlier prototypes below.
 
 Equipment and corridor rules are implemented for usable geometry, with missing footprints explicitly recorded. Three historical station-site polygons are excluded under the mapped-site proxy; unmeasured road/transmission routes and equipment points have localized uncertainty indicators. Their unknown wider footprints remain unverified. No point buffer or guessed corridor width is used. Source age and processing resolution are kept distinct from current site accuracy.
 
@@ -16,7 +16,7 @@ Water is a physical observation, while exclusion is technology-specific. The use
 
 The [public waterbody catalogue](../../data/clustering/offshore_waterbody_catalog.json) identifies 36 native source polygons for Lake Ontario (11), Lake Huron (10), and Georgian Bay (15), preserving names, name IDs, OGF IDs, waterbody type, permanence, accuracy and source-geometry references. These are research-interest records, not developable areas. They have no assigned MW or jurisdiction clearance. The saved full Ontario hydrography archive is distinct from the small pilot's clipped water inventory.
 
-The [all-location context table](<../../outputs/clustering/2026-11-27-offshore-context-01/Location Water Context.csv>) joins to all 3,960 original rows by `cell_id`, including 2,357 rows with some mapped water. It preserves water names/types/fractions and reserves unknown bathymetry, shore distance and water-jurisdiction fields. The inland pilot does not sample the requested Great Lakes areas; their source catalogue is retained separately. No source layer absence is interpreted as dry land or legal clearance.
+The [all-location context table](<../../outputs/archive/clustering/2026-11-27-offshore-context-01/Location Water Context.csv>) joins to all 3,960 original rows by `cell_id`, including 2,357 rows with some mapped water. It preserves water names/types/fractions and reserves unknown bathymetry, shore distance and water-jurisdiction fields. The inland pilot does not sample the requested Great Lakes areas; their source catalogue is retained separately. No source layer absence is interpreted as dry land or legal clearance.
 
 [Technology scope context](../../data/clustering/technology_scope_context.json) separates water observations, onshore exclusions, future offshore interest, missing inputs and dated policy evidence. The public IESO Toronto response from July 2025 reports a provincial offshore moratorium; a new policy review is required before any future offshore analysis. The current land/cartographic analytical boundary excludes Great Lakes interiors, so it must not silently clip a future offshore study. A verified water-jurisdiction extent is still needed.
 
@@ -67,7 +67,7 @@ The reviewed pilot follows the five-step handoff: encode rules and precedence, v
 
 ## Current experiment: filter first, coordinates second, features third
 
-The **27 November 2026 screened test** implements the meeting's two-stage proposal in the same Wellington–Dufferin rectangle. Open [REZ Screened Clustering](<../../outputs/clustering/2026-11-27-wellington-dufferin-screened-01/REZ Screened Clustering.html>) or the project's **Open Screened Clustering** launcher. The original November 25 experiment below and the main Ontario map remain separate and unchanged.
+The **27 November 2026 screened test** implements the meeting's two-stage proposal in the same Wellington–Dufferin rectangle. Open [REZ Screened Clustering](<../../outputs/archive/clustering/2026-11-27-wellington-dufferin-screened-01/REZ Screened Clustering.html>) or the project's **Open Screened Clustering** launcher. The original November 25 experiment below and the main Ontario map remain separate and unchanged.
 
 1. Read the existing public-data `2026-11-25-ontario-siting-02` classifications separately for wind and solar. Only status 3 enters the candidate population; excluded and uncertain samples remain visible and recorded in the parent-cell audit.
 2. Sample the original source pixels at projected 20 m centres using an exact coordinate transform and native-cell lookup. Within each original 1 km parent, retain each four-edge-connected candidate fragment as a separate row. Partial cells are not classified by their centre alone. The 20 m lattice does not improve the 250 m screening evidence or make boundary slivers precise clearance.
@@ -84,10 +84,10 @@ The initial geographic boundaries are a test assumption. A feature-only connecte
 
 Review files:
 
-- [Solar location table and both group IDs](<../../outputs/clustering/2026-11-27-wellington-dufferin-screened-01/solar/Location Clusters.csv>) — opens in Excel; original parent IDs remain traceable.
-- [Solar group summaries](<../../outputs/clustering/2026-11-27-wellington-dufferin-screened-01/solar/Cluster Summary.csv>) and [all parent-cell screening shares](<../../outputs/clustering/2026-11-27-wellington-dufferin-screened-01/solar/parent_summary.json>).
-- [Three-stage comparison figure](<../../outputs/clustering/2026-11-27-wellington-dufferin-screened-01/Screened Clustering Comparison.png>).
-- [Independent numerical and geometry checks](<../../outputs/clustering/2026-11-27-wellington-dufferin-screened-01/independent_verification.json>), [public-source fingerprints](<../../outputs/clustering/2026-11-27-wellington-dufferin-screened-01/source_manifest.json>) and [saved run record](<../../outputs/clustering/2026-11-27-wellington-dufferin-screened-01/run.json>).
+- [Solar location table and both group IDs](<../../outputs/archive/clustering/2026-11-27-wellington-dufferin-screened-01/solar/Location Clusters.csv>) — opens in Excel; original parent IDs remain traceable.
+- [Solar group summaries](<../../outputs/archive/clustering/2026-11-27-wellington-dufferin-screened-01/solar/Cluster Summary.csv>) and [all parent-cell screening shares](<../../outputs/archive/clustering/2026-11-27-wellington-dufferin-screened-01/solar/parent_summary.json>).
+- [Three-stage comparison figure](<../../outputs/archive/clustering/2026-11-27-wellington-dufferin-screened-01/Screened Clustering Comparison.png>).
+- [Independent numerical and geometry checks](<../../outputs/archive/clustering/2026-11-27-wellington-dufferin-screened-01/independent_verification.json>), [public-source fingerprints](<../../outputs/archive/clustering/2026-11-27-wellington-dufferin-screened-01/source_manifest.json>) and [saved run record](<../../outputs/archive/clustering/2026-11-27-wellington-dufferin-screened-01/run.json>).
 
 The independent check compares all analysis status samples directly with native source pixels, reconstructs every retained geometry, verifies stage nesting and connected final groups, recalculates native resource means, and independently replays every Ward merge. It also records small finer-source water/building/wetland/road overlaps that the coarser regional screen does not resolve. Those overlaps remain visible review flags; no project clearance is implied. The exact sampling correction made during development is documented in `sampling_correction.json`; the original experiment was not silently rewritten.
 
@@ -107,18 +107,18 @@ This pilot asks: **can neighbouring locations with similar public-data attribute
 
 The current saved run is `2026-11-25-wellington-dufferin-01`.
 
-- [Interactive prototype and explanation](<../../outputs/clustering/2026-11-25-wellington-dufferin-01/REZ Clustering Prototype.html>) — compare methods and cluster counts, inspect locations and review the methodology.
-- [Excel location workbook](<../../outputs/clustering/2026-11-25-wellington-dufferin-01/Location Table.xlsx>) — filter the original attributes and inspect the accompanying dictionary, zone summaries and method comparisons.
-- [Original location table, CSV](<../../outputs/clustering/2026-11-25-wellington-dufferin-01/Location Table.csv>) and [column dictionary](<../../outputs/clustering/2026-11-25-wellington-dufferin-01/Column Dictionary.csv>).
-- [Location table with the two primary cluster labels](<../../outputs/clustering/2026-11-25-wellington-dufferin-01/location_clusters.csv>).
-- [Comparison figure](<../../outputs/clustering/2026-11-25-wellington-dufferin-01/Clustering Comparison.png>) — a static figure for discussing the results.
-- [Independent verification](<../../outputs/clustering/2026-11-25-wellington-dufferin-01/independent_verification.json>) and [public source manifest](<../../outputs/clustering/2026-11-25-wellington-dufferin-01/source_manifest.json>).
+- [Interactive prototype and explanation](<../../outputs/archive/clustering/2026-11-25-wellington-dufferin-01/REZ Clustering Prototype.html>) — compare methods and cluster counts, inspect locations and review the methodology.
+- [Excel location workbook](<../../outputs/archive/clustering/2026-11-25-wellington-dufferin-01/Location Table.xlsx>) — filter the original attributes and inspect the accompanying dictionary, zone summaries and method comparisons.
+- [Original location table, CSV](<../../outputs/archive/clustering/2026-11-25-wellington-dufferin-01/Location Table.csv>) and [column dictionary](<../../outputs/archive/clustering/2026-11-25-wellington-dufferin-01/Column Dictionary.csv>).
+- [Location table with the two primary cluster labels](<../../outputs/archive/clustering/2026-11-25-wellington-dufferin-01/location_clusters.csv>).
+- [Comparison figure](<../../outputs/archive/clustering/2026-11-25-wellington-dufferin-01/Clustering Comparison.png>) — a static figure for discussing the results.
+- [Independent verification](<../../outputs/archive/clustering/2026-11-25-wellington-dufferin-01/independent_verification.json>) and [public source manifest](<../../outputs/archive/clustering/2026-11-25-wellington-dufferin-01/source_manifest.json>).
 
 The prototype is a separate analysis in the existing REZ project. The main Ontario screening map, saved regional screening results and historical review materials are preserved.
 
 ## 1. Define the locations
 
-The study window is a **60 × 66 kilometre projected rectangle near Wellington–Dufferin**, including parts of neighbouring municipalities. It contains **3,960 complete 1 km × 1 km cells** in EPSG:26917. Each row has a stable cell ID, its grid position, centre coordinates and nominal projected area. The rectangle is recorded in [grid.json](../../outputs/clustering/2026-11-25-wellington-dufferin-01/grid.json).
+The study window is a **60 × 66 kilometre projected rectangle near Wellington–Dufferin**, including parts of neighbouring municipalities. It contains **3,960 complete 1 km × 1 km cells** in EPSG:26917. Each row has a stable cell ID, its grid position, centre coordinates and nominal projected area. The rectangle is recorded in [grid.json](../../outputs/archive/clustering/2026-11-25-wellington-dufferin-01/grid.json).
 
 This is a study window, not a Wellington–Dufferin administrative boundary. Its 3,960 km² is nominal grid area, not usable land or available development area. Decimal coordinate precision does not define the size or uncertainty of a cell; the explicit projected grid does.
 
@@ -165,7 +165,7 @@ The raw table stays in understandable units. A separate matrix prepares the attr
 
 The final matrix has **26 transformed dimensions**. Equal family influence is an explicit research assumption, not a set of suitability weights. Distance means dissimilarity; there is no preferred direction such as “higher wind is always a better cluster.”
 
-The preparation code preserves missing values in the original table. If a numeric column has partial gaps, its learning copy uses a recorded median plus a missing-value indicator. Constant and entirely missing columns are omitted and documented; an unknown is never changed to evidence of clearance. Coordinates, IDs, source text and existing feasibility outcomes are not silently included as similarity features. Exact transformations are saved in [clustering.json](../../outputs/clustering/2026-11-25-wellington-dufferin-01/clustering.json).
+The preparation code preserves missing values in the original table. If a numeric column has partial gaps, its learning copy uses a recorded median plus a missing-value indicator. Constant and entirely missing columns are omitted and documented; an unknown is never changed to evidence of clearance. Coordinates, IDs, source text and existing feasibility outcomes are not silently included as similarity features. Exact transformations are saved in [clustering.json](../../outputs/archive/clustering/2026-11-25-wellington-dufferin-01/clustering.json).
 
 ## 4. Compare two grouping methods
 
@@ -224,7 +224,7 @@ The overlap fractions describe separate inventories and must not be added togeth
 
 The independent audit passed on **3,960 rows, 55 columns, 29 input files, 98 protected main-map files and all 60 exported cluster geometries**. Structural and assignment checks cover the full table; source geometry and native raster arithmetic use the scope and tolerances recorded in the audit. Solar values, municipality joins and primary soil categories were checked across all rows. Eleven focused clustering tests cover adjacency, rejected gaps, retained rows, reproducibility, scaling, missingness and label invariance.
 
-During QA, averaging across differently oriented grids was corrected before the final model run. The [aggregation correction record](../../outputs/clustering/2026-11-25-wellington-dufferin-01/aggregation_correction_record.json) distinguishes that working draft from the final 20 m sampling method. This remains an approximation with documented validation tolerances; it does not constitute field verification.
+During QA, averaging across differently oriented grids was corrected before the final model run. The [aggregation correction record](../../outputs/archive/clustering/2026-11-25-wellington-dufferin-01/aggregation_correction_record.json) distinguishes that working draft from the final 20 m sampling method. This remains an approximation with documented validation tolerances; it does not constitute field verification.
 
 **Live browser rendering and native Windows execution remain unverified.** The Excel workbook is an export of the saved analysis, not a second model that recomputes the spatial inputs. The comparison figure and workbook provide readable views for further review alongside the numerical audit.
 

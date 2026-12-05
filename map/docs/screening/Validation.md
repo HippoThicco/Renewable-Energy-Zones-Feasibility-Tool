@@ -1,6 +1,6 @@
 # Pilot validation — 25 November 2026
 
-Run: [2026-11-25-pilot-01](../../outputs/screening/2026-11-25-pilot-01/). Open the [Pilot Screening Report](<../../outputs/screening/2026-11-25-pilot-01/Pilot Screening Report.html>) for maps, candidate tables, sensitivities and source details.
+Run: [2026-11-25-pilot-01](../../outputs/archive/screening/2026-11-25-pilot-01/). Open the [Pilot Screening Report](<../../outputs/archive/screening/2026-11-25-pilot-01/Pilot Screening Report.html>) for maps, candidate tables, sensitivities and source details.
 
 The checks establish that the saved public inputs and draft rules were applied consistently. They do not establish site viability, regulatory compliance, municipal or Indigenous support, or grid connection capacity.
 
@@ -39,7 +39,7 @@ Wind above-threshold area changes from 69,881 ha at a 300 m building proxy buffe
 
 - **26 automated tests passed** with the existing mapping Python environment. These cover source count/ID and cache-integrity failures, preservation of earlier raw downloads, south-up raster reprojection, nodata, slope units, small excluded crop pixels, exclusion precedence, missing data, separate wind/solar agricultural treatment, connected patches, turbine spacing and exact study-boundary clipping.
 - **All 149 exported candidates passed the run's grid checks:** no selected cells were excluded, unknown or below the configured score threshold; all candidate geometries were valid.
-- [Independent verification](../../outputs/screening/2026-11-25-pilot-01/independent_verification.json) checked every exported polygon against eight vector constraint types, exact study boundaries, reported areas and provisional labels. It also checked the top ten representative locations per technology against the status rasters and every wind alternative's trial-position spacing.
+- [Independent verification](../../outputs/archive/screening/2026-11-25-pilot-01/independent_verification.json) checked every exported polygon against eight vector constraint types, exact study boundaries, reported areas and provisional labels. It also checked the top ten representative locations per technology against the status rasters and every wind alternative's trial-position spacing.
 - Reprojection through longitude/latitude produced only numerical boundary slivers: the largest aggregate constraint overlap was 0.088 m² for wind/buildings. The explicit tolerance is 1 m², or 0.01% of a single analysis cell. Minimum wind spacing was 600 m within numerical precision.
 - The report was inspected in a browser and its figures were visually checked. Local report links resolve. It is a static offline report with embedded figures and no external scripts or browser API keys.
 - **All 95 existing map files covered by the baseline remain byte-identical**, including the existing HTML, display inputs, assets and source files. HTML SHA-256: `b53832f53d54025959da043c559a008184f6357c4f3cc0ea6248cd48465a5a34`.

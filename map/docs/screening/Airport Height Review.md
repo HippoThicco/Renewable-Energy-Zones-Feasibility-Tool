@@ -12,7 +12,7 @@ Include all saved airport types (airports, heliports, hospital heliports and sea
 
 The 10 km distance is a precautionary expansion of the former 6 km proxy, not a conversion of a notification threshold into law. No reviewed official source establishes a universal safe airport distance for these heights. Increasing the radius cannot repair a missing or relocated airport. The same buffer is used for 200/250/300 m because current evidence cannot support separate height-dependent distances.
 
-The [local buffer sensitivity calculation](<../../outputs/screening/2026-11-27-airport-buffer-review-01/Buffer Sensitivity.json>) compares the gross 3,960 km² study rectangle, counting overlapping buffers once:
+The [local buffer sensitivity calculation](<../../outputs/archive/screening/2026-11-27-airport-buffer-review-01/Buffer Sensitivity.json>) compares the gross 3,960 km² study rectangle, counting overlapping buffers once:
 
 | Buffer outward from mapped footprints | Gross study area inside buffers | Share of study rectangle |
 | --- | --- | --- |
@@ -62,7 +62,7 @@ This illustrates why total elevation matters. It is not a claim about an actual 
 
 ## What our local data can establish
 
-The [saved inventory audit](<../../outputs/screening/2026-11-27-airport-review-01/Airport Inventory.json>) examined all 403 saved provincial airport polygons. Eight intersect the Wellington–Dufferin study rectangle, and 49 are within 30 km of its edge. The 30 km search extent is an inventory convenience, not a regulatory influence limit or completeness guarantee.
+The [saved inventory audit](<../../outputs/archive/screening/2026-11-27-airport-review-01/Airport Inventory.json>) examined all 403 saved provincial airport polygons. Eight intersect the Wellington–Dufferin study rectangle, and 49 are within 30 km of its edge. The 30 km search extent is an inventory convenience, not a regulatory influence limit or completeness guarantee.
 
 | Saved name | Identifier | Finding |
 | --- | --- | --- |

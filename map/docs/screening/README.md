@@ -8,7 +8,7 @@ The pilot covers parts of Wellington and Dufferin inside longitude âˆ’80.75 to â
 
 The current task is an unranked land screen for onshore wind and ground-mounted solar. Municipal no-go areas, dense development and applicable siting restrictions govern the result. Lack of roads, grid proximity, generation potential and cost do not reject land. General Ontario siting and optional LT2 procurement conditions are kept separate.
 
-- [Readable siting matrix](<../../outputs/screening/2026-11-25-siting-matrix/Ontario Siting Matrix.html>) or [editable Markdown](<Screening Matrix.md>): all 24 layers and the source-linked agriculture/approval findings.
+- [Readable siting matrix](<../../outputs/archive/screening/2026-11-25-siting-matrix/Ontario Siting Matrix.html>) or [editable Markdown](<Screening Matrix.md>): all 24 layers and the source-linked agriculture/approval findings.
 - [Ontario Siting Results guide](<Ontario Siting Results.md>): regional interpretation, coverage and reproducibility. The [completed regional report](<../../outputs/screening/2026-11-25-ontario-siting-02/Ontario Siting Results.html>) contains **1,329,774 preliminary wind cells and 1,811,266 preliminary solar cells** with no mapped regional conflict; full raster and native display checks passed. Cell counts are not viable-project counts. The [active-run pointer](../../data/screening/config/current_siting_run.json) identifies the map's currently embedded result.
 - [Regional evidence review](<Regional Screening Evidence Review.md>): current official sources, local mapped triggers and project checks still required for preliminary potential locations.
 - [Current rules specification](../../data/screening/config/siting_matrix.json): preliminary regional inventory gates, with scoring/ranking disabled. Completed runs snapshot the applied matrix and record execution separately. It is not connected to the old scored pilot engine.
@@ -17,15 +17,15 @@ The current task is an unranked land screen for onshore wind and ground-mounted 
 
 The preliminary regional method uses red for physical/study exclusions, amber for missing required regional inputs or local review triggers, and green for **no mapped regional conflict**. Green starts detailed investigation; it is not legal clearance. Current designation, receptors, field conditions, land rights and aviation remain explicit project due diligence. Directly listed unwilling municipalities are excluded for wind under the user's adopted study policy. No listing is not support, and the wind list does not decide solar. Dense built-up and actual road intersections cannot become potential because detailed building records are absent. Ordinary crop/forest/Crown context is retained without a blanket amber rule.
 
-Use the map's top **Siting** selector to switch Wind, Solar or Off. There are 24 public context overlays plus two results. The historical [first provincial run](<../../outputs/screening/2026-11-25-ontario-siting-01/Ontario Siting Results.html>) remains unchanged with 319,808 excluded, 15,526,985 uncertain and zero potential cells per technology under its earlier method. The old **Run Screening Pilot** launchers, scored outputs and review pack remain preserved.
+Use the map's top **Siting** selector to switch Wind, Solar or Off. There are 24 public context overlays plus two results. The historical [first provincial run](<../../outputs/archive/screening/2026-11-25-ontario-siting-01/Ontario Siting Results.html>) remains unchanged with 319,808 excluded, 15,526,985 uncertain and zero potential cells per technology under its earlier method. The old **Run Screening Pilot** launchers, scored outputs and review pack remain preserved.
 
 To regenerate the static matrix document after editing its narrative or specification, run `python -B tools/screening/render_siting_matrix.py`. This updates the 24-layer table from the specification and writes a script-free HTML document. It does not perform a geographic analysis.
 
 ## Historical scored pilot and review material
 
-- [Scored Pilot Matrix 2026-11-25](<Scored Pilot Matrix 2026-11-25.md>) and [historical gap register](<Pilot Data Gaps 2026-11-25.md>) preserve the earlier methodology.
-- [Completed scored pilot report](<../../outputs/screening/2026-11-25-pilot-01/Pilot Screening Report.html>): 92 wind search areas and 57 solar patches under the former scoring/grouping rules.
-- [Ten-location review pack](<../../outputs/screening/2026-11-25-ten-location-review/Ten Location Review.html>): examples selected from that scored run, with saved figures and notes. This is not the revised eligibility review set.
+- [Scored Pilot Matrix 2026-11-25](<../archive/Scored Pilot Matrix 2026-11-25.md>) and [historical gap register](<../archive/Pilot Data Gaps 2026-11-25.md>) preserve the earlier methodology.
+- [Completed scored pilot report](<../../outputs/archive/screening/2026-11-25-pilot-01/Pilot Screening Report.html>): 92 wind search areas and 57 solar patches under the former scoring/grouping rules.
+- [Ten-location review pack](<../../outputs/archive/screening/2026-11-25-ten-location-review/Ten Location Review.html>): examples selected from that scored run, with saved figures and notes. This is not the revised eligibility review set.
 - [Historical executable rules](../../data/screening/config/pilot_rules.json) and [validation record](Validation.md): reproducibility and checks for the old pilot.
 
 ## Re-run the historical pilot locally
