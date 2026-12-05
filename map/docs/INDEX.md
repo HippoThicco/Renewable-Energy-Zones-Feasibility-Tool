@@ -43,11 +43,14 @@ Guide to the Ontario REZ Screening Map documentation, methodology reviews, pipel
 | Central Shield acquisition | [acquire_central_shield.py](../tools/screening/acquire_central_shield.py) | Acquire and prepare Central Shield OSM + official inputs |
 | Central Shield screening | [run_central_shield_screen.py](../tools/screening/run_central_shield_screen.py) | Run 50 m Central Shield baseline and Wind no-550 m screens |
 | Regional clustering | [run_sw_ontario_clustering.py](../tools/clustering/run_sw_ontario_clustering.py) | Run 4-stage clustering and build regional `REZ Screened Clustering.html` viewers |
+| Zone optimizer engine | [engine.py](../tools/optimizer/engine.py) | Post-clustering Wind/Solar physics, UTM placement, and LCOE optimizer ([cost_assumptions.json](../data/optimizer/cost_assumptions.json)) |
+| Zone optimizer UI | [build_optimizer.py](../tools/optimizer/build_optimizer.py) | Build `outputs/optimizer/REZ Zone Optimizer.html` interactive dashboard |
+| Zone optimizer tests | [test_rez_optimizer.py](../tests/test_rez_optimizer.py) | Physics, placement containment/spacing, and Python-to-JSC parity verification |
 | Provincial 250 m siting | [provincial.py](../tools/screening/provincial.py) | Run the offline provincial 250 m siting screen and update map bundle |
 
 ## Active Verification Commands
 
 ```sh
-./tools/run_python.sh -m unittest tests/test_exclusion_explorer.py tests/test_sw_ontario_rez.py tests/test_central_shield_rez.py
+./tools/run_python.sh -m unittest tests/test_rez_optimizer.py tests/test_exclusion_explorer.py tests/test_sw_ontario_rez.py tests/test_central_shield_rez.py
 node tests/test_exclusion_explorer.cjs && node tests/test_sw_data_sources_map.cjs
 ```

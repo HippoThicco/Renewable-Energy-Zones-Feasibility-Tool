@@ -14,7 +14,7 @@ Ontario's 2026 Annual Planning Outlook projects demand rising to ~250 TWh by 205
 
 | Path | Contents |
 |---|---|
-| [map/](map/) | Ontario REZ Screening Map: Folium builder, interactive viewer, regional 50 m OSM screening & clustering pipelines (Wellington–Dufferin, Huntsville, Southwestern Ontario, Central Shield), Exclusion Sensitivity Explorer, tests, docs, and public data snapshots with provenance. See [map/README.md](map/README.md) for setup. |
+| [map/](map/) | Ontario REZ Screening Map: Folium builder, interactive viewer, regional 50 m OSM screening & clustering pipelines (Wellington–Dufferin, Huntsville, Southwestern Ontario, Central Shield), Exclusion Sensitivity Explorer, V1 Renewable Energy Zone Optimizer, tests, docs, and public data snapshots with provenance. See [map/README.md](map/README.md) for setup. |
 
 ## Architecture (planned)
 

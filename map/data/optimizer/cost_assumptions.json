@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "currency": "CAD",
+    "status": "preliminary_screening_benchmarks",
+    "disclaimer": "Grid hosting capacity unverified — preliminary screening only.",
+    "reference_basis": [
+      "NREL Annual Technology Baseline (ATB) converted to CAD screening benchmarks",
+      "IESO Annual Planning Outlook & LT2 connection guidance",
+      "AEMO Integrated System Plan (ISP) REZ transmission scaling reference"
+    ]
+  },
+  "financial": {
+    "discount_rate": 0.07,
+    "wind_life_years": 25,
+    "solar_life_years": 30
+  },
+  "wind": {
+    "capex_cad_per_kw": 2150,
+    "fixed_opex_cad_per_kw_yr": 52,
+    "slope_civil_adder_pct_per_deg": 0.015,
+    "hub_height_ref_m": 100,
+    "hub_height_adder_cad_per_kw_per_m": 4.5,
+    "internal_collector_base_cad_per_kw": 140,
+    "internal_collector_spacing_adder_per_d": 14,
+    "shear_alpha": 0.16,
+    "weibull_k": 2.0,
+    "cut_in_mps": 3.0,
+    "cut_out_mps": 25.0,
+    "air_density_kg_m3": 1.225,
+    "cp_max": 0.45,
+    "availability_loss": 0.03,
+    "electrical_loss": 0.025,
+    "curtailment_base": 0.02,
+    "curtailment_per_100mw": 0.008,
+    "wake_base_at_7d": 0.08,
+    "wake_exponent": 1.45
+  },
+  "solar": {
+    "capex_cad_per_kw_ac_fixed": 1350,
+    "capex_cad_per_kw_ac_tracker": 1520,
+    "fixed_opex_cad_per_kw_yr": 24,
+    "slope_civil_adder_pct_per_deg": 0.025,
+    "dc_ac_ref": 1.30,
+    "dc_capex_adder_per_0p1_ratio": 45,
+    "poa_tilt_factor": 1.22,
+    "performance_ratio_base": 0.82,
+    "tracker_yield_gain": 0.16,
+    "availability_loss": 0.015,
+    "electrical_loss": 0.025,
+    "curtailment_base": 0.02,
+    "curtailment_per_250mw": 0.010,
+    "mw_ac_per_km2_at_gcr_0p40": 35.0,
+    "monthly_ghi_weights": [
+      0.038,
+      0.055,
+      0.086,
+      0.107,
+      0.129,
+      0.138,
+      0.141,
+      0.121,
+      0.087,
+      0.052,
+      0.026,
+      0.020
+    ]
+  },
+  "transmission": {
+    "tiers": [
+      {
+        "max_mw": 60,
+        "voltage_kv": "115 kV",
+        "line_mcad_per_km": 1.10,
+        "substation_mcad": 6.0
+      },
+      {
+        "max_mw": 250,
+        "voltage_kv": "230 kV",
+        "line_mcad_per_km": 1.85,
+        "substation_mcad": 14.0
+      },
+      {
+        "max_mw": 999999,
+        "voltage_kv": "230/500 kV",
+        "line_mcad_per_km": 3.10,
+        "substation_mcad": 28.0
+      }
+    ],
+    "distance_loss_per_km": 0.0004
+  }
+}

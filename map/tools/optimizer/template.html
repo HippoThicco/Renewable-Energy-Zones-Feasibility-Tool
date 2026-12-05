@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ENG 4000 | Renewable Energy Zone Optimizer</title>
+  <style>@@LEAFLET_CSS@@</style>
+  <style>@@OPTIMIZER_CSS@@</style>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="top-header">
+      <div class="header-brand">
+        <img class="header-logo" src="@@IESO_LOGO@@" alt="Ontario REZ Screening" />
+        <div>
+          <h1 class="header-title">ENG 4000 | Renewable Energy Zone Optimizer</h1>
+          <div class="header-sub">Ontario Public-Data Post-Clustering Layout &amp; Screening LCOE Explorer</div>
+        </div>
+      </div>
+      <div class="header-actions">
+        <span class="data-badge">REAL ONTARIO REZ DATA</span>
+        <button type="button" id="btn-compare" class="btn-secondary">Compare All Zones</button>
+        <button type="button" id="btn-costs" class="btn-secondary">Cost Assumptions</button>
+        <button type="button" id="btn-export-csv" class="btn-secondary">Export CSV</button>
+        <button type="button" id="btn-print" class="btn-secondary">Print / PDF</button>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <aside class="sidebar" aria-label="Design Inputs">
+        <h2 class="sidebar-title">DESIGN INPUTS</h2>
+
+        <div class="field">
+          <label for="zone-select">Zone</label>
+          <select id="zone-select"></select>
+        </div>
+
+        <div class="field">
+          <label>Technology</label>
+          <div class="radio-group">
+            <label class="radio-pill">
+              <input type="radio" name="tech" value="wind" checked />
+              <span>Wind</span>
+            </label>
+            <label class="radio-pill">
+              <input type="radio" name="tech" value="solar" />
+              <span>Solar</span>
+            </label>
+          </div>
+        </div>
+
+        <div id="wind-controls">
+          <div class="field">
+            <label for="wind-rating">Turbine rating (MW)</label>
+            <div class="stepper">
+              <input id="wind-rating" type="number" min="2" max="8" step="0.5" value="5" />
+              <button type="button" data-step-target="wind-rating" data-step="-0.5" aria-label="Decrease turbine rating">-</button>
+              <button type="button" data-step-target="wind-rating" data-step="0.5" aria-label="Increase turbine rating">+</button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="wind-diameter">Rotor diameter (m)</label>
+            <div class="stepper">
+              <input id="wind-diameter" type="number" min="90" max="200" step="5" value="160" />
+              <button type="button" data-step-target="wind-diameter" data-step="-5" aria-label="Decrease rotor diameter">-</button>
+              <button type="button" data-step-target="wind-diameter" data-step="5" aria-label="Increase rotor diameter">+</button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="wind-hub">Hub height (m)</label>
+            <div class="stepper">
+              <input id="wind-hub" type="number" min="80" max="160" step="5" value="120" />
+              <button type="button" data-step-target="wind-hub" data-step="-5" aria-label="Decrease hub height">-</button>
+              <button type="button" data-step-target="wind-hub" data-step="5" aria-label="Increase hub height">+</button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="wind-spacing">Spacing (turbine diameters, D)</label>
+            <div class="stepper">
+              <input id="wind-spacing" type="number" min="3" max="10" step="1" value="7" />
+              <button type="button" data-step-target="wind-spacing" data-step="-1" aria-label="Decrease spacing">-</button>
+              <button type="button" data-step-target="wind-spacing" data-step="1" aria-label="Increase spacing">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="solar-controls" hidden>
+          <div class="field">
+            <label for="solar-tracking">Array tracking</label>
+            <select id="solar-tracking">
+              <option value="single_axis" selected>Single-Axis Tracker</option>
+              <option value="fixed_tilt">Fixed-Tilt South</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="solar-gcr">Ground coverage ratio (GCR)</label>
+            <div class="stepper">
+              <input id="solar-gcr" type="number" min="0.25" max="0.60" step="0.05" value="0.40" />
+              <button type="button" data-step-target="solar-gcr" data-step="-0.05" aria-label="Decrease GCR">-</button>
+              <button type="button" data-step-target="solar-gcr" data-step="0.05" aria-label="Increase GCR">+</button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="solar-dc-ac">DC / AC inverter ratio</label>
+            <div class="stepper">
+              <input id="solar-dc-ac" type="number" min="1.10" max="1.50" step="0.05" value="1.30" />
+              <button type="button" data-step-target="solar-dc-ac" data-step="-0.05" aria-label="Decrease DC/AC ratio">-</button>
+              <button type="button" data-step-target="solar-dc-ac" data-step="0.05" aria-label="Increase DC/AC ratio">+</button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="solar-cap">Target max capacity (MW AC)</label>
+            <div class="stepper">
+              <input id="solar-cap" type="number" min="25" max="1000" step="25" value="250" />
+              <button type="button" data-step-target="solar-cap" data-step="-25" aria-label="Decrease target capacity">-</button>
+              <button type="button" data-step-target="solar-cap" data-step="25" aria-label="Increase target capacity">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="max-grid-dist">Maximum grid distance (km)</label>
+          <div class="stepper">
+            <input id="max-grid-dist" type="number" min="2" max="60" step="1" value="20" />
+            <button type="button" data-step-target="max-grid-dist" data-step="-2" aria-label="Decrease max grid distance">-</button>
+            <button type="button" data-step-target="max-grid-dist" data-step="2" aria-label="Increase max grid distance">+</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="objective-select">Objective</label>
+          <select id="objective-select">
+            <option value="min_lcoe" selected>Minimize screening LCOE ($/MWh)</option>
+            <option value="max_mwh_per_1k">Maximize energy per dollar (MWh/$1k)</option>
+            <option value="max_energy">Maximize net annual energy (GWh/yr)</option>
+          </select>
+        </div>
+
+        <button type="button" id="btn-run" class="btn-primary">&#9654; Run optimization</button>
+
+        <div class="zone-facts" id="zone-facts"></div>
+      </aside>
+
+      <main class="main-content">
+        <section class="kpi-ribbon" aria-label="Optimization Metrics">
+          <div class="kpi-card">
+            <div class="kpi-label">Installed Capacity</div>
+            <div class="kpi-value" id="kpi-mw">—</div>
+            <div class="kpi-sub" id="kpi-mw-sub">—</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Net Energy (Annual)</div>
+            <div class="kpi-value" id="kpi-gwh">—</div>
+            <div class="kpi-sub" id="kpi-gwh-sub">—</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Net Capacity Factor</div>
+            <div class="kpi-value" id="kpi-cf">—</div>
+            <div class="kpi-sub" id="kpi-cf-sub">—</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label" id="kpi-loss-label">Wake Loss</div>
+            <div class="kpi-value" id="kpi-loss">—</div>
+            <div class="kpi-sub" id="kpi-loss-sub">—</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Indicative Grid Distance</div>
+            <div class="kpi-value" id="kpi-grid">—</div>
+            <div class="kpi-sub" id="kpi-grid-sub">—</div>
+          </div>
+          <div class="kpi-card highlight">
+            <div class="kpi-label">Screening LCOE</div>
+            <div class="kpi-value" id="kpi-lcoe">—</div>
+            <div class="kpi-sub" id="kpi-lcoe-sub">—</div>
+          </div>
+        </section>
+
+        <div id="status-banner" class="alert-banner" hidden></div>
+
+        <section class="upper-grid">
+          <div class="card">
+            <div class="card-header">
+              <h2 class="card-title" id="map-title">Screened Layout &amp; Grid Context</h2>
+              <div class="basemap-toggle" role="group" aria-label="Basemap switch">
+                <button type="button" data-basemap="grey" class="active">Grey Light</button>
+                <button type="button" data-basemap="satellite">Satellite</button>
+                <button type="button" data-basemap="osm">Streets</button>
+              </div>
+            </div>
+            <div class="map-wrap">
+              <div id="optimizer-map"></div>
+              <div class="map-north" aria-hidden="true">&#9650;<span>N</span></div>
+              <div class="map-legend" id="map-legend">
+                <div class="legend-row"><span class="swatch-poly" style="background:#84cc16;border:1.5px solid #14532d"></span><span>Selected optimal area</span></div>
+                <div class="legend-row"><span class="swatch-poly" style="background:#d9f99d;border:1px solid #65a30d"></span><span>Remaining screened REZ</span></div>
+                <div class="legend-row" id="legend-turbines"><span class="swatch-dot"></span><span>Placed turbine</span></div>
+                <div class="legend-row"><span class="swatch-line"></span><span>Transmission line</span></div>
+                <div class="legend-row"><span class="swatch-dashed"></span><span>Indicative grid tie-in</span></div>
+                <div class="legend-row"><span class="swatch-sq"></span><span>Existing substation</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="right-stack">
+            <div class="card">
+              <div class="card-header">
+                <h2 class="card-title" id="chart1-title">Turbine Power Curve</h2>
+                <span class="card-meta" id="chart1-meta"></span>
+              </div>
+              <div class="chart-body">
+                <svg id="chart-1" class="chart-svg" viewBox="0 0 460 195" preserveAspectRatio="xMidYMid meet"></svg>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-header">
+                <h2 class="card-title" id="chart2-title">Wake Loss vs. Turbine Spacing</h2>
+                <span class="card-meta" id="chart2-meta"></span>
+              </div>
+              <div class="chart-body">
+                <svg id="chart-2" class="chart-svg" viewBox="0 0 460 195" preserveAspectRatio="xMidYMid meet"></svg>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="lower-grid">
+          <div class="card">
+            <div class="card-header">
+              <h2 class="card-title">Connection Cost vs. Grid Distance</h2>
+              <span class="card-meta" id="chart3-meta"></span>
+            </div>
+            <div class="chart-body">
+              <svg id="chart-3" class="chart-svg" viewBox="0 0 520 195" preserveAspectRatio="xMidYMid meet"></svg>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h2 class="card-title">Candidate Layout Cost vs. Net Annual Energy</h2>
+              <span class="card-meta" id="chart4-meta"></span>
+            </div>
+            <div class="chart-body">
+              <svg id="chart-4" class="chart-svg" viewBox="0 0 560 195" preserveAspectRatio="xMidYMid meet"></svg>
+            </div>
+            <div class="lcoe-split" id="lcoe-split"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <footer class="app-footer">
+      <div class="footer-left">Derived from verified Ontario public datasets (OSM 50 m hybrid + Global Wind/Solar Atlas + Hydro One/LIO) — preliminary screening data.</div>
+      <div class="footer-right">Grid hosting capacity unverified — preliminary screening only.</div>
+    </footer>
+  </div>
+
+  <!-- Compare All Zones Modal -->
+  <div id="compare-modal" class="modal-backdrop" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="compare-modal-title">
+      <div class="modal-head">
+        <h2 id="compare-modal-title">All Screened Ontario REZ Zones — Baseline Comparison</h2>
+        <button type="button" class="btn-secondary" data-close-modal="compare-modal">Close</button>
+      </div>
+      <div class="modal-toolbar">
+        <div class="basemap-toggle" role="group" aria-label="Filter technology">
+          <button type="button" data-filter-tech="all" class="active">All Zones</button>
+          <button type="button" data-filter-tech="Wind">Wind</button>
+          <button type="button" data-filter-tech="Solar">Solar</button>
+        </div>
+        <span class="card-meta">Click any row to load that zone into the optimizer. Sorted by Screening LCOE.</span>
+      </div>
+      <div class="modal-body">
+        <table class="compare-table" id="compare-table">
+          <thead>
+            <tr>
+              <th data-sort="zone_name">Zone</th>
+              <th data-sort="technology">Tech</th>
+              <th data-sort="area_km2" class="num">Area (km²)</th>
+              <th data-sort="installed_mw" class="num">Optimal MW</th>
+              <th data-sort="net_gwh" class="num">Net GWh/yr</th>
+              <th data-sort="net_cf_pct" class="num">Net CF</th>
+              <th data-sort="grid_distance_km" class="num">Grid km</th>
+              <th data-sort="lcoe_cad_mwh" class="num">LCOE ($/MWh)</th>
+              <th data-sort="mwh_per_1k" class="num">MWh / $1k</th>
+            </tr>
+          </thead>
+          <tbody id="compare-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cost Assumptions Modal -->
+  <div id="costs-modal" class="modal-backdrop" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="costs-modal-title">
+      <div class="modal-head">
+        <h2 id="costs-modal-title">Benchmark Cost &amp; Physics Assumptions (CAD)</h2>
+        <button type="button" class="btn-secondary" data-close-modal="costs-modal">Close</button>
+      </div>
+      <div class="modal-body" id="costs-modal-body"></div>
+    </div>
+  </div>
+
+  <script>@@LEAFLET_JS@@</script>
+  <script>
+    const OPTIMIZER_DATA = @@OPTIMIZER_DATA@@;
+    const BASEMAPS = @@BASEMAPS@@;
+  </script>
+  <script>@@OPTIMIZER_CORE_JS@@</script>
+  <script>@@OPTIMIZER_UI_JS@@</script>
+</body>
+</html>
