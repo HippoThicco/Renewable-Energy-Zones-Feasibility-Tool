@@ -1,0 +1,471 @@
+{
+  "schema_version": 1,
+  "version": "2026-11-25-pilot-v1",
+  "status": "draft_research_assumptions_not_validated_siting_rules",
+  "pilot": {
+    "id": "wellington_dufferin",
+    "name": "Portions of Wellington and Dufferin within the pilot rectangle",
+    "bbox_wgs84": [
+      -80.75,
+      43.7,
+      -80.0,
+      44.3
+    ],
+    "crs": "EPSG:26917",
+    "cell_size_m": 100,
+    "jurisdiction_filter": {
+      "layer": "municipal",
+      "field": "UPPER_TIER_MUNICIPALITY",
+      "contains": [
+        "Wellington",
+        "Dufferin"
+      ]
+    }
+  },
+  "scope": {
+    "wind": "onshore utility-scale greenfield",
+    "solar": "new ground-mounted utility-scale greenfield",
+    "public_sources_only": true,
+    "existing_map_unchanged": true,
+    "no_installed_mw_or_grid_headroom_estimate": true
+  },
+  "scenarios": {
+    "wind": {
+      "weights": {
+        "resource": 0.4,
+        "grid": 0.25,
+        "terrain": 0.15,
+        "roads": 0.1,
+        "landcover": 0.1
+      },
+      "resource": {
+        "min": 5.5,
+        "max": 8.5,
+        "units": "m/s at 100 m",
+        "interpretation": "Linear clamped preference endpoints; not statutory limits or plant energy yield"
+      },
+      "slope": {
+        "best_deg": 2.0,
+        "max_deg": 20.0,
+        "above_max": "exclude_as_trial_engineering_assumption"
+      },
+      "grid_distance": {
+        "best_m": 1000.0,
+        "max_m": 20000.0,
+        "aggregation": "minimum_distance_to_mapped_line_or_station",
+        "interpretation": "Geographic access only; no voltage, capacity or connectability claim"
+      },
+      "road_distance": {
+        "best_m": 250.0,
+        "max_m": 5000.0,
+        "interpretation": "Geographic access only; no heavy-haul certification"
+      },
+      "landcover_scores": {
+        "20": 0,
+        "30": 95,
+        "34": 0,
+        "35": 0,
+        "50": 50,
+        "60": 30,
+        "80": 0,
+        "85": 0,
+        "110": 90,
+        "120": 80,
+        "121": 80,
+        "122": 80,
+        "130": 20,
+        "131": 80,
+        "132": 80,
+        "133": 80,
+        "134": 80,
+        "135": 80,
+        "136": 80,
+        "137": 80,
+        "138": 80,
+        "139": 80,
+        "140": 80,
+        "141": 80,
+        "142": 80,
+        "143": 80,
+        "145": 80,
+        "146": 80,
+        "147": 80,
+        "148": 80,
+        "149": 80,
+        "150": 80,
+        "151": 80,
+        "152": 80,
+        "153": 80,
+        "154": 80,
+        "155": 80,
+        "156": 80,
+        "157": 80,
+        "158": 80,
+        "159": 80,
+        "160": 80,
+        "161": 80,
+        "162": 80,
+        "163": 80,
+        "167": 80,
+        "168": 80,
+        "174": 80,
+        "175": 80,
+        "176": 80,
+        "177": 80,
+        "178": 80,
+        "179": 80,
+        "180": 80,
+        "181": 80,
+        "182": 80,
+        "183": 80,
+        "185": 80,
+        "188": 80,
+        "189": 80,
+        "190": 80,
+        "191": 80,
+        "192": 80,
+        "193": 80,
+        "194": 80,
+        "195": 80,
+        "196": 80,
+        "197": 80,
+        "198": 80,
+        "199": 80,
+        "200": 20,
+        "210": 20,
+        "220": 20,
+        "230": 20
+      },
+      "score_threshold": 70.0,
+      "min_patch_ha": 100.0,
+      "candidate_status": "provisional_candidate_current_designations_and_site_requirements_unverified",
+      "turbine_spacing_m": 600.0,
+      "min_turbine_positions": 5,
+      "turbine_layout_interpretation": "Illustrative spacing test within screening envelope; not optimized, no wake study, no capacity estimate",
+      "search_window_m": 5000,
+      "grouping": "fixed_5km_metric_windows_total_qualifying_area_and_greedy_spaced_positions; output_geometry_qualifying_cells_only"
+    },
+    "solar": {
+      "weights": {
+        "resource": 0.25,
+        "grid": 0.25,
+        "terrain": 0.25,
+        "roads": 0.1,
+        "landcover": 0.15
+      },
+      "resource": {
+        "min": 2.8,
+        "max": 4.0,
+        "units": "kWh/m2/day annual GHI",
+        "interpretation": "Linear clamped preference endpoints; not statutory limits or plant energy yield"
+      },
+      "slope": {
+        "best_deg": 2.0,
+        "max_deg": 10.0,
+        "above_max": "exclude_as_trial_engineering_assumption"
+      },
+      "grid_distance": {
+        "best_m": 1000.0,
+        "max_m": 20000.0,
+        "aggregation": "minimum_distance_to_mapped_line_or_station",
+        "interpretation": "Geographic access only; no voltage, capacity or connectability claim"
+      },
+      "road_distance": {
+        "best_m": 250.0,
+        "max_m": 5000.0,
+        "interpretation": "Geographic access only; no heavy-haul certification"
+      },
+      "landcover_scores": {
+        "20": 0,
+        "30": 95,
+        "34": 0,
+        "35": 0,
+        "50": 45,
+        "60": 25,
+        "80": 0,
+        "85": 0,
+        "110": 85,
+        "120": 60,
+        "121": 60,
+        "122": 60,
+        "130": 10,
+        "131": 60,
+        "132": 60,
+        "133": 60,
+        "134": 60,
+        "135": 60,
+        "136": 60,
+        "137": 60,
+        "138": 60,
+        "139": 60,
+        "140": 60,
+        "141": 60,
+        "142": 60,
+        "143": 60,
+        "145": 60,
+        "146": 60,
+        "147": 60,
+        "148": 60,
+        "149": 60,
+        "150": 60,
+        "151": 60,
+        "152": 60,
+        "153": 60,
+        "154": 60,
+        "155": 60,
+        "156": 60,
+        "157": 60,
+        "158": 60,
+        "159": 60,
+        "160": 60,
+        "161": 60,
+        "162": 60,
+        "163": 60,
+        "167": 60,
+        "168": 60,
+        "174": 60,
+        "175": 60,
+        "176": 60,
+        "177": 60,
+        "178": 60,
+        "179": 60,
+        "180": 60,
+        "181": 60,
+        "182": 60,
+        "183": 60,
+        "185": 60,
+        "188": 60,
+        "189": 60,
+        "190": 60,
+        "191": 60,
+        "192": 60,
+        "193": 60,
+        "194": 60,
+        "195": 60,
+        "196": 60,
+        "197": 60,
+        "198": 60,
+        "199": 60,
+        "200": 10,
+        "210": 10,
+        "220": 10,
+        "230": 10
+      },
+      "score_threshold": 70.0,
+      "min_patch_ha": 20.0,
+      "candidate_status": "provisional_candidate_current_designations_and_site_requirements_unverified",
+      "grouping": "contiguous_four_neighbour_qualifying_cells"
+    }
+  },
+  "exclusions": {
+    "shared": {
+      "water_buffer_m": 30,
+      "streams_buffer_m": 30,
+      "wetlands_buffer_m": 0,
+      "protected_buffer_m": 0,
+      "roads_buffer_m": 15,
+      "buildings_buffer_m": 0,
+      "airports_buffer_m": 0,
+      "built_up_buffer_m": 0
+    },
+    "wind": {
+      "buildings_buffer_m": 550
+    },
+    "solar": {
+      "buildings_buffer_m": 0
+    },
+    "interpretation": "All numerical buffers are explicit conservative pilot proxies, not universal regulatory setbacks. Actual restrictions are component-, designation-, receptor- and project-specific."
+  },
+  "agriculture": {
+    "mode": "historic_2018_GGH_conservative_proxy",
+    "current_designation_status": "unknown_everywhere",
+    "solar_exclude_classes": [
+      "Prime Agricultural Area",
+      "Specialty Crop Area"
+    ],
+    "wind_exclude_classes": [
+      "Specialty Crop Area"
+    ],
+    "candidate_classes": "flag_only",
+    "absence_means_clear": false,
+    "interpretation": "Published LT2 profile requires current confirmed official-plan designation; historical source classes are only research proxies."
+  },
+  "landcover": {
+    "source_lookup": "data/screening/raw/2026-11-25/rasters/aafc-crop-classifications.csv",
+    "source_lookup_sha256": "0f84b45ddf5a5088e73e7262bcaa23bf08213c9e30db8a6cc371eaefbfad14a6",
+    "source_lookup_encoding": "cp1252",
+    "labels": {
+      "10": "Cloud",
+      "20": "Water",
+      "30": "Exposed land/barren",
+      "34": "Urban/developed",
+      "35": "Greenhouses",
+      "50": "Shrubland",
+      "60": "Forest fire/burnt area",
+      "80": "Wetland",
+      "85": "Peatland",
+      "110": "Grassland",
+      "120": "Agriculture (undifferentiated)",
+      "121": "Cropland",
+      "122": "Pasture/forages",
+      "130": "Too wet to be seeded",
+      "131": "Fallow",
+      "132": "Cereals",
+      "133": "Barley",
+      "134": "Other grains",
+      "135": "Millet",
+      "136": "Oats",
+      "137": "Rye",
+      "138": "Spelt",
+      "139": "Triticale",
+      "140": "Wheat",
+      "141": "Switchgrass",
+      "142": "Sorghum",
+      "143": "Quinoa",
+      "145": "Winter wheat",
+      "146": "Spring wheat",
+      "147": "Corn for grain",
+      "148": "Tobacco",
+      "149": "Ginseng",
+      "150": "Oilseeds",
+      "151": "Borage",
+      "152": "Camelina",
+      "153": "Canola/rapeseed",
+      "154": "Flaxseed",
+      "155": "Mustard",
+      "156": "Safflower",
+      "157": "Sunflower",
+      "158": "Soybeans",
+      "159": "Other oilseeds",
+      "160": "Pulses",
+      "161": "Other pulses",
+      "162": "Peas",
+      "163": "Chickpeas",
+      "167": "Beans",
+      "168": "Fababeans",
+      "174": "Lentils",
+      "175": "Vegetables",
+      "176": "Tomatoes",
+      "177": "Potatoes",
+      "178": "Sugarbeets",
+      "179": "Other vegetables",
+      "180": "Fruits",
+      "181": "Berries",
+      "182": "Blueberry",
+      "183": "Cranberry",
+      "185": "Other berries",
+      "188": "Orchards",
+      "189": "Other fruits",
+      "190": "Vineyards",
+      "191": "Hops",
+      "192": "Sod",
+      "193": "Herbs",
+      "194": "Nursery",
+      "195": "Buckwheat",
+      "196": "Canaryseed",
+      "197": "Hemp",
+      "198": "Vetch",
+      "199": "Other crops",
+      "200": "Forest (undifferentiated)",
+      "210": "Coniferous",
+      "220": "Broadleaf",
+      "230": "Mixedwood"
+    },
+    "unknown_codes": [
+      0,
+      10
+    ],
+    "unknown_or_unlisted": "unknown_no_favourable_default",
+    "physical_exclusion_codes": [
+      20,
+      34,
+      35,
+      80,
+      85
+    ],
+    "interpretation": "Categorical cover is not official-plan designation. Wetland/peatland, water and occupied cover excluded conservatively. No inferred habitat clearance."
+  },
+  "flags": {
+    "existing_wind_turbine_review_distance_m": 500,
+    "existing_turbine_distance_is_exclusion": false,
+    "ansi": "intersect_and_review",
+    "natural_heritage": "intersect_and_review",
+    "soil_cli": "agricultural_sensitivity_not_designation",
+    "crown": "policy_tenure_permissions",
+    "reserve": "land_authority_engagement_rights_not_score",
+    "municipal": "project_specific_support_and_current_designation",
+    "clean_generation": "existing_activity_point_not_plant_footprint",
+    "existing_generation_review_distance_m": 1000
+  },
+  "sensitivity": {
+    "score_thresholds": [
+      60,
+      70,
+      80
+    ],
+    "wind_buildings_buffer_m": [
+      300,
+      550,
+      750
+    ],
+    "water_and_streams_buffer_m": [
+      0,
+      30,
+      60
+    ],
+    "buffer_interpretation": "Stress-test assumptions only; smaller buffers do not establish regulatory acceptability",
+    "alternate_weights": {
+      "resource_emphasis": {
+        "wind": {
+          "resource": 0.55,
+          "grid": 0.15,
+          "terrain": 0.1,
+          "roads": 0.1,
+          "landcover": 0.1
+        },
+        "solar": {
+          "resource": 0.4,
+          "grid": 0.2,
+          "terrain": 0.2,
+          "roads": 0.1,
+          "landcover": 0.1
+        }
+      },
+      "access_emphasis": {
+        "wind": {
+          "resource": 0.25,
+          "grid": 0.35,
+          "terrain": 0.15,
+          "roads": 0.15,
+          "landcover": 0.1
+        },
+        "solar": {
+          "resource": 0.15,
+          "grid": 0.35,
+          "terrain": 0.2,
+          "roads": 0.15,
+          "landcover": 0.15
+        }
+      }
+    },
+    "unvalidated_effects": [
+      "100 m grid placement and resolution",
+      "5 km wind search-window origin and boundaries",
+      "Greedy wind-position order and proposed spacing vs an optimized layout"
+    ]
+  },
+  "critical_gaps": [
+    "Current official-plan agricultural designations and applicable amendments",
+    "Complete classified wind receptor inventory and project-specific noise compliance",
+    "Grid feature voltage/connectability, capacity and shared deliverability",
+    "Complete applicable habitat/species, flood/aviation/rights-of-way constraints",
+    "Land tenure, municipal project support, Indigenous rights and engagement"
+  ],
+  "unknown_policy": {
+    "missing_required_layer": "mark_unknown_do_not_report_verified_candidate",
+    "no_features_vs_no_coverage": "distinguish_explicitly",
+    "resampling": "does_not_improve_original_source_accuracy",
+    "all_candidate_results": "provisional_even_when_computational_inputs_complete"
+  },
+  "references_manifest": "data/screening/manifests/references.json"
+}

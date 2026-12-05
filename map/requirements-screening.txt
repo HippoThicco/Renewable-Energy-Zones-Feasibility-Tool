@@ -1,0 +1,13 @@
+# Additional offline analysis / public-data preparation dependencies.
+# Normal pilot runs use saved inputs and never install or download software.
+numpy>=1.24
+rasterio>=1.3
+shapely>=2.0
+pyproj>=3.6
+geopandas>=0.14
+pyogrio>=0.7
+requests>=2.31
+matplotlib>=3.8
+
+# Static siting-matrix document rendering.
+mistune>=3.0

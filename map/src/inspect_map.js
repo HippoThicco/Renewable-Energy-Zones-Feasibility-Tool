@@ -28,9 +28,32 @@ function inspectionSection(section) {
     }
     result.append(list);
   }
+  if (section.sitingStatus) result.dataset.sitingStatus = String(section.sitingStatus);
+  if (section.reasonDetails?.length) {
+    result.append(element("h4", "Reasons and remaining checks"));
+    const reasons = element("ul", undefined, "siting-reasons");
+    for (const reason of section.reasonDetails) {
+      const item = element("li");
+      item.append(element("span", reason.label));
+      const detail = element("details", undefined, "siting-evidence");
+      detail.append(element("summary", [SitingResults.stateNames[reason.state] || "Review", reason.basis].filter(Boolean).join(" · ")));
+      if (reason.evidenceText) detail.append(element("p", reason.evidenceText, "inspection-note"));
+      for (const source of reason.links) detail.append(link(source.title + " ↗", source.url));
+      item.append(detail); reasons.append(item);
+    }
+    result.append(reasons);
+  }
+  if (section.dueDiligence?.length) {
+    const remaining = element("details", undefined, "siting-evidence");
+    remaining.append(element("summary", "Site checks still required before choosing a location"));
+    const list = element("ul");
+    for (const item of section.dueDiligence) list.append(element("li", item));
+    remaining.append(list);
+    result.append(remaining);
+  }
   const entry = catalogue.layers.find(layer => layer.title === section.title);
-  if (entry) {
-    result.append(link("Publisher record ↗", entry.source));
+  if (entry && entry.type !== "siting") {
+    if (entry.source) result.append(link("Publisher record ↗", entry.source));
     for (const source of entry.relatedSources || []) {
       result.append(document.createTextNode(" · "), link(source.title + " ↗", source.url));
     }
@@ -120,6 +143,8 @@ function inspectLocation(latlng, selectedFeature) {
   const locationNode = element("div", location, "inspection-coordinates");
   content.append(title, locationNode);
   content.append(copyLocationButton(location, locationNode));
+  const sitingUpdates = element("div", undefined, "inspection-siting-results");
+  content.append(sitingUpdates);
   if (selectedFeature) {
     content.append(inspectionSection(featureDetails(selectedFeature.feature, selectedFeature.entry)));
   }
@@ -132,11 +157,12 @@ function inspectLocation(latlng, selectedFeature) {
   const entries = catalogue.layers.filter(entry => displayed.has(entry.id));
   const services = entries.filter(entry => inspectableServices.has(entry.type));
   const activeResource = entries.find(entry => entry.resource && entry.inspectionImage);
+  const activeSiting = entries.find(entry => entry.type === "siting");
   const updates = element("div", undefined, "inspection-results");
   const progress = element("p", "", "inspection-note");
   progress.setAttribute("role", "status");
   if (services.length) progress.textContent = "Checking selected layers…";
-  else if (!activeResource && !selectedFeature && !planningFeatures.length) {
+  else if (!activeResource && !activeSiting && !selectedFeature && !planningFeatures.length) {
     progress.textContent = entries.some(entry => entry.context)
       ? "No selected planning polygon at this location."
       : "Turn on a screening layer or click a mapped line, station, or power site.";
@@ -152,6 +178,19 @@ function inspectLocation(latlng, selectedFeature) {
     .setLatLng(latlng).setContent(content);
   locationInspection = {controller, marker, popup};
   popup.openOn(map);
+
+  if (activeSiting && sitingStore) {
+    sitingUpdates.append(element("p", "Reading saved siting result…", "inspection-note"));
+    SitingResults.inspect(sitingStore, activeSiting, latlng).then(section => {
+      if (controller.signal.aborted) return;
+      sitingUpdates.replaceChildren(inspectionSection(section));
+      popup.update();
+    }).catch(() => {
+      if (controller.signal.aborted) return;
+      sitingUpdates.replaceChildren(element("p", "Saved siting details are unavailable here; no conclusion can be made.", "inspection-note"));
+      popup.update();
+    });
+  }
 
   if (activeResource) {
     inspectResource(activeResource, latlng).then(section => {

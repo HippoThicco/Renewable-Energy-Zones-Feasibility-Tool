@@ -39,7 +39,9 @@ function decorateOverlayRow(node, entry) {
 
   const symbol = element("span", "", "layer-symbol");
   symbol.setAttribute("aria-hidden", "true");
-  if (entry.ramp?.colors) {
+  if (entry.type === "siting") {
+    symbol.style.background = "linear-gradient(to right, #ca3f41 0 33%, #e6ac35 33% 66%, #23915f 66%)";
+  } else if (entry.ramp?.colors) {
     symbol.style.background = "linear-gradient(to right, " + entry.ramp.colors.join(", ") + ")";
   } else if (entry.classField) {
     applySymbol(symbol, entry.legend[0]);

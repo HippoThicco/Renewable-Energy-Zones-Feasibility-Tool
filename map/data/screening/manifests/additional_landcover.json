@@ -1,0 +1,382 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-11-25T17:58:17+00:00",
+  "status": "prepared_public_cover_extension",
+  "source_id": "nrcan_landcover_2020",
+  "title": "NRCan2020 Land Cover of Canada; native Ontario extraction",
+  "source_url": "https://datacube-prod-data-public.s3.ca-central-1.amazonaws.com/store/land/landcover/landcover-2020-classification.tif",
+  "source_reference": "https://open.canada.ca/data/en/dataset/ee1580ab-a23d-4f86-a09b-79763677eb47",
+  "license": "Open Government Licence - Canada",
+  "license_url": "https://open.canada.ca/en/open-government-licence-canada",
+  "publisher": "Natural Resources Canada",
+  "vintage": "2020 reference cover; publisher catalogue modified2025-09-23; source file last modified2024-03-12",
+  "retrieved_utc": "2026-11-25T17:55:20+00:00",
+  "source_raster": {
+    "path": "data/screening/raw/2026-11-25/additional_landcover/nrcan-2020-ontario-native.tif",
+    "sha256": "6834da0dc4540397ad8c27fdb57ebec1ca5c7e59c4de780c8e3d37bbbadc7628",
+    "bytes": 294549324,
+    "source_url": "https://datacube-prod-data-public.s3.ca-central-1.amazonaws.com/store/land/landcover/landcover-2020-classification.tif",
+    "retrieved_utc": "2026-11-25T17:55:20+00:00",
+    "grid_sha256": "0ee56ce760ec4efcb6e379592ded170b7a1ca6d18c6be1ccc7adb181ee39b0b2",
+    "source_metadata": {
+      "crs": "EPSG:3979",
+      "crs_wkt": "PROJCS[\"NAD83(CSRS) / Canada Atlas Lambert\",GEOGCS[\"NAD83(CSRS)\",DATUM[\"NAD83_Canadian_Spatial_Reference_System\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6140\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4617\"]],PROJECTION[\"Lambert_Conformal_Conic_2SP\"],PARAMETER[\"latitude_of_origin\",49],PARAMETER[\"central_meridian\",-95],PARAMETER[\"standard_parallel_1\",49],PARAMETER[\"standard_parallel_2\",77],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"3979\"]]",
+      "resolution_m": [
+        30.0,
+        30.0
+      ],
+      "width": 190001,
+      "height": 160001,
+      "nodata": 0.0,
+      "dtype": "uint8",
+      "bounds": [
+        -2600010.0,
+        -885090.0,
+        3100020.0,
+        3914940.0
+      ],
+      "tags": {
+        "TIFFTAG_SOFTWARE": "PCI Geomatica",
+        "TIFFTAG_DATETIME": "2020:07:01 12:00:00",
+        "TIFFTAG_ARTIST": "PCI",
+        "AREA_OR_POINT": "Area"
+      },
+      "block_shapes": [
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    "requested_grid_bounds": [
+      56750,
+      284000,
+      1676750,
+      1897250
+    ],
+    "requested_grid_crs": "EPSG:10820",
+    "native_window": [
+      85787,
+      100122,
+      55554,
+      54655
+    ],
+    "crs": "EPSG:3979",
+    "transform": [
+      30.0,
+      0.0,
+      -26400.0,
+      0.0,
+      -30.0,
+      911280.0
+    ],
+    "width": 55554,
+    "height": 54655,
+    "resolution_m": [
+      30,
+      30
+    ],
+    "nodata": 0,
+    "native_class_counts_bbox": {
+      "0": 991164292,
+      "1": 666361765,
+      "2": 34244160,
+      "5": 80594795,
+      "6": 239019070,
+      "8": 120619353,
+      "10": 78148027,
+      "11": 2133682,
+      "12": 10287606,
+      "13": 2534853,
+      "14": 321263234,
+      "15": 61969422,
+      "16": 1679080,
+      "17": 18377088,
+      "18": 407907443
+    },
+    "remote_etag": "\"405edce5bc9a3201d46f98e389cdefe6-252\"",
+    "remote_last_modified": "Tue, 12 Mar 2024 19:17:54 GMT",
+    "remote_content_length": 2107707760,
+    "scope": "Native30m rectangle covering the complete adopted Ontario analysis envelope plus two source pixels; includes outside-province context",
+    "processing": "HTTP byte-range reads; original numeric cells retained; lossless GeoTIFF re-encoding only",
+    "elapsed_seconds": 129.72
+  },
+  "references": {
+    "nrcan-2020-class-index.pdf": {
+      "source_url": "https://datacube-prod-data-public.s3.ca-central-1.amazonaws.com/store/land/landcover/ClassIndex_v2.pdf",
+      "resolved_url": "https://datacube-prod-data-public.s3.ca-central-1.amazonaws.com/store/land/landcover/ClassIndex_v2.pdf",
+      "retrieved_utc": "2026-11-25T17:49:03+00:00",
+      "file": "data/screening/raw/2026-11-25/additional_landcover/nrcan-2020-class-index.pdf",
+      "bytes": 132292,
+      "sha256": "827bfbfb92559f46b3c9484f40f9549d0bcfd345ae184145fa8f573549dabe46",
+      "http_status": 200,
+      "etag": "\"f19fba3aa2d726edeba3761ca2e8680a\"",
+      "last_modified": "Tue, 23 Sep 2025 15:57:38 GMT",
+      "content_type": "application/pdf"
+    },
+    "nrcan-2020-catalogue.json": {
+      "source_url": "https://open.canada.ca/data/api/action/package_show?id=ee1580ab-a23d-4f86-a09b-79763677eb47",
+      "resolved_url": "https://open.canada.ca/data/api/action/package_show?id=ee1580ab-a23d-4f86-a09b-79763677eb47",
+      "retrieved_utc": "2026-11-25T17:49:03+00:00",
+      "file": "data/screening/raw/2026-11-25/additional_landcover/nrcan-2020-catalogue.json",
+      "bytes": 16409,
+      "sha256": "88c8dbb76cd776d4ca9d94ddcf369d3a955cad2a1ae3c0ea6504d5c402128705",
+      "http_status": 200,
+      "etag": null,
+      "last_modified": null,
+      "content_type": "application/json;charset=utf-8"
+    }
+  },
+  "class_labels": {
+    "1": "Temperate or sub-polar needleleaf forest",
+    "2": "Sub-polar taiga needleleaf forest",
+    "5": "Temperate or sub-polar broadleaf deciduous forest",
+    "6": "Mixed forest",
+    "8": "Temperate or sub-polar shrubland",
+    "10": "Temperate or sub-polar grassland",
+    "11": "Sub-polar or polar shrubland-lichen-moss",
+    "12": "Sub-polar or polar grassland-lichen-moss",
+    "13": "Sub-polar or polar barren-lichen-moss",
+    "14": "Wetland",
+    "15": "Cropland",
+    "16": "Barren land",
+    "17": "Urban and built-up",
+    "18": "Water",
+    "19": "Snow and ice"
+  },
+  "class_groups": {
+    "nrcan": {
+      "water_fraction": [
+        18
+      ],
+      "occupied_fraction": [
+        17
+      ],
+      "wetland_peatland_fraction": [
+        14
+      ],
+      "forest_fraction": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "shrub_fraction": [
+        8,
+        11
+      ],
+      "agricultural_fraction": [
+        15
+      ],
+      "urban_fraction": [
+        17
+      ],
+      "greenhouse_fraction": []
+    },
+    "aafc": {
+      "water_fraction": [
+        20
+      ],
+      "occupied_fraction": [
+        34,
+        35
+      ],
+      "wetland_peatland_fraction": [
+        80,
+        85
+      ],
+      "forest_fraction": [
+        200,
+        210,
+        220,
+        230
+      ],
+      "shrub_fraction": [
+        50
+      ],
+      "agricultural_fraction": [
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199
+      ],
+      "urban_fraction": [
+        34
+      ],
+      "greenhouse_fraction": [
+        35
+      ]
+    }
+  },
+  "grid_sha256": "0ee56ce760ec4efcb6e379592ded170b7a1ca6d18c6be1ccc7adb181ee39b0b2",
+  "domain_sha256": "7d10df817de0e100475115c90eb4bde298558e6b5c5bd948944b7f42afc45607",
+  "aafc_source": {
+    "path": "data/screening/raw/2026-11-25/rasters/aci_2025_on_v1-original.tif",
+    "sha256": "edbb998142520b0c413a6f39ebfb54927c0ea9c1d70d70a8dab93b2cdc4132d5",
+    "vintage": "2025"
+  },
+  "priority_rule": "Use AAFC2025 wherever any valid AAFC classification exists in the full250m cell. Fill cells with zero AAFCknown fraction from NRCan2020. Mixed primary unknown portions remain unresolved; no assumed subcell overlap or weighted mixing.",
+  "fractions": {
+    "source_extent_fraction": 1,
+    "known_class_fraction": 2,
+    "unknown_class_fraction": 3,
+    "water_fraction": 4,
+    "occupied_fraction": 5,
+    "wetland_peatland_fraction": 6,
+    "forest_fraction": 7,
+    "shrub_fraction": 8,
+    "agricultural_fraction": 9,
+    "urban_fraction": 10,
+    "greenhouse_fraction": 11,
+    "aafc_known_support_fraction": 12,
+    "nrcan_known_support_fraction": 13
+  },
+  "flags": {
+    "water_any": 1,
+    "occupied_any": 2,
+    "wetland_peatland_any": 3,
+    "forest_any": 4,
+    "shrub_any": 5,
+    "agricultural_any": 6,
+    "urban_any": 7,
+    "greenhouse_any": 8,
+    "unknown_any": 9,
+    "source_priority": 10
+  },
+  "statistics": {
+    "ontario_cells": 15846793,
+    "aafc_primary_cells": 7638849,
+    "nrcan_fill_cells": 8207944,
+    "neither_known_cells": 0,
+    "aafc_unknown_any_cells": 8219532,
+    "merged_unknown_any_cells": 11588,
+    "aafc_known_cell_equivalents": 7633416.014406717,
+    "merged_known_cell_equivalents": 15841360.014406724,
+    "merged_flag_cell_counts": {
+      "water_any": 4353252,
+      "occupied_any": 1081812,
+      "wetland_peatland_any": 7543878,
+      "forest_any": 13385385,
+      "shrub_any": 3568150,
+      "agricultural_any": 1181987,
+      "urban_any": 1081327,
+      "greenhouse_any": 3258,
+      "unknown_any": 11588
+    },
+    "native_cover_known_fraction_before": 0.4817009987072285,
+    "native_cover_known_fraction_after": 0.9996571555144769,
+    "runtime_seconds": 130.19
+  },
+  "files": {
+    "nrcan_fractions": {
+      "path": "data/screening/prepared/ontario_siting/landcover_extension_nrcan_fractions.tif",
+      "sha256": "fb692270d936df7343c6fd68db8061b530d8c8079ddb7a96c685b89a5b0c4362",
+      "bytes": 208403439
+    },
+    "merged_fractions": {
+      "path": "data/screening/prepared/ontario_siting/landcover_extension_merged_fractions.tif",
+      "sha256": "62cc6068b0466553dd566cf80f19beb60bfc0c23f280e79a1bd41b91a0f6090d",
+      "bytes": 202142308
+    },
+    "merged_flags": {
+      "path": "data/screening/prepared/ontario_siting/landcover_extension_merged_flags.tif",
+      "sha256": "f87a81c67b032c8d64137d9d2ce84d46801b86a03b65200af39de38130fc349a",
+      "bytes": 10202275
+    },
+    "readme": {
+      "path": "data/screening/prepared/ontario_siting/landcover_extension_README.md",
+      "sha256": "5835270c48dca19c1f87aebb8a8f7c7750db0cf72815effad9f24903fad77306",
+      "bytes": 2348
+    }
+  },
+  "generator": {
+    "path": "tools/screening/additional_landcover.py",
+    "sha256": "f30f836f59013daab2c5b2a8c06264e7f285377a0a64d15ad49c8cce3c4cda85",
+    "bytes": 21391
+  },
+  "limitations": [
+    "Mapped-cover evidence is not legal/planning clearance, consent, tenure, classified receptors or engineering feasibility.",
+    "NRCan gap-fill is circa2020; AAFC is2025. Neither establishes current field conditions.",
+    "Native30m pixels are coarsened to250m indicator fractions with minority flags retained. Cells are not parcels or individual footprints.",
+    "Urban/built-up class has no separate highway/road category; no road footprint or right-of-way is inferred.",
+    "Forest, shrub, agriculture and wetland classes are review/context indicators, not legal designations or default exclusions.",
+    "AAFCurban34 and greenhouse35 are separately exposed; NRCanurban17 cannot distinguish greenhouses.",
+    "Fractions describe the full grid cell, including mixed boundary cells; use the unchanged Ontario boundary-edge mask."
+  ]
+}

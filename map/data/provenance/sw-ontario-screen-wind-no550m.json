@@ -1,0 +1,27 @@
+{
+  "title": "Southwestern Ontario Wind OSM Screening · No 550 m Building Setback (50 m)",
+  "source_raster": "outputs/screening/2026-11-29-sw-ontario-osm-02-wind-no550m/wind_status.tif",
+  "source_raster_sha256": "c288368f0d8a8f07e8a527d7f46276d4eaa109066c89b5018eda45c210f222bc",
+  "minimum_contiguous_patch_ha": 25.0,
+  "display_crs": "EPSG:3857",
+  "display_bounds_epsg4326": [
+    -83.29807828116377,
+    41.66642955769588,
+    -79.3398847834156,
+    45.37851480735673
+  ],
+  "display_bounds_epsg3857": [
+    -9272699.65831739,
+    5111142.438930664,
+    -8832075.57368682,
+    5681309.037707444
+  ],
+  "display_width": 1700,
+  "display_height": 2200,
+  "status_counts_display": {
+    "excluded": 1069759,
+    "sliver_below_min_ha": 3898,
+    "viable_rez": 2631
+  },
+  "output_sha256": "473d0cfbdc4c3a49fc7521f3407e8d16f43cf5f534b2a76587e63d9b4b9f5ae6"
+}

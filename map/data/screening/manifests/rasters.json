@@ -1,0 +1,460 @@
+{
+  "snapshot_date": "2026-11-25",
+  "pilot_bbox_4326": [
+    -80.75,
+    43.7,
+    -80.0,
+    44.3
+  ],
+  "layers": {
+    "wind": {
+      "status": "ok",
+      "raster": "data/screening/raw/2026-11-25/rasters/gwa4-wind-100m-ontario-native.tif",
+      "band": 1,
+      "file": "data/screening/raw/2026-11-25/rasters/gwa4-wind-100m-ontario-native.tif",
+      "bytes": 94730619,
+      "sha256": "2633199853b466625131ca209fe9ccd8c010d7b0169927c68f53b7672d95197d",
+      "source_url": "https://gwa.cdn.nazkamapps.com/country_tifs_v4/CAN_wind-speed_100m.tif",
+      "source_reference": "https://globalwindatlas.info/en/download/gis-files",
+      "license": "CC BY 4.0; Global Wind Atlas terms",
+      "license_url": "https://globalwindatlas.info/about/TermsOfUse",
+      "publisher": "DTU / World Bank, Global Wind Atlas 4.0",
+      "units": "m/s at 100 m above ground",
+      "vintage": "GWA4; 2008–2017 model climatology",
+      "retrieved_utc": "2026-11-25T15:51:59+00:00",
+      "scope": "Ontario bounding rectangle at native source resolution",
+      "query_bbox": [
+        -95.25,
+        41.6,
+        -74.3,
+        57.05
+      ],
+      "crs": "EPSG:4326",
+      "resolution": [
+        0.002500000000000001,
+        0.002500000000000001
+      ],
+      "transform": [
+        0.002500000000000001,
+        0.0,
+        -95.25124999999997,
+        0.0,
+        -0.002500000000000001,
+        57.051249999999996
+      ],
+      "width": 8381,
+      "height": 6181,
+      "count": 1,
+      "dtype": "float32",
+      "nodata": null,
+      "nodata_is_nan": true,
+      "bounds": [
+        -95.25124999999997,
+        41.59874999999999,
+        -74.29874999999996,
+        57.051249999999996
+      ],
+      "pilot_valid_fraction": 1.0,
+      "pilot_statistics": {
+        "min": 5.307217121124268,
+        "p05": 6.78907585144043,
+        "median": 7.671820163726807,
+        "p95": 8.037291526794434,
+        "max": 8.665223121643066
+      },
+      "limitations": [
+        "Mean wind speed is not a capacity factor or site certification.",
+        "Native grid is 0.0025 degrees (nominally 250 m); effective resolution varies geographically.",
+        "Rectangle includes land/water outside Ontario; apply an analysis boundary separately."
+      ],
+      "provenance": "data/screening/raw/2026-11-25/rasters/gwa4-wind-100m-ontario-native.extract.json"
+    },
+    "solar": {
+      "status": "ok",
+      "raster": "data/screening/raw/2026-11-25/rasters/nrcan-solar-ghi-1998-2022-original.tif",
+      "band": 1,
+      "file": "data/screening/raw/2026-11-25/rasters/nrcan-solar-ghi-1998-2022-original.tif",
+      "bytes": 24791077,
+      "sha256": "71be9c95a3a85e1a7384c24a870342ba4d810f925ace803c169d0bde508284b8",
+      "source_url": "https://ftp.maps.canada.ca/pub/nrcan_rncan/Solar-energy_Energie-solaire/average%20daily%20insolation/GeoTIFFs/NRCan_Canada_Daily-Average_Insolation_1998-2022_H+00_S+00.tif.aux.zip",
+      "source_reference": "https://open.canada.ca/data/en/dataset/1ab9f334-1e24-468b-bdc5-c086b3c19c8a",
+      "license": "Open Government Licence – Canada",
+      "license_url": "https://open.canada.ca/en/open-government-licence-canada",
+      "publisher": "Natural Resources Canada",
+      "units": "kWh/m2/day",
+      "vintage": "1998–2022 annual daily average",
+      "retrieved_utc": "2026-11-25T15:52:01+00:00",
+      "scope": "Complete original Canada raster, all 13 bands retained; use annual band 1",
+      "crs": "EPSG:4326",
+      "resolution": [
+        0.09999999999999432,
+        0.10000000000000142
+      ],
+      "transform": [
+        0.09999999999999432,
+        0.0,
+        -141.0,
+        0.0,
+        0.10000000000000142,
+        40.0
+      ],
+      "width": 891,
+      "height": 450,
+      "count": 13,
+      "dtype": "float64",
+      "nodata": null,
+      "nodata_is_nan": true,
+      "bounds": [
+        -141.0,
+        85.00000000000064,
+        -51.900000000005065,
+        40.0
+      ],
+      "pilot_valid_fraction": 1.0,
+      "pilot_statistics": {
+        "min": 3.6329718367493773,
+        "p05": 3.6505554139443963,
+        "median": 3.727789518988227,
+        "p95": 3.760047929054395,
+        "max": 3.7781485162636512
+      },
+      "archive": {
+        "file": "data/screening/raw/2026-11-25/rasters/nrcan-solar-ghi-1998-2022-original.zip",
+        "bytes": 23310842,
+        "sha256": "b8ef59e89b56d5dfe39e7bbba5748f6386bda88173fadf266e74a4b065061e08"
+      },
+      "provenance": "data/screening/raw/2026-11-25/rasters/nrcan-solar-ghi-1998-2022-original.extract.json",
+      "limitations": [
+        "Source resolution is 0.1 degree (roughly 10 km), not the analysis output pixel size.",
+        "Horizontal irradiation is not electrical yield; it does not account for panel design, snow, temperature or losses."
+      ]
+    },
+    "crop_cover": {
+      "status": "ok",
+      "raster": "data/screening/raw/2026-11-25/rasters/aci_2025_on_v1-original.tif",
+      "band": 1,
+      "file": "data/screening/raw/2026-11-25/rasters/aci_2025_on_v1-original.tif",
+      "bytes": 131778272,
+      "sha256": "edbb998142520b0c413a6f39ebfb54927c0ea9c1d70d70a8dab93b2cdc4132d5",
+      "source_url": "https://agriculture.canada.ca/atlas/data_donnees/annualCropInventory/data_donnees/tif/2025/aci_2025_on_v1.zip",
+      "source_reference": "https://open.canada.ca/data/en/dataset/89073037-d2fc-4a6d-9ce9-f0b1bcb48745",
+      "license": "Open Government Licence – Canada",
+      "license_url": "https://open.canada.ca/en/open-government-licence-canada",
+      "publisher": "Agriculture and Agri-Food Canada",
+      "units": "Original AAFC integer class code",
+      "vintage": "2025 growing season; Ontario version 1",
+      "retrieved_utc": "2026-11-25T15:52:23+00:00",
+      "scope": "Complete original Ontario numeric crop/land-cover raster",
+      "crs": "EPSG:10820",
+      "resolution": [
+        30.0,
+        30.0
+      ],
+      "transform": [
+        30.0,
+        0.0,
+        59160.0,
+        0.0,
+        -30.0,
+        1239570.0
+      ],
+      "width": 53996,
+      "height": 31860,
+      "count": 1,
+      "dtype": "uint8",
+      "nodata": null,
+      "nodata_is_nan": false,
+      "bounds": [
+        59160.0,
+        283770.0,
+        1679040.0,
+        1239570.0
+      ],
+      "pilot_valid_fraction": 1.0,
+      "pilot_statistics": {
+        "min": 20.0,
+        "p05": 34.0,
+        "median": 147.0,
+        "p95": 230.0,
+        "max": 230.0
+      },
+      "pilot_class_counts": {
+        "20": 49060,
+        "30": 63711,
+        "34": 304492,
+        "35": 61,
+        "50": 4235,
+        "80": 192236,
+        "110": 436,
+        "122": 1404983,
+        "131": 83,
+        "133": 14800,
+        "134": 3703,
+        "136": 22733,
+        "137": 4724,
+        "138": 636,
+        "142": 42,
+        "145": 593773,
+        "146": 20339,
+        "147": 995355,
+        "148": 304,
+        "149": 103,
+        "153": 19884,
+        "158": 928876,
+        "162": 270,
+        "167": 1560,
+        "176": 39,
+        "177": 18044,
+        "178": 44,
+        "179": 4603,
+        "188": 516,
+        "190": 114,
+        "192": 2209,
+        "194": 6280,
+        "210": 279622,
+        "220": 673863,
+        "230": 666592
+      },
+      "archive": {
+        "file": "data/screening/raw/2026-11-25/rasters/aci_2025_on_v1-original.zip",
+        "bytes": 195724345,
+        "sha256": "eadafb6e7a0cbfa4646a32ccce58d8815a2cf4befa36f79ca9e47329a55a3b02"
+      },
+      "class_lookup": {
+        "source_url": "https://agriculture.canada.ca/atlas/data_donnees/annualCropInventory/supportdocument_documentdesupport/aci_crop_classifications_iac_classifications_des_cultures.csv",
+        "resolved_url": "https://agriculture.canada.ca/atlas/data_donnees/annualCropInventory/supportdocument_documentdesupport/aci_crop_classifications_iac_classifications_des_cultures.csv",
+        "retrieved_utc": "2026-11-25T15:52:01+00:00",
+        "file": "data/screening/raw/2026-11-25/rasters/aafc-crop-classifications.csv",
+        "bytes": 3440,
+        "sha256": "0f84b45ddf5a5088e73e7262bcaa23bf08213c9e30db8a6cc371eaefbfad14a6",
+        "http_status": 200,
+        "etag": "\"d70-645c182380d90\"",
+        "last_modified": "Fri, 12 Dec 2025 13:47:55 GMT",
+        "content_type": "text/csv"
+      },
+      "provenance": "data/screening/raw/2026-11-25/rasters/aci_2025_on_v1-original.extract.json",
+      "confidence_raster": {
+        "file": "data/screening/raw/2026-11-25/rasters/aci_2025_on_confidence_v1-original.tif",
+        "bytes": 74031349,
+        "sha256": "2ca04fb968e4f20089e87ef8393ba73e0b9a51019c3735c71f52d7b209e60d2a",
+        "crs": "EPSG:10820",
+        "resolution": [
+          30.0,
+          30.0
+        ],
+        "transform": [
+          30.0,
+          0.0,
+          59160.0,
+          0.0,
+          -30.0,
+          1239570.0
+        ],
+        "width": 53996,
+        "height": 31860,
+        "count": 1,
+        "dtype": "uint8",
+        "nodata": null,
+        "nodata_is_nan": false,
+        "bounds": [
+          59160.0,
+          283770.0,
+          1679040.0,
+          1239570.0
+        ],
+        "pilot_valid_fraction": 1.0,
+        "pilot_statistics": {
+          "min": 0.0,
+          "p05": 54.0,
+          "median": 93.0,
+          "p95": 98.0,
+          "max": 100.0
+        },
+        "pilot_class_counts": {
+          "0": 310,
+          "1": 1994,
+          "2": 1324,
+          "4": 2430,
+          "7": 42,
+          "8": 2867,
+          "9": 1135,
+          "11": 372,
+          "12": 633,
+          "13": 662,
+          "14": 317,
+          "15": 11776,
+          "16": 2193,
+          "18": 2299,
+          "20": 64,
+          "21": 7281,
+          "22": 268,
+          "23": 11427,
+          "26": 411,
+          "27": 37,
+          "29": 108,
+          "31": 5960,
+          "32": 1038,
+          "35": 441,
+          "40": 335,
+          "43": 80516,
+          "46": 76,
+          "47": 146352,
+          "48": 19671,
+          "49": 2045,
+          "50": 195,
+          "54": 22145,
+          "56": 9,
+          "57": 110186,
+          "60": 40,
+          "62": 335,
+          "66": 146,
+          "67": 162,
+          "68": 266185,
+          "69": 80,
+          "70": 1921,
+          "71": 293,
+          "74": 9408,
+          "76": 32080,
+          "78": 21772,
+          "79": 28782,
+          "80": 195,
+          "81": 241763,
+          "82": 14343,
+          "83": 14849,
+          "84": 3709,
+          "85": 483102,
+          "86": 30024,
+          "87": 18,
+          "89": 828043,
+          "91": 155113,
+          "93": 1086076,
+          "94": 446609,
+          "95": 822694,
+          "98": 1089505,
+          "100": 264159
+        },
+        "units": "Publisher confidence code; interpret using AAFC product specification before thresholding"
+      },
+      "limitations": [
+        "Crop classification is satellite-derived and does not establish official agricultural designations or tenure.",
+        "Use nearest-neighbour/mode resampling only; class numbers are categorical, not continuous.",
+        "Missing/unclassified pixels must remain unknown."
+      ]
+    },
+    "slope": {
+      "status": "ok",
+      "raster": "data/screening/raw/2026-11-25/rasters/mrdem30-slope-pilot-derived.tif",
+      "band": 1,
+      "file": "data/screening/raw/2026-11-25/rasters/mrdem30-slope-pilot-derived.tif",
+      "bytes": 29512068,
+      "sha256": "e6e8dbe46e34c067cd1cbd3707948f71f8084eec7c53f064036498cbade6f87b",
+      "source_url": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/mrdem-30/mrdem-30-dtm.tif",
+      "source_reference": "https://open.canada.ca/data/en/dataset/18752265-bda3-498c-a4ba-9dfe68cb98da",
+      "license": "Open Government Licence – Canada; includes modified Copernicus DEM data",
+      "license_url": "https://open.canada.ca/en/open-government-licence-canada",
+      "publisher": "Natural Resources Canada",
+      "units": "degrees from horizontal",
+      "vintage": "2026-06-22T12:00:00Z",
+      "retrieved_utc": "2026-11-25T15:52:29+00:00",
+      "scope": "Wellington–Dufferin pilot plus 0.05 degree halo; native 30 m grid",
+      "query_bbox": [
+        -80.8,
+        43.65,
+        -79.95,
+        44.35
+      ],
+      "crs": "EPSG:3979",
+      "resolution": [
+        30.0,
+        30.0
+      ],
+      "transform": [
+        30.0,
+        0.0,
+        1146000.0,
+        0.0,
+        -30.0,
+        -377790.0
+      ],
+      "width": 2867,
+      "height": 3111,
+      "count": 1,
+      "dtype": "float32",
+      "nodata": null,
+      "nodata_is_nan": true,
+      "bounds": [
+        1146000.0,
+        -471120.0,
+        1232010.0,
+        -377790.0
+      ],
+      "pilot_valid_fraction": 1.0,
+      "pilot_statistics": {
+        "min": 2.9142140192561783e-05,
+        "p05": 0.12301200404763223,
+        "median": 1.1882215738296509,
+        "p95": 6.306940984725946,
+        "max": 40.130401611328125
+      },
+      "native_dem": {
+        "file": "data/screening/raw/2026-11-25/rasters/mrdem30-dtm-pilot-native.tif",
+        "bytes": 20647872,
+        "sha256": "6d4db7e7e79dcc22243828c6207efeb9274b13b577de2111573579512ca3d2d8",
+        "crs": "EPSG:3979",
+        "resolution": [
+          30.0,
+          30.0
+        ],
+        "transform": [
+          30.0,
+          0.0,
+          1146000.0,
+          0.0,
+          -30.0,
+          -377790.0
+        ],
+        "width": 2867,
+        "height": 3111,
+        "count": 1,
+        "dtype": "float32",
+        "nodata": -32767.0,
+        "nodata_is_nan": false,
+        "bounds": [
+          1146000.0,
+          -471120.0,
+          1232010.0,
+          -377790.0
+        ],
+        "pilot_valid_fraction": 1.0,
+        "pilot_statistics": {
+          "min": 191.38909912109375,
+          "p05": 257.58603515625,
+          "median": 440.2170104980469,
+          "p95": 509.88568115234375,
+          "max": 541.9854125976562
+        },
+        "units": "metres"
+      },
+      "stac_metadata": {
+        "source_url": "https://datacube.services.geo.ca/stac/api/collections/mrdem-30/items/mrdem",
+        "resolved_url": "https://datacube.services.geo.ca/stac/api/collections/mrdem-30/items/mrdem",
+        "retrieved_utc": "2026-11-25T15:52:24+00:00",
+        "file": "data/screening/raw/2026-11-25/rasters/mrdem-stac-item.json",
+        "bytes": 9845,
+        "sha256": "4492fba0d0588da9165de59d9ddfc76db6147c9451d251fd3469fd023e33b9a0",
+        "http_status": 200,
+        "etag": null,
+        "last_modified": null,
+        "content_type": "application/geo+json"
+      },
+      "provenance": "data/screening/raw/2026-11-25/rasters/mrdem30-slope-pilot-derived.derive.json",
+      "limitations": [
+        "Slope is derived locally by the documented finite-difference method, not copied from the styled WMS image.",
+        "30 m terrain cannot prove geotechnical suitability or detailed grading costs.",
+        "Coverage is limited to the pilot and halo; no Ontario-wide terrain claim."
+      ]
+    }
+  },
+  "scope_note": "Province/national resource snapshots plus pilot terrain; local research preparation only. No change to the published map.",
+  "updated_utc": "2026-11-25T15:54:49+00:00"
+}

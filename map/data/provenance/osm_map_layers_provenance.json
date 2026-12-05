@@ -1,0 +1,89 @@
+{
+  "generated_utc": "2026-11-28T21:51:27+00:00",
+  "public_sources_only": true,
+  "geojson_snapshots": {
+    "statcan_pop_centres": {
+      "path": "data/snapshots/statcan-population-centres-2021-ontario.geojson",
+      "feature_count": 298,
+      "bytes": 437535,
+      "sha256": "b855c515a6f4f27e85f34fc87b5b7f682427e7fa34de9a8d3a7a2727b4232a58"
+    },
+    "osm_pilot_windows": {
+      "path": "data/snapshots/osm-pilot-windows.geojson",
+      "feature_count": 2,
+      "bytes": 7114,
+      "sha256": "879ecf7ebd0a660682dcb88b6248b9b1d8c85775222341bcac1ce57d26462753"
+    },
+    "osm_occupied_landuse": {
+      "path": "data/snapshots/osm-occupied-landuse-pilots.geojson",
+      "feature_count": 3229,
+      "bytes": 1241182,
+      "sha256": "9678915f6e52bcdfa4c27a01e1923e7ae64457f859cab03afdf14f26168284b5"
+    },
+    "osm_power_lines": {
+      "path": "data/snapshots/osm-power-lines-pilots.geojson",
+      "feature_count": 30,
+      "bytes": 11681,
+      "sha256": "6d8ab17916da0f67dbbe6c1415b3bc209dabc8af92d73f1dd04177b858b350c9"
+    },
+    "osm_power_substations": {
+      "path": "data/snapshots/osm-power-substations-pilots.geojson",
+      "feature_count": 22,
+      "bytes": 10886,
+      "sha256": "52ba91057e1d67628e64cc9b90356dbb093312b08e6483ea88b73d26ea3326bc"
+    },
+    "osm_solar_hdbscan": {
+      "path": "data/snapshots/osm-solar-hdbscan-pilots.geojson",
+      "feature_count": 17,
+      "bytes": 1024380,
+      "sha256": "4c9964c77b142595d8afae891925c85e9de4f287714b53a5c6ba3e850da20988"
+    },
+    "osm_solar_ward": {
+      "path": "data/snapshots/osm-solar-ward-pilots.geojson",
+      "feature_count": 671,
+      "bytes": 897050,
+      "sha256": "988286be5407c77c91f8727d73b7feb0e6f527385c282cb03187a37633398bf8"
+    },
+    "osm_wind_rez": {
+      "path": "data/snapshots/osm-wind-rez-pilots.geojson",
+      "feature_count": 3,
+      "bytes": 7370,
+      "sha256": "3a5e0bbb32755ab15764fbccd2d74f4e5fdc2c5cce5bb39fc620df06ecaa5d10"
+    }
+  },
+  "raster_snapshots": {
+    "osm_screen_wd_solar": {
+      "png_path": "data/snapshots/osm-screen-wd-solar.png",
+      "png_bytes": 78969,
+      "png_sha256": "ab643567eeb1bbde355debafd70a061d019e19ea9ee1d44048013a89450103e9",
+      "meta_path": "data/provenance/osm-screen-wd-solar.json",
+      "meta_sha256": "90c17e347ed24a792244e210d85c35dbc9bb1962bda405cdc50109aec5678d2d",
+      "dimensions": [
+        1633,
+        1800
+      ]
+    },
+    "osm_screen_wd_wind": {
+      "png_path": "data/snapshots/osm-screen-wd-wind.png",
+      "png_bytes": 16714,
+      "png_sha256": "04480e5f3b38e073afc21a77f275d24308e6e5ec29208860c315abbd93ef9425",
+      "meta_path": "data/provenance/osm-screen-wd-wind.json",
+      "meta_sha256": "fc1d9ac2124f530c34ec8d6b17ea15a498f3304451596e0d1a344ebe98a71624",
+      "dimensions": [
+        1633,
+        1800
+      ]
+    },
+    "osm_screen_hv_solar": {
+      "png_path": "data/snapshots/osm-screen-hv-solar.png",
+      "png_bytes": 5683,
+      "png_sha256": "f5132177dacaad9584a8114afe67a656d1c6f6ec83d6fba0aca9ba29cca48832",
+      "meta_path": "data/provenance/osm-screen-hv-solar.json",
+      "meta_sha256": "7f62f23a864f1f9d20f3d5d57b8a089b3f7dc737d0c7339dc23059a6b40c899e",
+      "dimensions": [
+        510,
+        512
+      ]
+    }
+  }
+}

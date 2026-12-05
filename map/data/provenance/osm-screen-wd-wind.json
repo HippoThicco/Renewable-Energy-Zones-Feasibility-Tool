@@ -1,0 +1,27 @@
+{
+  "title": "Wellington–Dufferin Wind OSM Screening (20 m)",
+  "source_raster": "outputs/screening/2026-11-28-wellington-dufferin-osm-01/wind_status.tif",
+  "source_raster_sha256": "8d2a0d526ecc399ee533420d6c7467d3bf1b6fda1ae8c30d355aefa6a5ba465c",
+  "minimum_contiguous_patch_ha": 25.0,
+  "display_crs": "EPSG:3857",
+  "display_bounds_epsg4326": [
+    -80.75177471309647,
+    43.699648176302816,
+    -79.99723319601445,
+    44.29797775168242
+  ],
+  "display_bounds_epsg3857": [
+    -8989246.441715045,
+    5419079.08716353,
+    -8905251.26425109,
+    5511671.3198896125
+  ],
+  "display_width": 1633,
+  "display_height": 1800,
+  "status_counts_display": {
+    "excluded": 2893556,
+    "sliver_below_min_ha": 1110,
+    "viable_rez": 658
+  },
+  "output_sha256": "04480e5f3b38e073afc21a77f275d24308e6e5ec29208860c315abbd93ef9425"
+}

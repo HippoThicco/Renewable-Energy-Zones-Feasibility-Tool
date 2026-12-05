@@ -1,0 +1,5666 @@
+{
+  "schema_version": 1,
+  "dataset_id": "statcan_odb_v3_ontario",
+  "status": "complete",
+  "started_at": "2026-11-25T18:00:15.762379+00:00",
+  "publisher": "Statistics Canada",
+  "title": "Open Database of Buildings, version3.0, Ontario parts1–3",
+  "source_url": "https://www150.statcan.gc.ca/n1/pub/34-26-0001/342600012018001-eng.htm",
+  "metadata_url": "https://www150.statcan.gc.ca/n1/pub/34-26-0001/2018001/metadata-eng.htm",
+  "release_date": "2025-04-15",
+  "licence": "Open Government Licence – Canada; bundled provider-specific provenance and licence records retained",
+  "licence_url": "https://open.canada.ca/en/open-government-licence-canada",
+  "scope": "All three Ontario packages supplied by publisher, native EPSG:3347 feature data",
+  "coverage_claim": "Positive mapped-building evidence only; not complete Ontario buildings or statutory receptors",
+  "source_collection_period": "2024-11/2025-04",
+  "collection_date_is_observation_date": false,
+  "limitations": [
+    "Publisher describes incomplete coverage, primarily larger cities.",
+    "Provider download dates do not establish feature observation dates.",
+    "Source type/use/address/height may be absent, sentinel-coded or unverified.",
+    "Footprints do not establish occupancy, participation, permits or vacant-lot receptors.",
+    "No current all-Ontario noise-receptor clearance is inferred.",
+    "Overlap with previously acquired Ontario building sources requires provenance-aware use; do not sum as unique real-world buildings."
+  ],
+  "source_documents": [
+    {
+      "url": "https://www150.statcan.gc.ca/n1/pub/34-26-0001/342600012018001-eng.htm",
+      "error": "{\"url\": \"https://www150.statcan.gc.ca/n1/pub/34-26-0001/342600012018001-eng.htm\", \"errors\": [{\"attempt\": 1, \"at\": \"2026-11-25T18:00:15.847249+00:00\", \"error\": \"HTTP Error 403: Forbidden\"}, {\"attempt\": 2, \"at\": \"2026-11-25T18:00:17.919677+00:00\", \"error\": \"HTTP Error 403: Forbidden\"}, {\"attempt\": 3, \"at\": \"2026-11-25T18:00:22.001769+00:00\", \"error\": \"HTTP Error 403: Forbidden\"}]}",
+      "at": "2026-11-25T18:00:22.002279+00:00"
+    },
+    {
+      "url": "https://www150.statcan.gc.ca/n1/pub/34-26-0001/2018001/metadata-eng.htm",
+      "error": "{\"url\": \"https://www150.statcan.gc.ca/n1/pub/34-26-0001/2018001/metadata-eng.htm\", \"errors\": [{\"attempt\": 1, \"at\": \"2026-11-25T18:00:22.069462+00:00\", \"error\": \"HTTP Error 403: Forbidden\"}, {\"attempt\": 2, \"at\": \"2026-11-25T18:00:24.150160+00:00\", \"error\": \"HTTP Error 403: Forbidden\"}, {\"attempt\": 3, \"at\": \"2026-11-25T18:00:28.214361+00:00\", \"error\": \"HTTP Error 403: Forbidden\"}]}",
+      "at": "2026-11-25T18:00:28.214685+00:00"
+    }
+  ],
+  "parts": [
+    {
+      "id": "ontario_part_1",
+      "status": "complete",
+      "download": {
+        "url": "https://www150.statcan.gc.ca/pub/34-26-0001/2018001/zip/ODB_v3_ON_1.zip",
+        "final_url": "https://www150.statcan.gc.ca/n1/pub/34-26-0001/2018001/zip/ODB_v3_ON_1.zip",
+        "path": "data/screening/raw/2026-11-25/additional_buildings/statcan_odb_v3/ODB_v3_ON_1.zip",
+        "bytes": 375394604,
+        "sha256": "b3e15a5e3ef9b6ce91f6ceb1a0b02a417adbe7c6fd2689dc05a546a203e0f367",
+        "retrieved_at": "2026-11-25T18:02:51.532239+00:00",
+        "http_headers": {
+          "Content-Length": "375394604",
+          "Content-Type": "application/zip",
+          "Last-Modified": "Tue, 15 Apr 2025 12:30:48 GMT",
+          "ETag": "\"1660112c-632d056a16bec\""
+        },
+        "attempts": 1,
+        "earlier_errors": [],
+        "cached": false
+      },
+      "members": [
+        {
+          "archive_member": "ODB_v3_data_providers.csv",
+          "path": "data/screening/raw/2026-11-25/additional_buildings/statcan_odb_v3/part_1/ODB_v3_data_providers.csv",
+          "bytes": 190756,
+          "crc32": "a947fa0f"
+        },
+        {
+          "archive_member": "ODB_v3_metadata.pdf",
+          "path": "data/screening/raw/2026-11-25/additional_buildings/statcan_odb_v3/part_1/ODB_v3_metadata.pdf",
+          "bytes": 942136,
+          "crc32": "6bf56e58"
+        },
+        {
+          "archive_member": "ODB_v3_ON_1.gpkg",
+          "path": "data/screening/raw/2026-11-25/additional_buildings/statcan_odb_v3/part_1/ODB_v3_ON_1.gpkg",
+          "bytes": 932716544,
+          "crc32": "adaebea1"
+        }
+      ],
+      "gpkg_files": [
+        {
+          "path": "data/screening/raw/2026-11-25/additional_buildings/statcan_odb_v3/part_1/ODB_v3_ON_1.gpkg",
+          "bytes": 932716544,
+          "sha256": "52f6209bff6a97cdd085507d5065111dd0d1b66ef669582489b15ec55672a203",
+          "layers": [
+            {
+              "name": "ODB_v3_ON_1",
+              "srs_id": 3347,
+              "extent_native": [
+                7186292.931042599,
+                918766.2382921434,
+                7581701.198518686,
+                1235557.442669068
+              ],
+              "geometry_column": "geom",
+              "geometry_type": "MULTIPOLYGON",
+              "columns": [
+                {
+                  "name": "fid",
+                  "type": "INTEGER"
+                },
+                {
+                  "name": "geom",
+                  "type": "MULTIPOLYGON"
+                },
+                {
+                  "name": "id",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "source_id",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "source",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "dataset",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "csduid",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "csdname",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "prov_terr",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "name",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "type",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "address",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "year_built",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "units",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "floors",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "sq_ft",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "height",
+                  "type": "TEXT"
+                }
+              ],
+              "feature_count": 2000000,
+              "source_value_counts": [
+                {
+                  "value": "Government of Canada",
+                  "count": 482408
+                },
+                {
+                  "value": "City of Ottawa",
+                  "count": 385131
+                },
+                {
+                  "value": "Regional Municipality of York",
+                  "count": 320663
+                },
+                {
+                  "value": "City of Toronto",
+                  "count": 271829
+                },
+                {
+                  "value": "Regional Municipality of Durham",
+                  "count": 263487
+                },
+                {
+                  "value": "City of Kingston",
+                  "count": 58689
+                },
+                {
+                  "value": "County of Lennox & Addington",
+                  "count": 41670
+                },
+                {
+                  "value": "County of Frontenac",
+                  "count": 36186
+                },
+                {
+                  "value": "Government of Ontario",
+                  "count": 36045
+                },
+                {
+                  "value": "City of Cornwall",
+                  "count": 33498
+                },
+                {
+                  "value": "City of Quinte West",
+                  "count": 30327
+                },
+                {
+                  "value": "Town of Newmarket",
+                  "count": 29852
+                },
+                {
+                  "value": "City of Oshawa",
+                  "count": 7722
+                },
+                {
+                  "value": "City of Pickering",
+                  "count": 1416
+                },
+                {
+                  "value": "Government of Québec",
+                  "count": 896
+                },
+                {
+                  "value": "City of Brampton",
+                  "count": 87
+                },
+                {
+                  "value": "City of Markham",
+                  "count": 81
+                },
+                {
+                  "value": "District of Muskoka",
+                  "count": 5
+                },
+                {
+                  "value": "Regional Municipality of Peel",
+                  "count": 4
+                },
+                {
+                  "value": "County of Simcoe",
+                  "count": 3
+                },
+                {
+                  "value": "City of Mississauga",
+                  "count": 1
+                }
+              ],
+              "type_value_counts": [
+                {
+                  "value": "..",
+                  "count": 1892893
+                },
+                {
+                  "value": "Residential",
+                  "count": 51728
+                },
+                {
+                  "value": "Detached",
+                  "count": 17847
+                },
+                {
+                  "value": "Shed",
+                  "count": 13806
+                },
+                {
+                  "value": "Emerging Residential",
+                  "count": 4442
+                },
+                {
+                  "value": "Detatched Garage",
+                  "count": 3777
+                },
+                {
+                  "value": "Barn",
+                  "count": 2031
+                },
+                {
+                  "value": "Commercial",
+                  "count": 1801
+                },
+                {
+                  "value": "ORM_Boundary",
+                  "count": 1654
+                },
+                {
+                  "value": "Place of Worship",
+                  "count": 1124
+                },
+                {
+                  "value": "Urban_Centre",
+                  "count": 858
+                },
+                {
+                  "value": "School",
+                  "count": 782
+                },
+                {
+                  "value": "Detached Garage",
+                  "count": 585
+                },
+                {
+                  "value": "Rowhouse",
+                  "count": 574
+                },
+                {
+                  "value": "General",
+                  "count": 508
+                },
+                {
+                  "value": "Manufacturing",
+                  "count": 499
+                },
+                {
+                  "value": "Trailer",
+                  "count": 463
+                },
+                {
+                  "value": "Open Space",
+                  "count": 328
+                },
+                {
+                  "value": "Agricultural",
+                  "count": 278
+                },
+                {
+                  "value": "Special Uses",
+                  "count": 275
+                },
+                {
+                  "value": "Institutional",
+                  "count": 264
+                },
+                {
+                  "value": "Community Centre",
+                  "count": 248
+                },
+                {
+                  "value": "Plex",
+                  "count": 222
+                },
+                {
+                  "value": "Apartment",
+                  "count": 203
+                },
+                {
+                  "value": "Condominium",
+                  "count": 195
+                },
+                {
+                  "value": "Public Elementary School",
+                  "count": 181
+                },
+                {
+                  "value": "General_Employment",
+                  "count": 163
+                },
+                {
+                  "value": "Other",
+                  "count": 160
+                },
+                {
+                  "value": "NHS",
+                  "count": 152
+                },
+                {
+                  "value": "Fire Station",
+                  "count": 122
+                },
+                {
+                  "value": "Unknown",
+                  "count": 108
+                },
+                {
+                  "value": "Storage",
+                  "count": 101
+                },
+                {
+                  "value": "Mixed Office / Light Employment",
+                  "count": 96
+                },
+                {
+                  "value": "Catholic Elementary School",
+                  "count": 82
+                },
+                {
+                  "value": "Museum",
+                  "count": 77
+                },
+                {
+                  "value": "Mobile Home",
+                  "count": 75
+                },
+                {
+                  "value": "Church",
+                  "count": 65
+                },
+                {
+                  "value": "High Rise Apartment",
+                  "count": 51
+                },
+                {
+                  "value": "Education",
+                  "count": 49
+                },
+                {
+                  "value": "Retirement Home",
+                  "count": 48
+                },
+                {
+                  "value": "Community",
+                  "count": 48
+                },
+                {
+                  "value": "Education Facility",
+                  "count": 44
+                },
+                {
+                  "value": "Retail",
+                  "count": 43
+                },
+                {
+                  "value": "Bar / Restaurant",
+                  "count": 43
+                },
+                {
+                  "value": "Restaurant",
+                  "count": 42
+                },
+                {
+                  "value": "Library",
+                  "count": 41
+                },
+                {
+                  "value": "Childcare",
+                  "count": 39
+                },
+                {
+                  "value": "Office",
+                  "count": 36
+                },
+                {
+                  "value": "Purpose Built",
+                  "count": 34
+                },
+                {
+                  "value": "Major Institutional",
+                  "count": 34
+                },
+                {
+                  "value": "Community/Recreation Centre",
+                  "count": 29
+                },
+                {
+                  "value": "Municipal",
+                  "count": 27
+                },
+                {
+                  "value": "Health Centre",
+                  "count": 23
+                },
+                {
+                  "value": "Emergency",
+                  "count": 22
+                },
+                {
+                  "value": "Cafe",
+                  "count": 22
+                },
+                {
+                  "value": "Police Facility",
+                  "count": 20
+                },
+                {
+                  "value": "House",
+                  "count": 19
+                },
+                {
+                  "value": "Historic Sites",
+                  "count": 19
+                },
+                {
+                  "value": "Brewery",
+                  "count": 17
+                },
+                {
+                  "value": "Police Station",
+                  "count": 16
+                },
+                {
+                  "value": "Dining",
+                  "count": 16
+                },
+                {
+                  "value": "Bar / Restaurant / Performance",
+                  "count": 14
+                },
+                {
+                  "value": "Garage",
+                  "count": 13
+                },
+                {
+                  "value": "Seniors Residence",
+                  "count": 12
+                },
+                {
+                  "value": "Public High School",
+                  "count": 12
+                },
+                {
+                  "value": "Fitness/Recreation, Community Centres",
+                  "count": 12
+                },
+                {
+                  "value": "Community Hall",
+                  "count": 12
+                },
+                {
+                  "value": "Historic Sites / Government",
+                  "count": 11
+                },
+                {
+                  "value": "Ambulance Facility",
+                  "count": 10
+                },
+                {
+                  "value": "Post Secondary Institution",
+                  "count": 9
+                },
+                {
+                  "value": "Nursing Home",
+                  "count": 8
+                },
+                {
+                  "value": "Government Centre",
+                  "count": 8
+                },
+                {
+                  "value": "Cafe / Restaurant",
+                  "count": 8
+                },
+                {
+                  "value": "Place of Worship / Performance",
+                  "count": 7
+                },
+                {
+                  "value": "Place of Worship / Historic Sites",
+                  "count": 7
+                },
+                {
+                  "value": "Municipal Office",
+                  "count": 7
+                },
+                {
+                  "value": "Municipal Administration",
+                  "count": 7
+                },
+                {
+                  "value": "Education / Performance",
+                  "count": 7
+                },
+                {
+                  "value": "Retirement Residence",
+                  "count": 6
+                },
+                {
+                  "value": "Public Elementary (French)",
+                  "count": 6
+                },
+                {
+                  "value": "Plaza",
+                  "count": 6
+                },
+                {
+                  "value": "Low Rise Apartment",
+                  "count": 6
+                },
+                {
+                  "value": "Hospital",
+                  "count": 6
+                },
+                {
+                  "value": "Health",
+                  "count": 6
+                },
+                {
+                  "value": "Arena",
+                  "count": 6
+                },
+                {
+                  "value": "Theatre",
+                  "count": 5
+                },
+                {
+                  "value": "Supporting Institution",
+                  "count": 5
+                },
+                {
+                  "value": "Penitentiary",
+                  "count": 5
+                },
+                {
+                  "value": "Museum / Historic Sites",
+                  "count": 5
+                },
+                {
+                  "value": "Gallery/Exhibition, Retail",
+                  "count": 5
+                },
+                {
+                  "value": "Cafe / Retail",
+                  "count": 5
+                },
+                {
+                  "value": "Bar / Retail",
+                  "count": 5
+                },
+                {
+                  "value": "Ambulance Station",
+                  "count": 5
+                },
+                {
+                  "value": "Airport Facility",
+                  "count": 5
+                },
+                {
+                  "value": "Private Elementary School",
+                  "count": 4
+                },
+                {
+                  "value": "Long Term Care",
+                  "count": 4
+                },
+                {
+                  "value": "Education / Retail",
+                  "count": 4
+                },
+                {
+                  "value": "EMS Station",
+                  "count": 4
+                },
+                {
+                  "value": "Cafe / Bakery",
+                  "count": 4
+                },
+                {
+                  "value": "Bar / Restaurant / Performance / Gallery / Exhibition",
+                  "count": 4
+                },
+                {
+                  "value": "Bar / Performance",
+                  "count": 4
+                },
+                {
+                  "value": "Synagogue",
+                  "count": 3
+                },
+                {
+                  "value": "Retail / Education / Event",
+                  "count": 3
+                },
+                {
+                  "value": "Restaurant, Bar, Historic Sites",
+                  "count": 3
+                },
+                {
+                  "value": "Recycling Depot",
+                  "count": 3
+                },
+                {
+                  "value": "Public Works Garage",
+                  "count": 3
+                },
+                {
+                  "value": "Public (school closed)",
+                  "count": 3
+                },
+                {
+                  "value": "Ontario Works/Social Housing/Child Services",
+                  "count": 3
+                },
+                {
+                  "value": "Long Term Care Facility",
+                  "count": 3
+                },
+                {
+                  "value": "Library / Government",
+                  "count": 3
+                },
+                {
+                  "value": "Industrial",
+                  "count": 3
+                },
+                {
+                  "value": "Hockey Arena",
+                  "count": 3
+                },
+                {
+                  "value": "Historic Sites / Park",
+                  "count": 3
+                },
+                {
+                  "value": "Historic Sites / Education",
+                  "count": 3
+                },
+                {
+                  "value": "Government / Historic Sites",
+                  "count": 3
+                },
+                {
+                  "value": "Community College/University",
+                  "count": 3
+                },
+                {
+                  "value": "Community Centre / Fitness / Recreation",
+                  "count": 3
+                },
+                {
+                  "value": "City Facility",
+                  "count": 3
+                },
+                {
+                  "value": "Child Care Centre/Preschool",
+                  "count": 3
+                },
+                {
+                  "value": "Cafe / Restaurant / Retail",
+                  "count": 3
+                },
+                {
+                  "value": "Bar",
+                  "count": 3
+                },
+                {
+                  "value": "Train Station",
+                  "count": 2
+                },
+                {
+                  "value": "Social",
+                  "count": 2
+                },
+                {
+                  "value": "Shopping Centre",
+                  "count": 2
+                },
+                {
+                  "value": "Retail / Education",
+                  "count": 2
+                },
+                {
+                  "value": "Prison / Correctional Facility",
+                  "count": 2
+                },
+                {
+                  "value": "Performance / Retail",
+                  "count": 2
+                },
+                {
+                  "value": "Paramedic",
+                  "count": 2
+                },
+                {
+                  "value": "Ops Training",
+                  "count": 2
+                },
+                {
+                  "value": "OPP",
+                  "count": 2
+                },
+                {
+                  "value": "Museum & Archives",
+                  "count": 2
+                },
+                {
+                  "value": "Gymnasium",
+                  "count": 2
+                },
+                {
+                  "value": "Gallery/Exhibition, Education",
+                  "count": 2
+                },
+                {
+                  "value": "Fitness/Recreation",
+                  "count": 2
+                },
+                {
+                  "value": "Emergency Services",
+                  "count": 2
+                },
+                {
+                  "value": "Courthouse",
+                  "count": 2
+                },
+                {
+                  "value": "Continuing / Community Education",
+                  "count": 2
+                },
+                {
+                  "value": "Community/Rec Centre - City",
+                  "count": 2
+                },
+                {
+                  "value": "Cafe / Bar / Performance / Retail",
+                  "count": 2
+                },
+                {
+                  "value": "Bar / Restaurant / Retail",
+                  "count": 2
+                },
+                {
+                  "value": "Art Gallery",
+                  "count": 2
+                },
+                {
+                  "value": "Water Purification Plant",
+                  "count": 1
+                },
+                {
+                  "value": "WPP",
+                  "count": 1
+                },
+                {
+                  "value": "Veterinary Facility",
+                  "count": 1
+                },
+                {
+                  "value": "Secondary School",
+                  "count": 1
+                },
+                {
+                  "value": "Retail / Performance / Park",
+                  "count": 1
+                },
+                {
+                  "value": "Retail / Cafe",
+                  "count": 1
+                },
+                {
+                  "value": "Restaurant, Retail",
+                  "count": 1
+                },
+                {
+                  "value": "Restaurant, Performance",
+                  "count": 1
+                },
+                {
+                  "value": "Restaurant, Education",
+                  "count": 1
+                },
+                {
+                  "value": "Restaurant, Cafe, Performance",
+                  "count": 1
+                },
+                {
+                  "value": "Restaurant, Cafe, Bar, Performance",
+                  "count": 1
+                },
+                {
+                  "value": "Restaurant, Bar, Performance",
+                  "count": 1
+                },
+                {
+                  "value": "Restaurant, Bar, Gallery/Exhibition",
+                  "count": 1
+                },
+                {
+                  "value": "Public Secondary School",
+                  "count": 1
+                },
+                {
+                  "value": "Post-Secondary Education",
+                  "count": 1
+                },
+                {
+                  "value": "Performance, Gallery/Exhibition, Museum",
+                  "count": 1
+                },
+                {
+                  "value": "Performance / Education",
+                  "count": 1
+                },
+                {
+                  "value": "Performance / Community Centre",
+                  "count": 1
+                },
+                {
+                  "value": "Park",
+                  "count": 1
+                },
+                {
+                  "value": "Museum / Historic Sites / Places of Worship / Performance",
+                  "count": 1
+                },
+                {
+                  "value": "Museum / Education / Event / Performance",
+                  "count": 1
+                },
+                {
+                  "value": "Municipal Wastewater Treatment Plant",
+                  "count": 1
+                },
+                {
+                  "value": "Multi Human Services Facility",
+                  "count": 1
+                },
+                {
+                  "value": "Lodging",
+                  "count": 1
+                },
+                {
+                  "value": "Library / Education",
+                  "count": 1
+                },
+                {
+                  "value": "Hospital/Health Centre",
+                  "count": 1
+                },
+                {
+                  "value": "Historical Sites",
+                  "count": 1
+                },
+                {
+                  "value": "Historic Sites / Museum",
+                  "count": 1
+                },
+                {
+                  "value": "Historic Sites / Library",
+                  "count": 1
+                },
+                {
+                  "value": "Health Services",
+                  "count": 1
+                },
+                {
+                  "value": "Health Clinic",
+                  "count": 1
+                },
+                {
+                  "value": "Headquarters",
+                  "count": 1
+                },
+                {
+                  "value": "Grocery",
+                  "count": 1
+                },
+                {
+                  "value": "Government / Community Centre / Education / Event / Historic Sites",
+                  "count": 1
+                },
+                {
+                  "value": "Government",
+                  "count": 1
+                },
+                {
+                  "value": "Gas",
+                  "count": 1
+                },
+                {
+                  "value": "Gallery/Exhibition, Retail, Creation, Education",
+                  "count": 1
+                },
+                {
+                  "value": "Gallery/Exhibition, Retail, Creation",
+                  "count": 1
+                },
+                {
+                  "value": "Gallery/Exhibition, Performance, Retail, Rehearsal, Creation",
+                  "count": 1
+                },
+                {
+                  "value": "Gallery/Exhibition, Museum, Retail, Education",
+                  "count": 1
+                },
+                {
+                  "value": "Gallery/Exhibition, Event, Education",
+                  "count": 1
+                },
+                {
+                  "value": "Gallery/Exhibition, Creation, Retail, Education",
+                  "count": 1
+                },
+                {
+                  "value": "Gallery/Exhibition, Creation, Education",
+                  "count": 1
+                },
+                {
+                  "value": "Fire",
+                  "count": 1
+                },
+                {
+                  "value": "Event / Education",
+                  "count": 1
+                },
+                {
+                  "value": "Employment Services",
+                  "count": 1
+                },
+                {
+                  "value": "Education / Museum / Historic Sites",
+                  "count": 1
+                },
+                {
+                  "value": "Education / Government / Historic Sites / Library",
+                  "count": 1
+                },
+                {
+                  "value": "Education / Gallery / Exhibition",
+                  "count": 1
+                },
+                {
+                  "value": "Education / Fitness / Recreation",
+                  "count": 1
+                },
+                {
+                  "value": "Creation / Historic Sites / Education / Event",
+                  "count": 1
+                },
+                {
+                  "value": "Creation / Education / Gallery / Exhibition",
+                  "count": 1
+                },
+                {
+                  "value": "Community Rec/Centre - Board Run",
+                  "count": 1
+                },
+                {
+                  "value": "Community Health Centre",
+                  "count": 1
+                },
+                {
+                  "value": "Community Facility",
+                  "count": 1
+                },
+                {
+                  "value": "Community Centres / Performance / Education",
+                  "count": 1
+                },
+                {
+                  "value": "Community Centres / Education",
+                  "count": 1
+                },
+                {
+                  "value": "Community Centres / Creation / Education",
+                  "count": 1
+                },
+                {
+                  "value": "Community Centre / Education / Historic Sites",
+                  "count": 1
+                },
+                {
+                  "value": "Community Centre / Education / Event / Historic Sites / Fitness / Recreation",
+                  "count": 1
+                },
+                {
+                  "value": "Catholic High School",
+                  "count": 1
+                },
+                {
+                  "value": "Catholic Elementary (French)",
+                  "count": 1
+                },
+                {
+                  "value": "Cafe / Visual Art / Retail",
+                  "count": 1
+                },
+                {
+                  "value": "Cafe / Performance",
+                  "count": 1
+                },
+                {
+                  "value": "Cafe / Creation",
+                  "count": 1
+                },
+                {
+                  "value": "Cafe / Bar / Performance",
+                  "count": 1
+                },
+                {
+                  "value": "Cafe / Bakery / Restaurant",
+                  "count": 1
+                },
+                {
+                  "value": "Bus Station",
+                  "count": 1
+                },
+                {
+                  "value": "Bar / Restaurant / Retail / Performance",
+                  "count": 1
+                },
+                {
+                  "value": "Bar / Cafe / Restaurant / Performance",
+                  "count": 1
+                },
+                {
+                  "value": "Bar / Cafe",
+                  "count": 1
+                },
+                {
+                  "value": "Administrative",
+                  "count": 1
+                }
+              ],
+              "csdname_value_counts": [
+                {
+                  "value": "Ottawa",
+                  "count": 391312
+                },
+                {
+                  "value": "Toronto",
+                  "count": 278637
+                },
+                {
+                  "value": "Vaughan",
+                  "count": 92243
+                },
+                {
+                  "value": "Markham",
+                  "count": 88801
+                },
+                {
+                  "value": "Kawartha Lakes",
+                  "count": 68156
+                },
+                {
+                  "value": "Oshawa",
+                  "count": 67955
+                },
+                {
+                  "value": "Kingston",
+                  "count": 60212
+                },
+                {
+                  "value": "Richmond Hill",
+                  "count": 53154
+                },
+                {
+                  "value": "Clarington",
+                  "count": 50731
+                },
+                {
+                  "value": "Whitby",
+                  "count": 48494
+                },
+                {
+                  "value": "Ajax",
+                  "count": 35628
+                },
+                {
+                  "value": "Quinte West",
+                  "count": 34168
+                },
+                {
+                  "value": "Pickering",
+                  "count": 33214
+                },
+                {
+                  "value": "Cornwall",
+                  "count": 32893
+                },
+                {
+                  "value": "Georgina",
+                  "count": 31913
+                },
+                {
+                  "value": "Newmarket",
+                  "count": 31669
+                },
+                {
+                  "value": "Prince Edward County",
+                  "count": 28643
+                },
+                {
+                  "value": "Peterborough",
+                  "count": 26323
+                },
+                {
+                  "value": "Whitchurch-Stouffville",
+                  "count": 22601
+                },
+                {
+                  "value": "Belleville",
+                  "count": 21806
+                },
+                {
+                  "value": "South Frontenac",
+                  "count": 19748
+                },
+                {
+                  "value": "Scugog",
+                  "count": 19645
+                },
+                {
+                  "value": "Aurora",
+                  "count": 19133
+                },
+                {
+                  "value": "East Gwillimbury",
+                  "count": 19012
+                },
+                {
+                  "value": "King",
+                  "count": 18951
+                },
+                {
+                  "value": "Uxbridge",
+                  "count": 16126
+                },
+                {
+                  "value": "Selwyn",
+                  "count": 15635
+                },
+                {
+                  "value": "Clarence-Rockland",
+                  "count": 15385
+                },
+                {
+                  "value": "Greater Napanee",
+                  "count": 15281
+                },
+                {
+                  "value": "Trent Hills",
+                  "count": 13084
+                },
+                {
+                  "value": "Brock",
+                  "count": 12775
+                },
+                {
+                  "value": "Loyalist",
+                  "count": 11577
+                },
+                {
+                  "value": "Trent Lakes",
+                  "count": 11547
+                },
+                {
+                  "value": "Stone Mills",
+                  "count": 11227
+                },
+                {
+                  "value": "Alfred and Plantagenet",
+                  "count": 10506
+                },
+                {
+                  "value": "The Nation / La Nation",
+                  "count": 10397
+                },
+                {
+                  "value": "South Glengarry",
+                  "count": 10038
+                },
+                {
+                  "value": "Mississippi Mills",
+                  "count": 9936
+                },
+                {
+                  "value": "North Frontenac",
+                  "count": 9244
+                },
+                {
+                  "value": "Russell",
+                  "count": 8728
+                },
+                {
+                  "value": "Port Hope",
+                  "count": 8565
+                },
+                {
+                  "value": "Hamilton",
+                  "count": 8525
+                },
+                {
+                  "value": "Central Frontenac",
+                  "count": 8248
+                },
+                {
+                  "value": "Brighton",
+                  "count": 7973
+                },
+                {
+                  "value": "Leeds and the Thousand Islands",
+                  "count": 7834
+                },
+                {
+                  "value": "Alnwick/Haldimand",
+                  "count": 7737
+                },
+                {
+                  "value": "Douro-Dummer",
+                  "count": 7733
+                },
+                {
+                  "value": "Champlain",
+                  "count": 7635
+                },
+                {
+                  "value": "Havelock-Belmont-Methuen",
+                  "count": 7569
+                },
+                {
+                  "value": "Tweed",
+                  "count": 7548
+                },
+                {
+                  "value": "Addington Highlands",
+                  "count": 7368
+                },
+                {
+                  "value": "Otonabee-South Monaghan",
+                  "count": 7180
+                },
+                {
+                  "value": "Cobourg",
+                  "count": 7104
+                },
+                {
+                  "value": "South Stormont",
+                  "count": 6687
+                },
+                {
+                  "value": "Cavan Monaghan",
+                  "count": 6389
+                },
+                {
+                  "value": "North Kawartha",
+                  "count": 6110
+                },
+                {
+                  "value": "Marmora and Lake",
+                  "count": 5951
+                },
+                {
+                  "value": "Brockville",
+                  "count": 5941
+                },
+                {
+                  "value": "Centre Hastings",
+                  "count": 5409
+                },
+                {
+                  "value": "Cramahe",
+                  "count": 5215
+                },
+                {
+                  "value": "Lanark Highlands",
+                  "count": 4992
+                },
+                {
+                  "value": "Stirling-Rawdon",
+                  "count": 4815
+                },
+                {
+                  "value": "East Hawkesbury",
+                  "count": 4481
+                },
+                {
+                  "value": "Tyendinaga",
+                  "count": 4387
+                },
+                {
+                  "value": "Carleton Place",
+                  "count": 4196
+                },
+                {
+                  "value": "Asphodel-Norwood",
+                  "count": 3978
+                },
+                {
+                  "value": "Hawkesbury",
+                  "count": 3960
+                },
+                {
+                  "value": "Frontenac Islands",
+                  "count": 3871
+                },
+                {
+                  "value": "Beckwith",
+                  "count": 3158
+                },
+                {
+                  "value": "Madoc",
+                  "count": 3031
+                },
+                {
+                  "value": "Faraday",
+                  "count": 2929
+                },
+                {
+                  "value": "North Glengarry",
+                  "count": 2803
+                },
+                {
+                  "value": "Elizabethtown-Kitley",
+                  "count": 2628
+                },
+                {
+                  "value": "Tyendinaga Mohawk Territory",
+                  "count": 2621
+                },
+                {
+                  "value": "North Dundas",
+                  "count": 2550
+                },
+                {
+                  "value": "North Stormont",
+                  "count": 2409
+                },
+                {
+                  "value": "Wollaston",
+                  "count": 2361
+                },
+                {
+                  "value": "Bancroft",
+                  "count": 2352
+                },
+                {
+                  "value": "Gananoque",
+                  "count": 2270
+                },
+                {
+                  "value": "Tudor and Cashel",
+                  "count": 2112
+                },
+                {
+                  "value": "Drummond/North Elmsley",
+                  "count": 1835
+                },
+                {
+                  "value": "Casselman",
+                  "count": 1803
+                },
+                {
+                  "value": "Front of Yonge",
+                  "count": 1614
+                },
+                {
+                  "value": "Limerick",
+                  "count": 1472
+                },
+                {
+                  "value": "Chippewas of Georgina Island First Nation",
+                  "count": 1204
+                },
+                {
+                  "value": "South Dundas",
+                  "count": 894
+                },
+                {
+                  "value": "Curve Lake First Nation 35",
+                  "count": 877
+                },
+                {
+                  "value": "Deseronto",
+                  "count": 873
+                },
+                {
+                  "value": "North Grenville",
+                  "count": 531
+                },
+                {
+                  "value": "Akwesasne (Part) 59",
+                  "count": 510
+                },
+                {
+                  "value": "Alderville First Nation",
+                  "count": 460
+                },
+                {
+                  "value": "Hiawatha First Nation",
+                  "count": 416
+                },
+                {
+                  "value": "Rideau Lakes",
+                  "count": 371
+                },
+                {
+                  "value": "Tay Valley",
+                  "count": 368
+                },
+                {
+                  "value": "Edwardsburgh/Cardinal",
+                  "count": 241
+                },
+                {
+                  "value": "Hastings Highlands",
+                  "count": 197
+                },
+                {
+                  "value": "Smiths Falls",
+                  "count": 185
+                },
+                {
+                  "value": "Augusta",
+                  "count": 178
+                },
+                {
+                  "value": "Perth",
+                  "count": 168
+                },
+                {
+                  "value": "Montague",
+                  "count": 160
+                },
+                {
+                  "value": "Mississaugas of Scugog Island",
+                  "count": 126
+                },
+                {
+                  "value": "Merrickville-Wolford",
+                  "count": 109
+                },
+                {
+                  "value": "Athens",
+                  "count": 106
+                },
+                {
+                  "value": "Prescott",
+                  "count": 86
+                },
+                {
+                  "value": "Westport",
+                  "count": 40
+                },
+                {
+                  "value": "Carlow/Mayo",
+                  "count": 23
+                }
+              ],
+              "prov_terr_value_counts": [
+                {
+                  "value": "ON",
+                  "count": 2000000
+                }
+              ],
+              "attribute_presence": {
+                "type": {
+                  "non_null": 2000000,
+                  "non_blank": 2000000,
+                  "note": "Counts retain publisher sentinel values; not validated completeness or occupancy."
+                },
+                "address": {
+                  "non_null": 2000000,
+                  "non_blank": 2000000,
+                  "note": "Counts retain publisher sentinel values; not validated completeness or occupancy."
+                },
+                "height": {
+                  "non_null": 2000000,
+                  "non_blank": 2000000,
+                  "note": "Counts retain publisher sentinel values; not validated completeness or occupancy."
+                },
+                "name": {
+                  "non_null": 2000000,
+                  "non_blank": 1991376,
+                  "note": "Counts retain publisher sentinel values; not validated completeness or occupancy."
+                },
+                "units": {
+                  "non_null": 2000000,
+                  "non_blank": 2000000,
+                  "note": "Counts retain publisher sentinel values; not validated completeness or occupancy."
+                },
+                "year_built": {
+                  "non_null": 2000000,
+                  "non_blank": 2000000,
+                  "note": "Counts retain publisher sentinel values; not validated completeness or occupancy."
+                }
+              }
+            }
+          ],
+          "sqlite_quick_check": "ok"
+        }
+      ],
+      "feature_count": 2000000
+    },
+    {
+      "id": "ontario_part_2",
+      "status": "complete",
+      "download": {
+        "url": "https://www150.statcan.gc.ca/pub/34-26-0001/2018001/zip/ODB_v3_ON_2.zip",
+        "final_url": "https://www150.statcan.gc.ca/n1/pub/34-26-0001/2018001/zip/ODB_v3_ON_2.zip",
+        "path": "data/screening/raw/2026-11-25/additional_buildings/statcan_odb_v3/ODB_v3_ON_2.zip",
+        "bytes": 368962162,
+        "sha256": "0d13af71c6013c7235eff49dfee6e044302a31ef7698476138c559687014af5c",
+        "retrieved_at": "2026-11-25T18:01:15.689073+00:00",
+        "http_headers": {
+          "Content-Length": "368962162",
+          "Content-Type": "application/zip",
+          "Last-Modified": "Tue, 15 Apr 2025 12:30:50 GMT",
+          "ETag": "\"15fdea72-632d056c3ec4a\""
+        },
+        "attempts": 1,
+        "earlier_errors": [],
+        "cached": false
+      },
+      "members": [
+        {
+          "archive_member": "ODB_v3_data_providers.csv",
+          "path": "data/screening/raw/2026-11-25/additional_buildings/statcan_odb_v3/part_2/ODB_v3_data_providers.csv",
+          "bytes": 190756,
+          "crc32": "a947fa0f"
+        },
+        {
+          "archive_member": "ODB_v3_metadata.pdf",
+          "path": "data/screening/raw/2026-11-25/additional_buildings/statcan_odb_v3/part_2/ODB_v3_metadata.pdf",
+          "bytes": 942136,
+          "crc32": "6bf56e58"
+        },
+        {
+          "archive_member": "ODB_v3_ON_2.gpkg",
+          "path": "data/screening/raw/2026-11-25/additional_buildings/statcan_odb_v3/part_2/ODB_v3_ON_2.gpkg",
+          "bytes": 964411392,
+          "crc32": "5fba3052"
+        }
+      ],
+      "gpkg_files": [
+        {
+          "path": "data/screening/raw/2026-11-25/additional_buildings/statcan_odb_v3/part_2/ODB_v3_ON_2.gpkg",
+          "bytes": 964411392,
+          "sha256": "a5143a7d6a577d7c434de61791728ce2f39e0d98abc60a6be7a7c4337c4d17aa",
+          "layers": [
+            {
+              "name": "ODB_v3_ON_2",
+              "srs_id": 3347,
+              "extent_native": [
+                7088373.171157131,
+                789520.696608346,
+                7280341.24626612,
+                990047.8917702571
+              ],
+              "geometry_column": "geom",
+              "geometry_type": "MULTIPOLYGON",
+              "columns": [
+                {
+                  "name": "fid",
+                  "type": "INTEGER"
+                },
+                {
+                  "name": "geom",
+                  "type": "MULTIPOLYGON"
+                },
+                {
+                  "name": "id",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "source_id",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "source",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "dataset",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "csduid",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "csdname",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "prov_terr",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "name",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "type",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "address",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "year_built",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "units",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "floors",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "sq_ft",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "height",
+                  "type": "TEXT"
+                }
+              ],
+              "feature_count": 2000000,
+              "source_value_counts": [
+                {
+                  "value": "Government of Canada",
+                  "count": 274020
+                },
+                {
+                  "value": "City of Toronto",
+                  "count": 259742
+                },
+                {
+                  "value": "City of Mississauga",
+                  "count": 225261
+                },
+                {
+                  "value": "City of Brampton",
+                  "count": 215872
+                },
+                {
+                  "value": "City of Hamilton",
+                  "count": 200234
+                },
+                {
+                  "value": "Niagara Region",
+                  "count": 168182
+                },
+                {
+                  "value": "City of Kitchener",
+                  "count": 110936
+                },
+                {
+                  "value": "Region of Waterloo",
+                  "count": 75046
+                },
+                {
+                  "value": "Norfolk County",
+                  "count": 67561
+                },
+                {
+                  "value": "Town of Oakville",
+                  "count": 62816
+                },
+                {
+                  "value": "City of Cambridge",
+                  "count": 51871
+                },
+                {
+                  "value": "City of Burlington",
+                  "count": 49833
+                },
+                {
+                  "value": "Regional Municipality of Peel",
+                  "count": 39435
+                },
+                {
+                  "value": "City of Guelph",
+                  "count": 38549
+                },
+                {
+                  "value": "City of Niagara Falls",
+                  "count": 37571
+                },
+                {
+                  "value": "City of Brantford",
+                  "count": 36785
+                },
+                {
+                  "value": "Town of Milton",
+                  "count": 35336
+                },
+                {
+                  "value": "Government of Ontario",
+                  "count": 21096
+                },
+                {
+                  "value": "City of St. Catharines",
+                  "count": 12670
+                },
+                {
+                  "value": "Town of Orangeville",
+                  "count": 8528
+                },
+                {
+                  "value": "City of Welland",
+                  "count": 8273
+                },
+                {
+                  "value": "County of Elgin",
+                  "count": 369
+                },
+                {
+                  "value": "City of Waterloo",
+                  "count": 9
+                },
+                {
+                  "value": "County of Simcoe",
+                  "count": 4
+                },
+                {
+                  "value": "Regional Municipality of York",
+                  "count": 1
+                }
+              ],
+              "type_value_counts": [
+                {
+                  "value": "..",
+                  "count": 1755168
+                },
+                {
+                  "value": "Single / Semi / Duplex",
+                  "count": 55740
+                },
+                {
+                  "value": "Shed",
+                  "count": 50952
+                },
+                {
+                  "value": "Single Family Dwelling",
+                  "count": 30222
+                },
+                {
+                  "value": "Single-Family Home",
+                  "count": 22513
+                },
+                {
+                  "value": "Detached",
+                  "count": 18510
+                },
+                {
+                  "value": "Garage",
+                  "count": 12175
+                },
+                {
+                  "value": "Barn",
+                  "count": 8130
+                },
+                {
+                  "value": "General",
+                  "count": 7620
+                },
+                {
+                  "value": "Townhouse",
+                  "count": 7432
+                },
+                {
+                  "value": "Kiln",
+                  "count": 5942
+                },
+                {
+                  "value": "Low Density Residential",
+                  "count": 2591
+                },
+                {
+                  "value": "Commercial",
+                  "count": 2357
+                },
+                {
+                  "value": "Multi Family Dwelling",
+                  "count": 2245
+                },
+                {
+                  "value": "Resort Dwelling",
+                  "count": 2128
+                },
+                {
+                  "value": "Multiple",
+                  "count": 2011
+                },
+                {
+                  "value": "Unknown",
+                  "count": 1460
+                },
+                {
+                  "value": "Industrial",
+                  "count": 1363
+                },
+                {
+                  "value": "Place of Worship",
+                  "count": 1337
+                },
+                {
+                  "value": "Greenhouse",
+                  "count": 1133
+                },
+                {
+                  "value": "Silo",
+                  "count": 892
+                },
+                {
+                  "value": "Other",
+                  "count": 739
+                },
+                {
+                  "value": "Semi-Detached",
+                  "count": 618
+                },
+                {
+                  "value": "School",
+                  "count": 585
+                },
+                {
+                  "value": "Boathouse",
+                  "count": 451
+                },
+                {
+                  "value": "Education Facility",
+                  "count": 443
+                },
+                {
+                  "value": "Recreation",
+                  "count": 436
+                },
+                {
+                  "value": "Residential",
+                  "count": 418
+                },
+                {
+                  "value": "Institutional",
+                  "count": 384
+                },
+                {
+                  "value": "Commercial Residential",
+                  "count": 295
+                },
+                {
+                  "value": "Restaurant",
+                  "count": 283
+                },
+                {
+                  "value": "QUONSET",
+                  "count": 235
+                },
+                {
+                  "value": "Elementary School",
+                  "count": 215
+                },
+                {
+                  "value": "Utility",
+                  "count": 189
+                },
+                {
+                  "value": "Mobile Home",
+                  "count": 187
+                },
+                {
+                  "value": "Commercial or Retail Facility",
+                  "count": 177
+                },
+                {
+                  "value": "Worship Centre",
+                  "count": 135
+                },
+                {
+                  "value": "Low Rise Residential",
+                  "count": 126
+                },
+                {
+                  "value": "Apartment",
+                  "count": 121
+                },
+                {
+                  "value": "Point of Interest",
+                  "count": 103
+                },
+                {
+                  "value": "Fire Station",
+                  "count": 102
+                },
+                {
+                  "value": "High-rise Residential",
+                  "count": 98
+                },
+                {
+                  "value": "Community Centre",
+                  "count": 96
+                },
+                {
+                  "value": "Shop",
+                  "count": 89
+                },
+                {
+                  "value": "Industrial Facility",
+                  "count": 78
+                },
+                {
+                  "value": "Education",
+                  "count": 78
+                },
+                {
+                  "value": "Public Elementary School",
+                  "count": 74
+                },
+                {
+                  "value": "Supermarket",
+                  "count": 71
+                },
+                {
+                  "value": "Seniors Home",
+                  "count": 58
+                },
+                {
+                  "value": "Library",
+                  "count": 56
+                },
+                {
+                  "value": "Government Service",
+                  "count": 47
+                },
+                {
+                  "value": "Bunkhouse",
+                  "count": 45
+                },
+                {
+                  "value": "Secondary School",
+                  "count": 43
+                },
+                {
+                  "value": "Arena",
+                  "count": 41
+                },
+                {
+                  "value": "Shelter",
+                  "count": 38
+                },
+                {
+                  "value": "Nursing and Retirement Home",
+                  "count": 38
+                },
+                {
+                  "value": "Community Resource",
+                  "count": 35
+                },
+                {
+                  "value": "Retirement Home",
+                  "count": 31
+                },
+                {
+                  "value": "Accessory",
+                  "count": 30
+                },
+                {
+                  "value": "Water Supply or Treatment Facility",
+                  "count": 25
+                },
+                {
+                  "value": "High Rise Apartment",
+                  "count": 24
+                },
+                {
+                  "value": "Government",
+                  "count": 24
+                },
+                {
+                  "value": "Alternative Education",
+                  "count": 22
+                },
+                {
+                  "value": "Park Pavilion",
+                  "count": 21
+                },
+                {
+                  "value": "Purpose Built",
+                  "count": 19
+                },
+                {
+                  "value": "Adu",
+                  "count": 19
+                },
+                {
+                  "value": "Broiler",
+                  "count": 18
+                },
+                {
+                  "value": "Catholic Elementary School",
+                  "count": 17
+                },
+                {
+                  "value": "Public School",
+                  "count": 15
+                },
+                {
+                  "value": "Office",
+                  "count": 15
+                },
+                {
+                  "value": "House",
+                  "count": 15
+                },
+                {
+                  "value": "Emergency Services",
+                  "count": 15
+                },
+                {
+                  "value": "Coverall",
+                  "count": 15
+                },
+                {
+                  "value": "Recreation Centre",
+                  "count": 14
+                },
+                {
+                  "value": "Police Facility",
+                  "count": 14
+                },
+                {
+                  "value": "Fire",
+                  "count": 14
+                },
+                {
+                  "value": "Administrative",
+                  "count": 12
+                },
+                {
+                  "value": "Carport",
+                  "count": 11
+                },
+                {
+                  "value": "Section 23 Program",
+                  "count": 10
+                },
+                {
+                  "value": "Public Water Supply Well",
+                  "count": 10
+                },
+                {
+                  "value": "Museum / Gallery",
+                  "count": 10
+                },
+                {
+                  "value": "Hospital",
+                  "count": 10
+                },
+                {
+                  "value": "EMS Station",
+                  "count": 10
+                },
+                {
+                  "value": "Community/Recreation Centre",
+                  "count": 10
+                },
+                {
+                  "value": "Catholic School",
+                  "count": 10
+                },
+                {
+                  "value": "Museum",
+                  "count": 9
+                },
+                {
+                  "value": "Garden Suite",
+                  "count": 9
+                },
+                {
+                  "value": "Family Health Teams",
+                  "count": 9
+                },
+                {
+                  "value": "Walk-In Clinic",
+                  "count": 8
+                },
+                {
+                  "value": "Public High School",
+                  "count": 8
+                },
+                {
+                  "value": "Post Secondary School",
+                  "count": 8
+                },
+                {
+                  "value": "Park",
+                  "count": 8
+                },
+                {
+                  "value": "Homeless Shelter",
+                  "count": 8
+                },
+                {
+                  "value": "Adult Learning",
+                  "count": 8
+                },
+                {
+                  "value": "Pavilion",
+                  "count": 7
+                },
+                {
+                  "value": "Church",
+                  "count": 7
+                },
+                {
+                  "value": "Sports Facility",
+                  "count": 6
+                },
+                {
+                  "value": "Religious Facility",
+                  "count": 6
+                },
+                {
+                  "value": "Public Elementary (French)",
+                  "count": 6
+                },
+                {
+                  "value": "Park: Municipal",
+                  "count": 6
+                },
+                {
+                  "value": "Municipal Facility",
+                  "count": 6
+                },
+                {
+                  "value": "Long Term Care",
+                  "count": 6
+                },
+                {
+                  "value": "Heritage properties",
+                  "count": 6
+                },
+                {
+                  "value": "GO Station",
+                  "count": 6
+                },
+                {
+                  "value": "Comfort Station",
+                  "count": 6
+                },
+                {
+                  "value": "Cemetery",
+                  "count": 6
+                },
+                {
+                  "value": "Trailer",
+                  "count": 5
+                },
+                {
+                  "value": "Sports Complex",
+                  "count": 5
+                },
+                {
+                  "value": "Public (school closed)",
+                  "count": 5
+                },
+                {
+                  "value": "Private Elementary School",
+                  "count": 5
+                },
+                {
+                  "value": "Post Office",
+                  "count": 5
+                },
+                {
+                  "value": "Pool",
+                  "count": 5
+                },
+                {
+                  "value": "Peel Living",
+                  "count": 5
+                },
+                {
+                  "value": "Operations",
+                  "count": 5
+                },
+                {
+                  "value": "Catholic Elementary (French)",
+                  "count": 5
+                },
+                {
+                  "value": "Arts",
+                  "count": 5
+                },
+                {
+                  "value": "Adult Learning Centre",
+                  "count": 5
+                },
+                {
+                  "value": "Pump House",
+                  "count": 4
+                },
+                {
+                  "value": "Police Station",
+                  "count": 4
+                },
+                {
+                  "value": "Parking Garage",
+                  "count": 4
+                },
+                {
+                  "value": "Middle School",
+                  "count": 4
+                },
+                {
+                  "value": "Health or Medical Facility",
+                  "count": 4
+                },
+                {
+                  "value": "General Administration",
+                  "count": 4
+                },
+                {
+                  "value": "Family Resource Centre",
+                  "count": 4
+                },
+                {
+                  "value": "Clubhouse",
+                  "count": 4
+                },
+                {
+                  "value": "Service-Transportation",
+                  "count": 3
+                },
+                {
+                  "value": "Public Washroom",
+                  "count": 3
+                },
+                {
+                  "value": "Post Secondary Institution",
+                  "count": 3
+                },
+                {
+                  "value": "Police",
+                  "count": 3
+                },
+                {
+                  "value": "Mental Health",
+                  "count": 3
+                },
+                {
+                  "value": "Medical Centre",
+                  "count": 3
+                },
+                {
+                  "value": "Hotel / Motel",
+                  "count": 3
+                },
+                {
+                  "value": "General/Residential",
+                  "count": 3
+                },
+                {
+                  "value": "Funeral Home",
+                  "count": 3
+                },
+                {
+                  "value": "Elementary and Secondary School",
+                  "count": 3
+                },
+                {
+                  "value": "EarlyON",
+                  "count": 3
+                },
+                {
+                  "value": "Cottage",
+                  "count": 3
+                },
+                {
+                  "value": "Community Services Agency",
+                  "count": 3
+                },
+                {
+                  "value": "Community College/University",
+                  "count": 3
+                },
+                {
+                  "value": "Care and Treatment Occupancy",
+                  "count": 3
+                },
+                {
+                  "value": "Care Occupancy",
+                  "count": 3
+                },
+                {
+                  "value": "Cabin",
+                  "count": 3
+                },
+                {
+                  "value": "Water Tower",
+                  "count": 2
+                },
+                {
+                  "value": "Warehouse",
+                  "count": 2
+                },
+                {
+                  "value": "Service-Other",
+                  "count": 2
+                },
+                {
+                  "value": "Seniors Centre",
+                  "count": 2
+                },
+                {
+                  "value": "Resort Residential Accessory",
+                  "count": 2
+                },
+                {
+                  "value": "Public Washroom: Year-round",
+                  "count": 2
+                },
+                {
+                  "value": "Provincial Facility",
+                  "count": 2
+                },
+                {
+                  "value": "Performing Arts / Theatres",
+                  "count": 2
+                },
+                {
+                  "value": "Municipal Operations",
+                  "count": 2
+                },
+                {
+                  "value": "Montessori School",
+                  "count": 2
+                },
+                {
+                  "value": "Market",
+                  "count": 2
+                },
+                {
+                  "value": "Grain Elevator",
+                  "count": 2
+                },
+                {
+                  "value": "Fire Station / EMS Station",
+                  "count": 2
+                },
+                {
+                  "value": "Family and Children Services",
+                  "count": 2
+                },
+                {
+                  "value": "Emergency Medical Services",
+                  "count": 2
+                },
+                {
+                  "value": "Cultural Centre",
+                  "count": 2
+                },
+                {
+                  "value": "Chicken Coop",
+                  "count": 2
+                },
+                {
+                  "value": "Catholic High School",
+                  "count": 2
+                },
+                {
+                  "value": "COOP",
+                  "count": 2
+                },
+                {
+                  "value": "Accessory Dwelling Unit",
+                  "count": 2
+                },
+                {
+                  "value": "Workshop",
+                  "count": 1
+                },
+                {
+                  "value": "Winery",
+                  "count": 1
+                },
+                {
+                  "value": "Wilderness Centre",
+                  "count": 1
+                },
+                {
+                  "value": "Waterworks",
+                  "count": 1
+                },
+                {
+                  "value": "Water Pumping Station",
+                  "count": 1
+                },
+                {
+                  "value": "Waldorf School",
+                  "count": 1
+                },
+                {
+                  "value": "WELL HOUSE",
+                  "count": 1
+                },
+                {
+                  "value": "Urgent Care",
+                  "count": 1
+                },
+                {
+                  "value": "Transit",
+                  "count": 1
+                },
+                {
+                  "value": "Train Station",
+                  "count": 1
+                },
+                {
+                  "value": "Theatre",
+                  "count": 1
+                },
+                {
+                  "value": "Tennis Courts",
+                  "count": 1
+                },
+                {
+                  "value": "Synagogue",
+                  "count": 1
+                },
+                {
+                  "value": "Stage",
+                  "count": 1
+                },
+                {
+                  "value": "Sports Arena / Stadium",
+                  "count": 1
+                },
+                {
+                  "value": "SG",
+                  "count": 1
+                },
+                {
+                  "value": "Retail",
+                  "count": 1
+                },
+                {
+                  "value": "Resort Residential Dwelling",
+                  "count": 1
+                },
+                {
+                  "value": "Recycling Centre",
+                  "count": 1
+                },
+                {
+                  "value": "Railroad Station",
+                  "count": 1
+                },
+                {
+                  "value": "QUINSET",
+                  "count": 1
+                },
+                {
+                  "value": "Public Transportation Facility",
+                  "count": 1
+                },
+                {
+                  "value": "Public Health",
+                  "count": 1
+                },
+                {
+                  "value": "Processing Facility",
+                  "count": 1
+                },
+                {
+                  "value": "Peel Builds",
+                  "count": 1
+                },
+                {
+                  "value": "Parking",
+                  "count": 1
+                },
+                {
+                  "value": "Park Operations Centre",
+                  "count": 1
+                },
+                {
+                  "value": "Park Facility",
+                  "count": 1
+                },
+                {
+                  "value": "Paramedic Facilities - Satellite Station",
+                  "count": 1
+                },
+                {
+                  "value": "Ontario Provincial Police",
+                  "count": 1
+                },
+                {
+                  "value": "NPP",
+                  "count": 1
+                },
+                {
+                  "value": "Motel",
+                  "count": 1
+                },
+                {
+                  "value": "Medium Hazard Industrial",
+                  "count": 1
+                },
+                {
+                  "value": "Maintenance",
+                  "count": 1
+                },
+                {
+                  "value": "Low Rise Apartment",
+                  "count": 1
+                },
+                {
+                  "value": "Long Term Care Facility",
+                  "count": 1
+                },
+                {
+                  "value": "Indoor Swimming Pool",
+                  "count": 1
+                },
+                {
+                  "value": "Historical Building",
+                  "count": 1
+                },
+                {
+                  "value": "Heritage House",
+                  "count": 1
+                },
+                {
+                  "value": "General Hotel",
+                  "count": 1
+                },
+                {
+                  "value": "Gas Station",
+                  "count": 1
+                },
+                {
+                  "value": "Food Bank",
+                  "count": 1
+                },
+                {
+                  "value": "Fire / Life Safety Education",
+                  "count": 1
+                },
+                {
+                  "value": "Enforcement and Bylaw",
+                  "count": 1
+                },
+                {
+                  "value": "Daycare",
+                  "count": 1
+                },
+                {
+                  "value": "Curling Facility",
+                  "count": 1
+                },
+                {
+                  "value": "Curling Club",
+                  "count": 1
+                },
+                {
+                  "value": "Cultural Services",
+                  "count": 1
+                },
+                {
+                  "value": "Courthouse",
+                  "count": 1
+                },
+                {
+                  "value": "Court",
+                  "count": 1
+                },
+                {
+                  "value": "Corporate Training Centre",
+                  "count": 1
+                },
+                {
+                  "value": "Community/Rec Centre AOCC",
+                  "count": 1
+                },
+                {
+                  "value": "Community/Rec Centre - Private",
+                  "count": 1
+                },
+                {
+                  "value": "Community/Rec Centre - City",
+                  "count": 1
+                },
+                {
+                  "value": "Community Health Centre",
+                  "count": 1
+                },
+                {
+                  "value": "Church: Chapel",
+                  "count": 1
+                },
+                {
+                  "value": "Children and Youth Mental Health",
+                  "count": 1
+                },
+                {
+                  "value": "Childcare / Daycare Facility",
+                  "count": 1
+                },
+                {
+                  "value": "Business and Personal Services",
+                  "count": 1
+                },
+                {
+                  "value": "Banking or Finance Facility",
+                  "count": 1
+                },
+                {
+                  "value": "Arts Centre",
+                  "count": 1
+                },
+                {
+                  "value": "Art Gallery",
+                  "count": 1
+                },
+                {
+                  "value": "Animal Shelter",
+                  "count": 1
+                },
+                {
+                  "value": "Ambulance Service",
+                  "count": 1
+                },
+                {
+                  "value": "Agricultural",
+                  "count": 1
+                }
+              ],
+              "csdname_value_counts": [
+                {
+                  "value": "Toronto",
+                  "count": 289232
+                },
+                {
+                  "value": "Mississauga",
+                  "count": 228017
+                },
+                {
+                  "value": "Hamilton",
+                  "count": 223106
+                },
+                {
+                  "value": "Brampton",
+                  "count": 215819
+                },
+                {
+                  "value": "Kitchener",
+                  "count": 122837
+                },
+                {
+                  "value": "Cambridge",
+                  "count": 94642
+                },
+                {
+                  "value": "Norfolk County",
+                  "count": 73499
+                },
+                {
+                  "value": "Oakville",
+                  "count": 65848
+                },
+                {
+                  "value": "Burlington",
+                  "count": 56454
+                },
+                {
+                  "value": "St. Catharines",
+                  "count": 56257
+                },
+                {
+                  "value": "Niagara Falls",
+                  "count": 48397
+                },
+                {
+                  "value": "Caledon",
+                  "count": 48081
+                },
+                {
+                  "value": "Guelph",
+                  "count": 42978
+                },
+                {
+                  "value": "Milton",
+                  "count": 41187
+                },
+                {
+                  "value": "Brantford",
+                  "count": 38225
+                },
+                {
+                  "value": "Haldimand County",
+                  "count": 33440
+                },
+                {
+                  "value": "Welland",
+                  "count": 29417
+                },
+                {
+                  "value": "Fort Erie",
+                  "count": 25476
+                },
+                {
+                  "value": "Brant",
+                  "count": 23481
+                },
+                {
+                  "value": "Halton Hills",
+                  "count": 21823
+                },
+                {
+                  "value": "Waterloo",
+                  "count": 18652
+                },
+                {
+                  "value": "Centre Wellington",
+                  "count": 16427
+                },
+                {
+                  "value": "Port Colborne",
+                  "count": 15998
+                },
+                {
+                  "value": "Lincoln",
+                  "count": 14825
+                },
+                {
+                  "value": "Niagara-on-the-Lake",
+                  "count": 14275
+                },
+                {
+                  "value": "West Lincoln",
+                  "count": 12614
+                },
+                {
+                  "value": "Thorold",
+                  "count": 12438
+                },
+                {
+                  "value": "Grimsby",
+                  "count": 12413
+                },
+                {
+                  "value": "Pelham",
+                  "count": 12135
+                },
+                {
+                  "value": "Orangeville",
+                  "count": 9335
+                },
+                {
+                  "value": "Mapleton",
+                  "count": 8831
+                },
+                {
+                  "value": "Guelph/Eramosa",
+                  "count": 8650
+                },
+                {
+                  "value": "Wainfleet",
+                  "count": 8191
+                },
+                {
+                  "value": "Mono",
+                  "count": 7479
+                },
+                {
+                  "value": "Puslinch",
+                  "count": 7399
+                },
+                {
+                  "value": "North Dumfries",
+                  "count": 7324
+                },
+                {
+                  "value": "Erin",
+                  "count": 5451
+                },
+                {
+                  "value": "Wellington North",
+                  "count": 4761
+                },
+                {
+                  "value": "Mulmur",
+                  "count": 4628
+                },
+                {
+                  "value": "Six Nations (Part) 40",
+                  "count": 4550
+                },
+                {
+                  "value": "Amaranth",
+                  "count": 3786
+                },
+                {
+                  "value": "Melancthon",
+                  "count": 3452
+                },
+                {
+                  "value": "Shelburne",
+                  "count": 2515
+                },
+                {
+                  "value": "East Garafraxa",
+                  "count": 2401
+                },
+                {
+                  "value": "Grand Valley",
+                  "count": 2118
+                },
+                {
+                  "value": "Minto",
+                  "count": 710
+                },
+                {
+                  "value": "New Credit (Part) 40A",
+                  "count": 426
+                }
+              ],
+              "prov_terr_value_counts": [
+                {
+                  "value": "ON",
+                  "count": 2000000
+                }
+              ],
+              "attribute_presence": {
+                "type": {
+                  "non_null": 2000000,
+                  "non_blank": 2000000,
+                  "note": "Counts retain publisher sentinel values; not validated completeness or occupancy."
+                },
+                "address": {
+                  "non_null": 2000000,
+                  "non_blank": 1999998,
+                  "note": "Counts retain publisher sentinel values; not validated completeness or occupancy."
+                },
+                "height": {
+                  "non_null": 2000000,
+                  "non_blank": 2000000,
+                  "note": "Counts retain publisher sentinel values; not validated completeness or occupancy."
+                },
+                "name": {
+                  "non_null": 2000000,
+                  "non_blank": 1999608,
+                  "note": "Counts retain publisher sentinel values; not validated completeness or occupancy."
+                },
+                "units": {
+                  "non_null": 2000000,
+                  "non_blank": 2000000,
+                  "note": "Counts retain publisher sentinel values; not validated completeness or occupancy."
+                },
+                "year_built": {
+                  "non_null": 2000000,
+                  "non_blank": 2000000,
+                  "note": "Counts retain publisher sentinel values; not validated completeness or occupancy."
+                }
+              }
+            }
+          ],
+          "sqlite_quick_check": "ok"
+        }
+      ],
+      "feature_count": 2000000
+    },
+    {
+      "id": "ontario_part_3",
+      "status": "complete",
+      "download": {
+        "url": "https://www150.statcan.gc.ca/pub/34-26-0001/2018001/zip/ODB_v3_ON_3.zip",
+        "final_url": "https://www150.statcan.gc.ca/n1/pub/34-26-0001/2018001/zip/ODB_v3_ON_3.zip",
+        "path": "data/screening/raw/2026-11-25/additional_buildings/statcan_odb_v3/ODB_v3_ON_3.zip",
+        "bytes": 298980684,
+        "sha256": "1c43c8cb631801fc192fd325c51e4415cb91a06b6fed8c21844512d2e2847c0e",
+        "retrieved_at": "2026-11-25T18:02:22.015657+00:00",
+        "http_headers": {
+          "Content-Length": "298980684",
+          "Content-Type": "application/zip",
+          "Last-Modified": "Tue, 15 Apr 2025 12:30:52 GMT",
+          "ETag": "\"11d2154c-632d056df86f7\""
+        },
+        "attempts": 1,
+        "earlier_errors": [],
+        "cached": false
+      },
+      "members": [
+        {
+          "archive_member": "ODB_v3_data_providers.csv",
+          "path": "data/screening/raw/2026-11-25/additional_buildings/statcan_odb_v3/part_3/ODB_v3_data_providers.csv",
+          "bytes": 190756,
+          "crc32": "a947fa0f"
+        },
+        {
+          "archive_member": "ODB_v3_metadata.pdf",
+          "path": "data/screening/raw/2026-11-25/additional_buildings/statcan_odb_v3/part_3/ODB_v3_metadata.pdf",
+          "bytes": 942136,
+          "crc32": "6bf56e58"
+        },
+        {
+          "archive_member": "ODB_v3_ON_3.gpkg",
+          "path": "data/screening/raw/2026-11-25/additional_buildings/statcan_odb_v3/part_3/ODB_v3_ON_3.gpkg",
+          "bytes": 747864064,
+          "crc32": "a4f7a116"
+        }
+      ],
+      "gpkg_files": [
+        {
+          "path": "data/screening/raw/2026-11-25/additional_buildings/statcan_odb_v3/part_3/ODB_v3_ON_3.gpkg",
+          "bytes": 747864064,
+          "sha256": "ba5d7760c0cb0fb7f1f6504153c701372ed5295c940d8a6be730e2f69288d4ea",
+          "layers": [
+            {
+              "name": "ODB_v3_ON_3",
+              "srs_id": 3347,
+              "extent_native": [
+                5977079.828384238,
+                665700.0577872465,
+                7422091.738000645,
+                1963212.529966206
+              ],
+              "geometry_column": "geom",
+              "geometry_type": "MULTIPOLYGON",
+              "columns": [
+                {
+                  "name": "fid",
+                  "type": "INTEGER"
+                },
+                {
+                  "name": "geom",
+                  "type": "MULTIPOLYGON"
+                },
+                {
+                  "name": "id",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "source_id",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "source",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "dataset",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "csduid",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "csdname",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "prov_terr",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "name",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "type",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "address",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "year_built",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "units",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "floors",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "sq_ft",
+                  "type": "TEXT"
+                },
+                {
+                  "name": "height",
+                  "type": "TEXT"
+                }
+              ],
+              "feature_count": 1695485,
+              "source_value_counts": [
+                {
+                  "value": "Government of Canada",
+                  "count": 585425
+                },
+                {
+                  "value": "City of London",
+                  "count": 191992
+                },
+                {
+                  "value": "County of Simcoe",
+                  "count": 191116
+                },
+                {
+                  "value": "City of Windsor",
+                  "count": 120657
+                },
+                {
+                  "value": "District of Muskoka",
+                  "count": 109818
+                },
+                {
+                  "value": "City of Thunder Bay",
+                  "count": 106151
+                },
+                {
+                  "value": "City of Greater Sudbury",
+                  "count": 63902
+                },
+                {
+                  "value": "City of Barrie",
+                  "count": 63054
+                },
+                {
+                  "value": "Government of Ontario",
+                  "count": 58054
+                },
+                {
+                  "value": "County of Huron",
+                  "count": 50785
+                },
+                {
+                  "value": "County of Elgin",
+                  "count": 44554
+                },
+                {
+                  "value": "Region of Waterloo",
+                  "count": 42840
+                },
+                {
+                  "value": "City of Sarnia",
+                  "count": 40308
+                },
+                {
+                  "value": "County of Essex",
+                  "count": 17701
+                },
+                {
+                  "value": "City of Waterloo",
+                  "count": 9008
+                },
+                {
+                  "value": "Ville de Rouyn-Noranda",
+                  "count": 53
+                },
+                {
+                  "value": "County of Lennox & Addington",
+                  "count": 32
+                },
+                {
+                  "value": "City of Kitchener",
+                  "count": 18
+                },
+                {
+                  "value": "Norfolk County",
+                  "count": 10
+                },
+                {
+                  "value": "County of Frontenac",
+                  "count": 7
+                }
+              ],
+              "type_value_counts": [
+                {
+                  "value": "..",
+                  "count": 1262195
+                },
+                {
+                  "value": "General",
+                  "count": 209393
+                },
+                {
+                  "value": "Detached House",
+                  "count": 45730
+                },
+                {
+                  "value": "Residential",
+                  "count": 38720
+                },
+                {
+                  "value": "Single Family Dwelling",
+                  "count": 36021
+                },
+                {
+                  "value": "General/Residential",
+                  "count": 15755
+                },
+                {
+                  "value": "Farm",
+                  "count": 13712
+                },
+                {
+                  "value": "Accessory",
+                  "count": 12163
+                },
+                {
+                  "value": "Shed",
+                  "count": 9970
+                },
+                {
+                  "value": "Commercial",
+                  "count": 6970
+                },
+                {
+                  "value": "Garage",
+                  "count": 3960
+                },
+                {
+                  "value": "Industrial",
+                  "count": 3535
+                },
+                {
+                  "value": "Semi-Detached",
+                  "count": 3440
+                },
+                {
+                  "value": "Townhouse",
+                  "count": 2852
+                },
+                {
+                  "value": "Multi-Family Dwelling",
+                  "count": 2409
+                },
+                {
+                  "value": "Recreation",
+                  "count": 2392
+                },
+                {
+                  "value": "Two Unit House",
+                  "count": 2352
+                },
+                {
+                  "value": "LR",
+                  "count": 2186
+                },
+                {
+                  "value": "Industrial Facility",
+                  "count": 1758
+                },
+                {
+                  "value": "Duplex",
+                  "count": 1722
+                },
+                {
+                  "value": "Seasonal Dwelling",
+                  "count": 1625
+                },
+                {
+                  "value": "Government / Military",
+                  "count": 1122
+                },
+                {
+                  "value": "Mobile Home",
+                  "count": 1075
+                },
+                {
+                  "value": "Commercial or Retail Facility",
+                  "count": 954
+                },
+                {
+                  "value": "Trailer",
+                  "count": 784
+                },
+                {
+                  "value": "Apartment",
+                  "count": 666
+                },
+                {
+                  "value": "Education",
+                  "count": 580
+                },
+                {
+                  "value": "Accomodation",
+                  "count": 527
+                },
+                {
+                  "value": "Fourplex",
+                  "count": 455
+                },
+                {
+                  "value": "Triplex",
+                  "count": 446
+                },
+                {
+                  "value": "ComB",
+                  "count": 434
+                },
+                {
+                  "value": "Silo",
+                  "count": 431
+                },
+                {
+                  "value": "Government",
+                  "count": 392
+                },
+                {
+                  "value": "Cultural",
+                  "count": 381
+                },
+                {
+                  "value": "Condominium",
+                  "count": 367
+                },
+                {
+                  "value": "Detached House + SU",
+                  "count": 352
+                },
+                {
+                  "value": "Other",
+                  "count": 342
+                },
+                {
+                  "value": "Agricultural/Rural",
+                  "count": 331
+                },
+                {
+                  "value": "Vacant",
+                  "count": 324
+                },
+                {
+                  "value": "Institutional",
+                  "count": 287
+                },
+                {
+                  "value": "Retail and Residence",
+                  "count": 276
+                },
+                {
+                  "value": "Community Centre",
+                  "count": 268
+                },
+                {
+                  "value": "Community Facility",
+                  "count": 263
+                },
+                {
+                  "value": "Ba",
+                  "count": 246
+                },
+                {
+                  "value": "School",
+                  "count": 223
+                },
+                {
+                  "value": "Restaurant",
+                  "count": 202
+                },
+                {
+                  "value": "Agricultural",
+                  "count": 175
+                },
+                {
+                  "value": "Warehouse",
+                  "count": 167
+                },
+                {
+                  "value": "Cabin",
+                  "count": 167
+                },
+                {
+                  "value": "IndBuild",
+                  "count": 162
+                },
+                {
+                  "value": "Barn",
+                  "count": 137
+                },
+                {
+                  "value": "Infrastructure",
+                  "count": 133
+                },
+                {
+                  "value": "ComFac",
+                  "count": 128
+                },
+                {
+                  "value": "Religious",
+                  "count": 121
+                },
+                {
+                  "value": "Restaurant / Eating Establishment",
+                  "count": 120
+                },
+                {
+                  "value": "Cemetery",
+                  "count": 117
+                },
+                {
+                  "value": "Greenhouse / Nursery",
+                  "count": 105
+                },
+                {
+                  "value": "Utility",
+                  "count": 103
+                },
+                {
+                  "value": "Sixplex",
+                  "count": 100
+                },
+                {
+                  "value": "Golf Course",
+                  "count": 100
+                },
+                {
+                  "value": "Airport",
+                  "count": 98
+                },
+                {
+                  "value": "Church",
+                  "count": 89
+                },
+                {
+                  "value": "Addition",
+                  "count": 89
+                },
+                {
+                  "value": "Marina",
+                  "count": 84
+                },
+                {
+                  "value": "Baseball Facility",
+                  "count": 82
+                },
+                {
+                  "value": "Elementary School",
+                  "count": 81
+                },
+                {
+                  "value": "Medical",
+                  "count": 78
+                },
+                {
+                  "value": "Recreational",
+                  "count": 76
+                },
+                {
+                  "value": "Lakeshore Residential Building",
+                  "count": 76
+                },
+                {
+                  "value": "Fiveplex",
+                  "count": 73
+                },
+                {
+                  "value": "Greenhouse",
+                  "count": 71
+                },
+                {
+                  "value": "Railroad Facility",
+                  "count": 68
+                },
+                {
+                  "value": "Pit/Quarry",
+                  "count": 67
+                },
+                {
+                  "value": "Dormitory",
+                  "count": 65
+                },
+                {
+                  "value": "Résidentiel",
+                  "count": 53
+                },
+                {
+                  "value": "Religious Facility",
+                  "count": 53
+                },
+                {
+                  "value": "Single-Family Detached Home",
+                  "count": 50
+                },
+                {
+                  "value": "General Recreation or Landmark Facility",
+                  "count": 49
+                },
+                {
+                  "value": "Carport",
+                  "count": 47
+                },
+                {
+                  "value": "Library",
+                  "count": 45
+                },
+                {
+                  "value": "Fort",
+                  "count": 45
+                },
+                {
+                  "value": "Energy Facility",
+                  "count": 43
+                },
+                {
+                  "value": "Institutional Residence / Dorm / Barracks",
+                  "count": 42
+                },
+                {
+                  "value": "Detached Garage",
+                  "count": 41
+                },
+                {
+                  "value": "Granny Flat",
+                  "count": 38
+                },
+                {
+                  "value": "Solar Facility",
+                  "count": 37
+                },
+                {
+                  "value": "Municipal",
+                  "count": 37
+                },
+                {
+                  "value": "Airport Facility",
+                  "count": 37
+                },
+                {
+                  "value": "Gas Station",
+                  "count": 34
+                },
+                {
+                  "value": "Ski Hill",
+                  "count": 33
+                },
+                {
+                  "value": "Shopping Mall / Complex",
+                  "count": 33
+                },
+                {
+                  "value": "Nursing Home",
+                  "count": 33
+                },
+                {
+                  "value": "OS",
+                  "count": 32
+                },
+                {
+                  "value": "Model Home",
+                  "count": 30
+                },
+                {
+                  "value": "Provincial Facility",
+                  "count": 28
+                },
+                {
+                  "value": "UB",
+                  "count": 26
+                },
+                {
+                  "value": "Motel",
+                  "count": 26
+                },
+                {
+                  "value": "Health or Medical Facility",
+                  "count": 26
+                },
+                {
+                  "value": "Detached Garage + SU",
+                  "count": 26
+                },
+                {
+                  "value": "Place of Worship",
+                  "count": 24
+                },
+                {
+                  "value": "Detached garage",
+                  "count": 23
+                },
+                {
+                  "value": "D",
+                  "count": 23
+                },
+                {
+                  "value": "Transportation Facility",
+                  "count": 22
+                },
+                {
+                  "value": "Prefabricated",
+                  "count": 21
+                },
+                {
+                  "value": "Grocery Store",
+                  "count": 21
+                },
+                {
+                  "value": "FD",
+                  "count": 21
+                },
+                {
+                  "value": "Semi-Detached + SU",
+                  "count": 20
+                },
+                {
+                  "value": "University",
+                  "count": 19
+                },
+                {
+                  "value": "Information or Communication Facility",
+                  "count": 19
+                },
+                {
+                  "value": "High School",
+                  "count": 19
+                },
+                {
+                  "value": "G",
+                  "count": 19
+                },
+                {
+                  "value": "Bank",
+                  "count": 16
+                },
+                {
+                  "value": "Fire Hall",
+                  "count": 15
+                },
+                {
+                  "value": "Public Washroom: Seasonal",
+                  "count": 14
+                },
+                {
+                  "value": "Education Facility",
+                  "count": 14
+                },
+                {
+                  "value": "Warehourse (Retail / Wholesale)",
+                  "count": 13
+                },
+                {
+                  "value": "Supermarket",
+                  "count": 13
+                },
+                {
+                  "value": "Nursing Home / Long Term Care",
+                  "count": 13
+                },
+                {
+                  "value": "Maintenance Yard",
+                  "count": 13
+                },
+                {
+                  "value": "General Hotel",
+                  "count": 13
+                },
+                {
+                  "value": "Fire Services",
+                  "count": 13
+                },
+                {
+                  "value": "Attached Garage",
+                  "count": 13
+                },
+                {
+                  "value": "Well Pump House",
+                  "count": 12
+                },
+                {
+                  "value": "Storage",
+                  "count": 12
+                },
+                {
+                  "value": "Park: Municipal",
+                  "count": 12
+                },
+                {
+                  "value": "Fire Station / EMS Station",
+                  "count": 12
+                },
+                {
+                  "value": "Water Supply or Treatment Facility",
+                  "count": 11
+                },
+                {
+                  "value": "Open Space",
+                  "count": 11
+                },
+                {
+                  "value": "Lumber Mill / Saw Mill",
+                  "count": 11
+                },
+                {
+                  "value": "Inn",
+                  "count": 11
+                },
+                {
+                  "value": "House",
+                  "count": 11
+                },
+                {
+                  "value": "Golf Course Facility",
+                  "count": 11
+                },
+                {
+                  "value": "Emergency Response / Law Enforcement",
+                  "count": 11
+                },
+                {
+                  "value": "Zoo",
+                  "count": 10
+                },
+                {
+                  "value": "Picnic Area",
+                  "count": 10
+                },
+                {
+                  "value": "Municipal Facility",
+                  "count": 10
+                },
+                {
+                  "value": "Communication Tower",
+                  "count": 10
+                },
+                {
+                  "value": "Childcare / Daycare Facility",
+                  "count": 10
+                },
+                {
+                  "value": "Water Pumping Station",
+                  "count": 9
+                },
+                {
+                  "value": "Washroom facility//Toilettes",
+                  "count": 9
+                },
+                {
+                  "value": "Public Elementary School",
+                  "count": 9
+                },
+                {
+                  "value": "Prison / Correctional Facility",
+                  "count": 9
+                },
+                {
+                  "value": "Funeral Home",
+                  "count": 9
+                },
+                {
+                  "value": "Federal Facility",
+                  "count": 9
+                },
+                {
+                  "value": "Detached",
+                  "count": 9
+                },
+                {
+                  "value": "Correctional Facility",
+                  "count": 9
+                },
+                {
+                  "value": "Recycling Facility",
+                  "count": 8
+                },
+                {
+                  "value": "Police Station",
+                  "count": 8
+                },
+                {
+                  "value": "Petroleum / Oil / Lubricants Storage Tank",
+                  "count": 8
+                },
+                {
+                  "value": "Historic Site / Point of Interest",
+                  "count": 8
+                },
+                {
+                  "value": "College",
+                  "count": 8
+                },
+                {
+                  "value": "Theatre / Opera",
+                  "count": 7
+                },
+                {
+                  "value": "Private Elementary School",
+                  "count": 7
+                },
+                {
+                  "value": "Pavilion",
+                  "count": 7
+                },
+                {
+                  "value": "Hospital",
+                  "count": 7
+                },
+                {
+                  "value": "Grain Elevator",
+                  "count": 7
+                },
+                {
+                  "value": "Emergency Medical Services",
+                  "count": 7
+                },
+                {
+                  "value": "Credit Union",
+                  "count": 7
+                },
+                {
+                  "value": "Amusement / Water Park",
+                  "count": 7
+                },
+                {
+                  "value": "Transit",
+                  "count": 6
+                },
+                {
+                  "value": "Single-family semi-detached",
+                  "count": 6
+                },
+                {
+                  "value": "Public Pool",
+                  "count": 6
+                },
+                {
+                  "value": "arm",
+                  "count": 5
+                },
+                {
+                  "value": "Veterinary Hospital / Clinic",
+                  "count": 5
+                },
+                {
+                  "value": "Police Services",
+                  "count": 5
+                },
+                {
+                  "value": "Pharmacy",
+                  "count": 5
+                },
+                {
+                  "value": "Long Term Care",
+                  "count": 5
+                },
+                {
+                  "value": "Developmental Building",
+                  "count": 5
+                },
+                {
+                  "value": "Trucking Firm",
+                  "count": 4
+                },
+                {
+                  "value": "Telephone Facility",
+                  "count": 4
+                },
+                {
+                  "value": "Seniors Home",
+                  "count": 4
+                },
+                {
+                  "value": "Retirement Home",
+                  "count": 4
+                },
+                {
+                  "value": "Recreation Facility",
+                  "count": 4
+                },
+                {
+                  "value": "Parking Lot Structure / Garage",
+                  "count": 4
+                },
+                {
+                  "value": "Outpatient Clinic",
+                  "count": 4
+                },
+                {
+                  "value": "Mining Operations",
+                  "count": 4
+                },
+                {
+                  "value": "Ice Arena",
+                  "count": 4
+                },
+                {
+                  "value": "Hotel",
+                  "count": 4
+                },
+                {
+                  "value": "Hospital / Medical Centre",
+                  "count": 4
+                },
+                {
+                  "value": "Fire Management Headquarters",
+                  "count": 4
+                },
+                {
+                  "value": "Chemical Facility",
+                  "count": 4
+                },
+                {
+                  "value": "Sports Arena / Stadium",
+                  "count": 3
+                },
+                {
+                  "value": "Single Family Semi-Detached Home",
+                  "count": 3
+                },
+                {
+                  "value": "Seaplane Anchorage / Aerodrome",
+                  "count": 3
+                },
+                {
+                  "value": "Paper / Pulp Mill",
+                  "count": 3
+                },
+                {
+                  "value": "Museum",
+                  "count": 3
+                },
+                {
+                  "value": "Manufacturing Facility",
+                  "count": 3
+                },
+                {
+                  "value": "Hotel / Motel",
+                  "count": 3
+                },
+                {
+                  "value": "General Residential",
+                  "count": 3
+                },
+                {
+                  "value": "Genearl",
+                  "count": 3
+                },
+                {
+                  "value": "Future Development Building",
+                  "count": 3
+                },
+                {
+                  "value": "Frm",
+                  "count": 3
+                },
+                {
+                  "value": "Detatched Garage",
+                  "count": 3
+                },
+                {
+                  "value": "Bus Station / Dispatch Facility",
+                  "count": 3
+                },
+                {
+                  "value": "Bank of Canada",
+                  "count": 3
+                },
+                {
+                  "value": "Transportation",
+                  "count": 2
+                },
+                {
+                  "value": "Single-Family Home",
+                  "count": 2
+                },
+                {
+                  "value": "Single / Semi / Duplex",
+                  "count": 2
+                },
+                {
+                  "value": "Sawmill - Medium",
+                  "count": 2
+                },
+                {
+                  "value": "S",
+                  "count": 2
+                },
+                {
+                  "value": "Repair Garage",
+                  "count": 2
+                },
+                {
+                  "value": "Railroad Station",
+                  "count": 2
+                },
+                {
+                  "value": "Public Health Office",
+                  "count": 2
+                },
+                {
+                  "value": "Post Secondary School",
+                  "count": 2
+                },
+                {
+                  "value": "Post Office",
+                  "count": 2
+                },
+                {
+                  "value": "Pool",
+                  "count": 2
+                },
+                {
+                  "value": "Parks Canada offices//Bureaux de Parcs Canada",
+                  "count": 2
+                },
+                {
+                  "value": "Natural Gas Facility",
+                  "count": 2
+                },
+                {
+                  "value": "Law Enforcement",
+                  "count": 2
+                },
+                {
+                  "value": "Homeless Shelter",
+                  "count": 2
+                },
+                {
+                  "value": "Hazard Land Building",
+                  "count": 2
+                },
+                {
+                  "value": "General / Residential",
+                  "count": 2
+                },
+                {
+                  "value": "Food Industry Facility",
+                  "count": 2
+                },
+                {
+                  "value": "Fire Station",
+                  "count": 2
+                },
+                {
+                  "value": "Financial Services Company",
+                  "count": 2
+                },
+                {
+                  "value": "Enloquéceme",
+                  "count": 2
+                },
+                {
+                  "value": "Duplex + SU",
+                  "count": 2
+                },
+                {
+                  "value": "Dental Facility",
+                  "count": 2
+                },
+                {
+                  "value": "Automotive Manufacturing Facility",
+                  "count": 2
+                },
+                {
+                  "value": "Armoury",
+                  "count": 2
+                },
+                {
+                  "value": "Arena",
+                  "count": 2
+                },
+                {
+                  "value": "Ambulance Station",
+                  "count": 2
+                },
+                {
+                  "value": "Aircraft Maintenance Facility",
+                  "count": 2
+                },
+                {
+                  "value": "Academic Institution",
+                  "count": 2
+                },
+                {
+                  "value": "v",
+                  "count": 1
+                },
+                {
+                  "value": "armGeneral/Residential",
+                  "count": 1
+                },
+                {
+                  "value": "YMCA",
+                  "count": 1
+                },
+                {
+                  "value": "Weigh Station / Inspection Station",
+                  "count": 1
+                },
+                {
+                  "value": "Water Treatment Facility",
+                  "count": 1
+                },
+                {
+                  "value": "Water Tank",
+                  "count": 1
+                },
+                {
+                  "value": "Warehouse (Retail / Wholesale)",
+                  "count": 1
+                },
+                {
+                  "value": "Veneer",
+                  "count": 1
+                },
+                {
+                  "value": "Tunnel",
+                  "count": 1
+                },
+                {
+                  "value": "Training Facility",
+                  "count": 1
+                },
+                {
+                  "value": "Tower",
+                  "count": 1
+                },
+                {
+                  "value": "Tourist Information",
+                  "count": 1
+                },
+                {
+                  "value": "Toll Booth / Plaza",
+                  "count": 1
+                },
+                {
+                  "value": "Tertiary Tanker Base",
+                  "count": 1
+                },
+                {
+                  "value": "Temple",
+                  "count": 1
+                },
+                {
+                  "value": "Synagogue",
+                  "count": 1
+                },
+                {
+                  "value": "Storage Facility",
+                  "count": 1
+                },
+                {
+                  "value": "Storage / Warehouse",
+                  "count": 1
+                },
+                {
+                  "value": "Steel Plant",
+                  "count": 1
+                },
+                {
+                  "value": "Stables",
+                  "count": 1
+                },
+                {
+                  "value": "Sports Complex",
+                  "count": 1
+                },
+                {
+                  "value": "Ski Area / Ski Resort",
+                  "count": 1
+                },
+                {
+                  "value": "Single-family detached home and attached garage",
+                  "count": 1
+                },
+                {
+                  "value": "Single Unit Dwelling",
+                  "count": 1
+                },
+                {
+                  "value": "Sawmill - Large",
+                  "count": 1
+                },
+                {
+                  "value": "Retail",
+                  "count": 1
+                },
+                {
+                  "value": "Rehabilitation Centre",
+                  "count": 1
+                },
+                {
+                  "value": "Regional Fire Management Centre",
+                  "count": 1
+                },
+                {
+                  "value": "Radio / TV Broadcast Facility",
+                  "count": 1
+                },
+                {
+                  "value": "Pulp / Paper / Paperboard",
+                  "count": 1
+                },
+                {
+                  "value": "Provincial Logistics Centre",
+                  "count": 1
+                },
+                {
+                  "value": "Provincial Government Offices",
+                  "count": 1
+                },
+                {
+                  "value": "Private and Express Shipping Facility",
+                  "count": 1
+                },
+                {
+                  "value": "Private School",
+                  "count": 1
+                },
+                {
+                  "value": "Private High School",
+                  "count": 1
+                },
+                {
+                  "value": "Port Facility: Passenger Terminal",
+                  "count": 1
+                },
+                {
+                  "value": "Port Facility",
+                  "count": 1
+                },
+                {
+                  "value": "Parking Shelter",
+                  "count": 1
+                },
+                {
+                  "value": "Pagoda",
+                  "count": 1
+                },
+                {
+                  "value": "Outdoor Theatre / Amphitheatre",
+                  "count": 1
+                },
+                {
+                  "value": "Mosque",
+                  "count": 1
+                },
+                {
+                  "value": "Mini storage warehouse",
+                  "count": 1
+                },
+                {
+                  "value": "Medical Facility/Offices",
+                  "count": 1
+                },
+                {
+                  "value": "Manufacturing Warehouse",
+                  "count": 1
+                },
+                {
+                  "value": "Long Term Care Facility",
+                  "count": 1
+                },
+                {
+                  "value": "Interim Long Term Care Centre",
+                  "count": 1
+                },
+                {
+                  "value": "Hand digitized",
+                  "count": 1
+                },
+                {
+                  "value": "General/residential",
+                  "count": 1
+                },
+                {
+                  "value": "General/Reidential",
+                  "count": 1
+                },
+                {
+                  "value": "Genera/Residential",
+                  "count": 1
+                },
+                {
+                  "value": "Fire Department",
+                  "count": 1
+                },
+                {
+                  "value": "Faarm",
+                  "count": 1
+                },
+                {
+                  "value": "FRENCH SEPARATE ELEMENTARY",
+                  "count": 1
+                },
+                {
+                  "value": "Electric Facility",
+                  "count": 1
+                },
+                {
+                  "value": "Educationsl",
+                  "count": 1
+                },
+                {
+                  "value": "Educatioinal",
+                  "count": 1
+                },
+                {
+                  "value": "Drinking water processing plant//Usine de traitement des eaux",
+                  "count": 1
+                },
+                {
+                  "value": "Detachd garage",
+                  "count": 1
+                },
+                {
+                  "value": "DND / Military Facility",
+                  "count": 1
+                },
+                {
+                  "value": "Curling Facility",
+                  "count": 1
+                },
+                {
+                  "value": "Cultural Spaces and Facilities",
+                  "count": 1
+                },
+                {
+                  "value": "Courthouse",
+                  "count": 1
+                },
+                {
+                  "value": "Commerciall",
+                  "count": 1
+                },
+                {
+                  "value": "Church: Chapel",
+                  "count": 1
+                },
+                {
+                  "value": "Church: Cathedral",
+                  "count": 1
+                },
+                {
+                  "value": "Catholic Elementary School",
+                  "count": 1
+                },
+                {
+                  "value": "Casino",
+                  "count": 1
+                },
+                {
+                  "value": "Canadian Redcross",
+                  "count": 1
+                },
+                {
+                  "value": "C",
+                  "count": 1
+                },
+                {
+                  "value": "Bus Services - Operations Garages",
+                  "count": 1
+                },
+                {
+                  "value": "Banking and Finance Facility",
+                  "count": 1
+                },
+                {
+                  "value": "Auditorium / Concert Hall",
+                  "count": 1
+                },
+                {
+                  "value": "Art Museum",
+                  "count": 1
+                },
+                {
+                  "value": "Arboretum / Botanical Garden",
+                  "count": 1
+                },
+                {
+                  "value": "Airport Terminal",
+                  "count": 1
+                },
+                {
+                  "value": "Air Traffic Control Centre",
+                  "count": 1
+                },
+                {
+                  "value": "117",
+                  "count": 1
+                }
+              ],
+              "csdname_value_counts": [
+                {
+                  "value": "London",
+                  "count": 195435
+                },
+                {
+                  "value": "Windsor",
+                  "count": 124582
+                },
+                {
+                  "value": "Thunder Bay",
+                  "count": 102953
+                },
+                {
+                  "value": "Chatham-Kent",
+                  "count": 67293
+                },
+                {
+                  "value": "Greater Sudbury / Grand Sudbury",
+                  "count": 63826
+                },
+                {
+                  "value": "Barrie",
+                  "count": 60322
+                },
+                {
+                  "value": "Sarnia",
+                  "count": 43426
+                },
+                {
+                  "value": "Muskoka Lakes",
+                  "count": 25770
+                },
+                {
+                  "value": "Innisfil",
+                  "count": 23577
+                },
+                {
+                  "value": "Waterloo",
+                  "count": 23416
+                },
+                {
+                  "value": "Huntsville",
+                  "count": 23400
+                },
+                {
+                  "value": "Lakeshore",
+                  "count": 20846
+                },
+                {
+                  "value": "New Tecumseth",
+                  "count": 20322
+                },
+                {
+                  "value": "North Bay",
+                  "count": 19160
+                },
+                {
+                  "value": "Tiny",
+                  "count": 19125
+                },
+                {
+                  "value": "Oro-Medonte",
+                  "count": 18866
+                },
+                {
+                  "value": "Tecumseh",
+                  "count": 18347
+                },
+                {
+                  "value": "Wasaga Beach",
+                  "count": 17878
+                },
+                {
+                  "value": "Gravenhurst",
+                  "count": 17169
+                },
+                {
+                  "value": "Middlesex Centre",
+                  "count": 16781
+                },
+                {
+                  "value": "Woolwich",
+                  "count": 16669
+                },
+                {
+                  "value": "Bracebridge",
+                  "count": 16614
+                },
+                {
+                  "value": "Bradford West Gwillimbury",
+                  "count": 16162
+                },
+                {
+                  "value": "Springwater",
+                  "count": 15948
+                },
+                {
+                  "value": "Severn",
+                  "count": 15819
+                },
+                {
+                  "value": "Georgian Bay",
+                  "count": 15338
+                },
+                {
+                  "value": "Strathroy-Caradoc",
+                  "count": 14079
+                },
+                {
+                  "value": "Essa",
+                  "count": 13814
+                },
+                {
+                  "value": "Clearview",
+                  "count": 13810
+                },
+                {
+                  "value": "Woodstock",
+                  "count": 13241
+                },
+                {
+                  "value": "Leamington",
+                  "count": 12919
+                },
+                {
+                  "value": "Essex",
+                  "count": 12754
+                },
+                {
+                  "value": "St. Thomas",
+                  "count": 12733
+                },
+                {
+                  "value": "St. Clair",
+                  "count": 12646
+                },
+                {
+                  "value": "Orillia",
+                  "count": 12604
+                },
+                {
+                  "value": "Kingsville",
+                  "count": 12487
+                },
+                {
+                  "value": "West Nipissing / Nipissing Ouest",
+                  "count": 12255
+                },
+                {
+                  "value": "Wilmot",
+                  "count": 12137
+                },
+                {
+                  "value": "LaSalle",
+                  "count": 12049
+                },
+                {
+                  "value": "Lake of Bays",
+                  "count": 11992
+                },
+                {
+                  "value": "Collingwood",
+                  "count": 11959
+                },
+                {
+                  "value": "Amherstburg",
+                  "count": 11694
+                },
+                {
+                  "value": "Ramara",
+                  "count": 11245
+                },
+                {
+                  "value": "Central Huron",
+                  "count": 11174
+                },
+                {
+                  "value": "Lambton Shores",
+                  "count": 11088
+                },
+                {
+                  "value": "Central Elgin",
+                  "count": 10971
+                },
+                {
+                  "value": "Adjala-Tosorontio",
+                  "count": 10861
+                },
+                {
+                  "value": "Bluewater",
+                  "count": 10740
+                },
+                {
+                  "value": "Stratford",
+                  "count": 10587
+                },
+                {
+                  "value": "Thames Centre",
+                  "count": 10158
+                },
+                {
+                  "value": "Tay",
+                  "count": 10095
+                },
+                {
+                  "value": "Whitewater Region",
+                  "count": 10031
+                },
+                {
+                  "value": "Malahide",
+                  "count": 9904
+                },
+                {
+                  "value": "The Blue Mountains",
+                  "count": 9813
+                },
+                {
+                  "value": "Perth East",
+                  "count": 9774
+                },
+                {
+                  "value": "West Perth",
+                  "count": 9468
+                },
+                {
+                  "value": "Norwich",
+                  "count": 9384
+                },
+                {
+                  "value": "South Huron",
+                  "count": 9048
+                },
+                {
+                  "value": "Petawawa",
+                  "count": 8891
+                },
+                {
+                  "value": "Midland",
+                  "count": 8618
+                },
+                {
+                  "value": "West Elgin",
+                  "count": 8545
+                },
+                {
+                  "value": "Wellesley",
+                  "count": 8386
+                },
+                {
+                  "value": "Huron East",
+                  "count": 8149
+                },
+                {
+                  "value": "Zorra",
+                  "count": 8123
+                },
+                {
+                  "value": "Plympton-Wyoming",
+                  "count": 7907
+                },
+                {
+                  "value": "Laurentian Valley",
+                  "count": 7510
+                },
+                {
+                  "value": "Bayham",
+                  "count": 7015
+                },
+                {
+                  "value": "South-West Oxford",
+                  "count": 6905
+                },
+                {
+                  "value": "Meaford",
+                  "count": 6733
+                },
+                {
+                  "value": "Pembroke",
+                  "count": 6371
+                },
+                {
+                  "value": "Blandford-Blenheim",
+                  "count": 6310
+                },
+                {
+                  "value": "North Algona Wilberforce",
+                  "count": 6097
+                },
+                {
+                  "value": "Ashfield-Colborne-Wawanosh",
+                  "count": 6026
+                },
+                {
+                  "value": "North Middlesex",
+                  "count": 5962
+                },
+                {
+                  "value": "Tillsonburg",
+                  "count": 5843
+                },
+                {
+                  "value": "Howick",
+                  "count": 5521
+                },
+                {
+                  "value": "Southwest Middlesex",
+                  "count": 5506
+                },
+                {
+                  "value": "Penetanguishene",
+                  "count": 5477
+                },
+                {
+                  "value": "Perth South",
+                  "count": 5134
+                },
+                {
+                  "value": "French River / Rivière des Français",
+                  "count": 5082
+                },
+                {
+                  "value": "East Zorra-Tavistock",
+                  "count": 5038
+                },
+                {
+                  "value": "Ingersoll",
+                  "count": 5015
+                },
+                {
+                  "value": "Southwold",
+                  "count": 4764
+                },
+                {
+                  "value": "Warwick",
+                  "count": 4690
+                },
+                {
+                  "value": "Goderich",
+                  "count": 4430
+                },
+                {
+                  "value": "Dutton/Dunwich",
+                  "count": 4183
+                },
+                {
+                  "value": "East Ferris",
+                  "count": 4182
+                },
+                {
+                  "value": "Renfrew",
+                  "count": 4092
+                },
+                {
+                  "value": "Adelaide-Metcalfe",
+                  "count": 4025
+                },
+                {
+                  "value": "Lucan Biddulph",
+                  "count": 4016
+                },
+                {
+                  "value": "McNab/Braeside",
+                  "count": 3958
+                },
+                {
+                  "value": "North Huron",
+                  "count": 3799
+                },
+                {
+                  "value": "Aylmer",
+                  "count": 3750
+                },
+                {
+                  "value": "Horton",
+                  "count": 3718
+                },
+                {
+                  "value": "Enniskillen",
+                  "count": 3690
+                },
+                {
+                  "value": "Admaston/Bromley",
+                  "count": 3271
+                },
+                {
+                  "value": "Killaloe, Hagarty and Richards",
+                  "count": 3262
+                },
+                {
+                  "value": "Dawn-Euphemia",
+                  "count": 3252
+                },
+                {
+                  "value": "Bonnechere Valley",
+                  "count": 3059
+                },
+                {
+                  "value": "Grey Highlands",
+                  "count": 3050
+                },
+                {
+                  "value": "Hearst",
+                  "count": 2936
+                },
+                {
+                  "value": "Brooke-Alvinston",
+                  "count": 2888
+                },
+                {
+                  "value": "Callander",
+                  "count": 2856
+                },
+                {
+                  "value": "St. Marys",
+                  "count": 2828
+                },
+                {
+                  "value": "Petrolia",
+                  "count": 2716
+                },
+                {
+                  "value": "Bonfield",
+                  "count": 2627
+                },
+                {
+                  "value": "Markstay-Warren",
+                  "count": 2607
+                },
+                {
+                  "value": "St.-Charles",
+                  "count": 2401
+                },
+                {
+                  "value": "Nipissing",
+                  "count": 2298
+                },
+                {
+                  "value": "Highlands East",
+                  "count": 2293
+                },
+                {
+                  "value": "Point Edward",
+                  "count": 2253
+                },
+                {
+                  "value": "Powassan",
+                  "count": 2223
+                },
+                {
+                  "value": "Georgian Bluffs",
+                  "count": 2102
+                },
+                {
+                  "value": "Arnprior",
+                  "count": 2066
+                },
+                {
+                  "value": "Morris-Turnberry",
+                  "count": 2040
+                },
+                {
+                  "value": "Southgate",
+                  "count": 1944
+                },
+                {
+                  "value": "Chisholm",
+                  "count": 1664
+                },
+                {
+                  "value": "Oliver Paipoonge",
+                  "count": 1647
+                },
+                {
+                  "value": "North Perth",
+                  "count": 1611
+                },
+                {
+                  "value": "South Bruce Peninsula",
+                  "count": 1560
+                },
+                {
+                  "value": "Sault Ste. Marie",
+                  "count": 1455
+                },
+                {
+                  "value": "Nipissing 10",
+                  "count": 1364
+                },
+                {
+                  "value": "West Grey",
+                  "count": 1256
+                },
+                {
+                  "value": "Papineau-Cameron",
+                  "count": 1243
+                },
+                {
+                  "value": "Mattawa",
+                  "count": 1243
+                },
+                {
+                  "value": "South Bruce",
+                  "count": 1242
+                },
+                {
+                  "value": "Cochrane, Unorganized, North Part",
+                  "count": 1185
+                },
+                {
+                  "value": "Fort William 52",
+                  "count": 984
+                },
+                {
+                  "value": "Walpole Island 46",
+                  "count": 976
+                },
+                {
+                  "value": "Kettle Point 44",
+                  "count": 932
+                },
+                {
+                  "value": "Huron-Kinloss",
+                  "count": 873
+                },
+                {
+                  "value": "Calvin",
+                  "count": 873
+                },
+                {
+                  "value": "Brockton",
+                  "count": 862
+                },
+                {
+                  "value": "Mattice-Val Côté",
+                  "count": 827
+                },
+                {
+                  "value": "Christian Island 30",
+                  "count": 823
+                },
+                {
+                  "value": "Oneida 41",
+                  "count": 817
+                },
+                {
+                  "value": "Timmins",
+                  "count": 761
+                },
+                {
+                  "value": "Pelee",
+                  "count": 713
+                },
+                {
+                  "value": "Neyaashiinigmiing 27",
+                  "count": 688
+                },
+                {
+                  "value": "Kincardine",
+                  "count": 636
+                },
+                {
+                  "value": "Thunder Bay, Unorganized",
+                  "count": 614
+                },
+                {
+                  "value": "Chippewas of the Thames First Nation 42",
+                  "count": 593
+                },
+                {
+                  "value": "Wahta Mohawk Territory",
+                  "count": 570
+                },
+                {
+                  "value": "Chippewas of Rama First Nation",
+                  "count": 566
+                },
+                {
+                  "value": "Arran-Elderslie",
+                  "count": 534
+                },
+                {
+                  "value": "Nipissing, Unorganized, North Part",
+                  "count": 524
+                },
+                {
+                  "value": "Killarney",
+                  "count": 521
+                },
+                {
+                  "value": "Sarnia 45",
+                  "count": 496
+                },
+                {
+                  "value": "Northern Bruce Peninsula",
+                  "count": 483
+                },
+                {
+                  "value": "Pikwakanagan (Golden Lake 39)",
+                  "count": 474
+                },
+                {
+                  "value": "Oil Springs",
+                  "count": 465
+                },
+                {
+                  "value": "Chatsworth",
+                  "count": 459
+                },
+                {
+                  "value": "Parry Sound, Unorganized, Centre Part",
+                  "count": 406
+                },
+                {
+                  "value": "Dokis 9",
+                  "count": 394
+                },
+                {
+                  "value": "Saugeen Shores",
+                  "count": 341
+                },
+                {
+                  "value": "Newbury",
+                  "count": 320
+                },
+                {
+                  "value": "Elliot Lake",
+                  "count": 320
+                },
+                {
+                  "value": "Owen Sound",
+                  "count": 303
+                },
+                {
+                  "value": "Moravian 47",
+                  "count": 279
+                },
+                {
+                  "value": "Kapuskasing",
+                  "count": 242
+                },
+                {
+                  "value": "Shuniah",
+                  "count": 225
+                },
+                {
+                  "value": "Moose Point 79",
+                  "count": 208
+                },
+                {
+                  "value": "Wahnapitei 11",
+                  "count": 193
+                },
+                {
+                  "value": "Greater Madawaska",
+                  "count": 192
+                },
+                {
+                  "value": "Kenora",
+                  "count": 190
+                },
+                {
+                  "value": "Madawaska Valley",
+                  "count": 176
+                },
+                {
+                  "value": "Nipissing, Unorganized, South Part",
+                  "count": 164
+                },
+                {
+                  "value": "Munsee-Delaware Nation 1",
+                  "count": 140
+                },
+                {
+                  "value": "Minden Hills",
+                  "count": 138
+                },
+                {
+                  "value": "Hanover",
+                  "count": 137
+                },
+                {
+                  "value": "Whitefish Lake 6",
+                  "count": 130
+                },
+                {
+                  "value": "Deep River",
+                  "count": 123
+                },
+                {
+                  "value": "Dysart et al",
+                  "count": 122
+                },
+                {
+                  "value": "Temiskaming Shores",
+                  "count": 119
+                },
+                {
+                  "value": "Kirkland Lake",
+                  "count": 117
+                },
+                {
+                  "value": "Brudenell, Lyndoch and Raglan",
+                  "count": 116
+                },
+                {
+                  "value": "Seguin",
+                  "count": 115
+                },
+                {
+                  "value": "Mattawan",
+                  "count": 112
+                },
+                {
+                  "value": "Parry Sound",
+                  "count": 110
+                },
+                {
+                  "value": "Sables-Spanish Rivers",
+                  "count": 77
+                },
+                {
+                  "value": "Algonquin Highlands",
+                  "count": 72
+                },
+                {
+                  "value": "Timiskaming, Unorganized, West Part",
+                  "count": 71
+                },
+                {
+                  "value": "Sioux Lookout",
+                  "count": 70
+                },
+                {
+                  "value": "Neebing",
+                  "count": 67
+                },
+                {
+                  "value": "South Algonquin",
+                  "count": 64
+                },
+                {
+                  "value": "Red Lake",
+                  "count": 64
+                },
+                {
+                  "value": "Wawa",
+                  "count": 63
+                },
+                {
+                  "value": "Kenora, Unorganized",
+                  "count": 63
+                },
+                {
+                  "value": "Algoma, Unorganized, North Part",
+                  "count": 63
+                },
+                {
+                  "value": "Sudbury, Unorganized, North Part",
+                  "count": 56
+                },
+                {
+                  "value": "Dryden",
+                  "count": 56
+                },
+                {
+                  "value": "Fort Frances",
+                  "count": 51
+                },
+                {
+                  "value": "Blind River",
+                  "count": 51
+                },
+                {
+                  "value": "Moonbeam",
+                  "count": 50
+                },
+                {
+                  "value": "Laurentian Hills",
+                  "count": 50
+                },
+                {
+                  "value": "Timiskaming, Unorganized, East Part",
+                  "count": 49
+                },
+                {
+                  "value": "Armour",
+                  "count": 47
+                },
+                {
+                  "value": "Atikokan",
+                  "count": 45
+                },
+                {
+                  "value": "Greenstone",
+                  "count": 43
+                },
+                {
+                  "value": "Chapleau",
+                  "count": 41
+                },
+                {
+                  "value": "Val Rita-Harty",
+                  "count": 39
+                },
+                {
+                  "value": "Burk's Falls",
+                  "count": 39
+                },
+                {
+                  "value": "The Archipelago",
+                  "count": 38
+                },
+                {
+                  "value": "Black River-Matheson",
+                  "count": 38
+                },
+                {
+                  "value": "Armstrong",
+                  "count": 37
+                },
+                {
+                  "value": "Chapleau Cree Fox Lake",
+                  "count": 36
+                },
+                {
+                  "value": "Magnetawan",
+                  "count": 35
+                },
+                {
+                  "value": "Cochrane",
+                  "count": 35
+                },
+                {
+                  "value": "Strong",
+                  "count": 33
+                },
+                {
+                  "value": "Temagami",
+                  "count": 31
+                },
+                {
+                  "value": "Northeastern Manitoulin and the Islands",
+                  "count": 30
+                },
+                {
+                  "value": "Huron Shores",
+                  "count": 30
+                },
+                {
+                  "value": "Christian Island 30A",
+                  "count": 30
+                },
+                {
+                  "value": "Iroquois Falls",
+                  "count": 29
+                },
+                {
+                  "value": "Marathon",
+                  "count": 27
+                },
+                {
+                  "value": "Sundridge",
+                  "count": 26
+                },
+                {
+                  "value": "Manitouwadge",
+                  "count": 26
+                },
+                {
+                  "value": "Espanola",
+                  "count": 25
+                },
+                {
+                  "value": "Matachewan",
+                  "count": 24
+                },
+                {
+                  "value": "Carling",
+                  "count": 24
+                },
+                {
+                  "value": "Smooth Rock Falls",
+                  "count": 22
+                },
+                {
+                  "value": "Head, Clara and Maria",
+                  "count": 22
+                },
+                {
+                  "value": "Rainy River, Unorganized",
+                  "count": 21
+                },
+                {
+                  "value": "McDougall",
+                  "count": 21
+                },
+                {
+                  "value": "Ryerson",
+                  "count": 20
+                },
+                {
+                  "value": "Sioux Narrows-Nestor Falls",
+                  "count": 19
+                },
+                {
+                  "value": "Kearney",
+                  "count": 19
+                },
+                {
+                  "value": "Whitestone",
+                  "count": 18
+                },
+                {
+                  "value": "Ignace",
+                  "count": 17
+                },
+                {
+                  "value": "Thessalon",
+                  "count": 16
+                },
+                {
+                  "value": "Fauquier-Strickland",
+                  "count": 16
+                },
+                {
+                  "value": "South River",
+                  "count": 15
+                },
+                {
+                  "value": "Nipigon",
+                  "count": 15
+                },
+                {
+                  "value": "Nairn and Hyman",
+                  "count": 15
+                },
+                {
+                  "value": "Rainy River",
+                  "count": 14
+                },
+                {
+                  "value": "Machin",
+                  "count": 14
+                },
+                {
+                  "value": "Ear Falls",
+                  "count": 14
+                },
+                {
+                  "value": "Englehart",
+                  "count": 13
+                },
+                {
+                  "value": "Emo",
+                  "count": 13
+                },
+                {
+                  "value": "Morley",
+                  "count": 12
+                },
+                {
+                  "value": "Gore Bay",
+                  "count": 12
+                },
+                {
+                  "value": "Terrace Bay",
+                  "count": 11
+                },
+                {
+                  "value": "Schreiber",
+                  "count": 11
+                },
+                {
+                  "value": "McKellar",
+                  "count": 11
+                },
+                {
+                  "value": "Evanturel",
+                  "count": 11
+                },
+                {
+                  "value": "Coleman",
+                  "count": 11
+                },
+                {
+                  "value": "Spanish",
+                  "count": 10
+                },
+                {
+                  "value": "Red Rock",
+                  "count": 10
+                },
+                {
+                  "value": "Central Manitoulin",
+                  "count": 10
+                },
+                {
+                  "value": "La Vallee",
+                  "count": 9
+                },
+                {
+                  "value": "Chapple",
+                  "count": 9
+                },
+                {
+                  "value": "White River",
+                  "count": 8
+                },
+                {
+                  "value": "Opasatika",
+                  "count": 8
+                },
+                {
+                  "value": "James",
+                  "count": 8
+                },
+                {
+                  "value": "Hilliard",
+                  "count": 8
+                },
+                {
+                  "value": "Assiginack",
+                  "count": 8
+                },
+                {
+                  "value": "Wikwemikong Unceded",
+                  "count": 7
+                },
+                {
+                  "value": "McGarry",
+                  "count": 7
+                },
+                {
+                  "value": "Kerns",
+                  "count": 7
+                },
+                {
+                  "value": "Gordon/Barrie Island",
+                  "count": 7
+                },
+                {
+                  "value": "Cobalt",
+                  "count": 7
+                },
+                {
+                  "value": "Brethour",
+                  "count": 7
+                },
+                {
+                  "value": "Wabaseemoong",
+                  "count": 6
+                },
+                {
+                  "value": "Perry",
+                  "count": 6
+                },
+                {
+                  "value": "Lake of the Woods",
+                  "count": 6
+                },
+                {
+                  "value": "French River 13",
+                  "count": 6
+                },
+                {
+                  "value": "Dubreuilville",
+                  "count": 6
+                },
+                {
+                  "value": "Constance Lake 92",
+                  "count": 6
+                },
+                {
+                  "value": "Billings",
+                  "count": 6
+                },
+                {
+                  "value": "Saugeen 29",
+                  "count": 5
+                },
+                {
+                  "value": "Harley",
+                  "count": 5
+                },
+                {
+                  "value": "The North Shore",
+                  "count": 4
+                },
+                {
+                  "value": "Rankin Location 15D",
+                  "count": 4
+                },
+                {
+                  "value": "Plummer Additional",
+                  "count": 4
+                },
+                {
+                  "value": "McMurrich/Monteith",
+                  "count": 4
+                },
+                {
+                  "value": "Manitoulin, Unorganized, West Part",
+                  "count": 4
+                },
+                {
+                  "value": "M'Chigeeng 22",
+                  "count": 4
+                },
+                {
+                  "value": "Laird",
+                  "count": 4
+                },
+                {
+                  "value": "Johnson",
+                  "count": 4
+                },
+                {
+                  "value": "Dawson",
+                  "count": 4
+                },
+                {
+                  "value": "St. Joseph",
+                  "count": 3
+                },
+                {
+                  "value": "Poplar Hill",
+                  "count": 3
+                },
+                {
+                  "value": "O'Connor",
+                  "count": 3
+                },
+                {
+                  "value": "Macdonald, Meredith and Aberdeen Additional",
+                  "count": 3
+                },
+                {
+                  "value": "Kitchenuhmaykoosib Aaki 84",
+                  "count": 3
+                },
+                {
+                  "value": "Hornepayne",
+                  "count": 3
+                },
+                {
+                  "value": "Harris",
+                  "count": 3
+                },
+                {
+                  "value": "Gillies",
+                  "count": 3
+                },
+                {
+                  "value": "Charlton and Dack",
+                  "count": 3
+                },
+                {
+                  "value": "Baldwin",
+                  "count": 3
+                },
+                {
+                  "value": "Whitefish Bay 32A",
+                  "count": 2
+                },
+                {
+                  "value": "Sagamok",
+                  "count": 2
+                },
+                {
+                  "value": "Parry Island First Nation",
+                  "count": 2
+                },
+                {
+                  "value": "Neguaguon Lake 25D",
+                  "count": 2
+                },
+                {
+                  "value": "Larder Lake",
+                  "count": 2
+                },
+                {
+                  "value": "Joly",
+                  "count": 2
+                },
+                {
+                  "value": "Hudson",
+                  "count": 2
+                },
+                {
+                  "value": "Gauthier",
+                  "count": 2
+                },
+                {
+                  "value": "English River 21",
+                  "count": 2
+                },
+                {
+                  "value": "Bruce Mines",
+                  "count": 2
+                },
+                {
+                  "value": "Tarbutt and Tarbutt Additional",
+                  "count": 1
+                },
+                {
+                  "value": "Prince",
+                  "count": 1
+                },
+                {
+                  "value": "Parry Sound, Unorganized, North East Part",
+                  "count": 1
+                },
+                {
+                  "value": "Manitou Rapids 11",
+                  "count": 1
+                },
+                {
+                  "value": "Long Lake 58",
+                  "count": 1
+                },
+                {
+                  "value": "Latchford",
+                  "count": 1
+                },
+                {
+                  "value": "Garden River 14",
+                  "count": 1
+                },
+                {
+                  "value": "Couchiching 16A",
+                  "count": 1
+                },
+                {
+                  "value": "Conmee",
+                  "count": 1
+                },
+                {
+                  "value": "Cochrane, Unorganized, South West Part",
+                  "count": 1
+                },
+                {
+                  "value": "Chief's Point No. 28",
+                  "count": 1
+                },
+                {
+                  "value": "Alberton",
+                  "count": 1
+                }
+              ],
+              "prov_terr_value_counts": [
+                {
+                  "value": "ON",
+                  "count": 1695485
+                }
+              ],
+              "attribute_presence": {
+                "type": {
+                  "non_null": 1695485,
+                  "non_blank": 1695485,
+                  "note": "Counts retain publisher sentinel values; not validated completeness or occupancy."
+                },
+                "address": {
+                  "non_null": 1695485,
+                  "non_blank": 1695485,
+                  "note": "Counts retain publisher sentinel values; not validated completeness or occupancy."
+                },
+                "height": {
+                  "non_null": 1695485,
+                  "non_blank": 1695485,
+                  "note": "Counts retain publisher sentinel values; not validated completeness or occupancy."
+                },
+                "name": {
+                  "non_null": 1695485,
+                  "non_blank": 1695478,
+                  "note": "Counts retain publisher sentinel values; not validated completeness or occupancy."
+                },
+                "units": {
+                  "non_null": 1695485,
+                  "non_blank": 1695485,
+                  "note": "Counts retain publisher sentinel values; not validated completeness or occupancy."
+                },
+                "year_built": {
+                  "non_null": 1695485,
+                  "non_blank": 1695485,
+                  "note": "Counts retain publisher sentinel values; not validated completeness or occupancy."
+                }
+              }
+            }
+          ],
+          "sqlite_quick_check": "ok"
+        }
+      ],
+      "feature_count": 1695485
+    }
+  ],
+  "completed_at": "2026-11-25T18:02:56.888243+00:00",
+  "feature_count": 5695485
+}

@@ -1,9 +1,14 @@
 # Local Claude Code settings
 .claude/
 
-# Screening map: credentials and generated output (the built HTML embeds the CARTO key)
+# Screening map: credentials, large downloaded/prepared datasets, local caches, local output pointers, and generated output (built HTML embeds the CARTO key)
 map/assets/carto_basemaps.json
 map/outputs/
+map/data/screening/raw/
+map/data/screening/prepared/
+map/data/screening/config/current_siting_run.json
+map/data/clustering/current_screened_run.json
+map/.clustering_dependencies/
 
 # Secrets and environment
 .env

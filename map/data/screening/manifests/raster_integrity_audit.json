@@ -1,0 +1,419 @@
+{
+  "audit_utc": "2026-11-25T16:26:30+00:00",
+  "audit_scope": "Local read-only existence and integrity verification of every recorded raster asset, original archive, extraction, native COG window, derived slope and acquisition provenance. No network requests, new downloads or original-file changes.",
+  "source_manifest": "data/screening/manifests/rasters.json",
+  "source_manifest_sha256": "28ed724f8f530a18baa28217f5f8f8c3948c290c21aecf7d7287ea762465881c",
+  "raw_file_count": 24,
+  "raw_bytes": 594559599,
+  "payload_file_count": 12,
+  "payload_bytes": 594551478,
+  "provenance_sidecar_count": 12,
+  "provenance_sidecar_bytes": 8121,
+  "recorded_hash_checks": 26,
+  "unique_hash_verified_files": 12,
+  "missing_or_mismatched": [],
+  "unresolved_hash_references": [],
+  "unrecorded_payload_files": [],
+  "partial_files": [],
+  "archive_checks": [
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/aci_2025_on_v1-original.zip",
+      "sha256": "eadafb6e7a0cbfa4646a32ccce58d8815a2cf4befa36f79ca9e47329a55a3b02",
+      "entries": 2,
+      "crc_passed": true,
+      "bad_entry": null
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/nrcan-solar-ghi-1998-2022-original.zip",
+      "sha256": "b8ef59e89b56d5dfe39e7bbba5748f6386bda88173fadf266e74a4b065061e08",
+      "entries": 2,
+      "crc_passed": true,
+      "bad_entry": null
+    }
+  ],
+  "zip_member_extraction_checks": [
+    {
+      "archive": "data/screening/raw/2026-11-25/rasters/aci_2025_on_v1-original.zip",
+      "member": "aci_2025_on_confidence_v1.tif",
+      "extracted_file": "data/screening/raw/2026-11-25/rasters/aci_2025_on_confidence_v1-original.tif",
+      "member_sha256": "2ca04fb968e4f20089e87ef8393ba73e0b9a51019c3735c71f52d7b209e60d2a",
+      "unmodified_extraction_verified": true
+    },
+    {
+      "archive": "data/screening/raw/2026-11-25/rasters/aci_2025_on_v1-original.zip",
+      "member": "aci_2025_on_v1.tif",
+      "extracted_file": "data/screening/raw/2026-11-25/rasters/aci_2025_on_v1-original.tif",
+      "member_sha256": "edbb998142520b0c413a6f39ebfb54927c0ea9c1d70d70a8dab93b2cdc4132d5",
+      "unmodified_extraction_verified": true
+    },
+    {
+      "archive": "data/screening/raw/2026-11-25/rasters/nrcan-solar-ghi-1998-2022-original.zip",
+      "member": "NRCan_Canada_Daily-Average_Insolation_1998-2022_H+00_S+00.tif",
+      "extracted_file": "data/screening/raw/2026-11-25/rasters/nrcan-solar-ghi-1998-2022-original.tif",
+      "member_sha256": "71be9c95a3a85e1a7384c24a870342ba4d810f925ace803c169d0bde508284b8",
+      "unmodified_extraction_verified": true
+    }
+  ],
+  "files": [
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/aafc-crop-classifications.csv",
+      "bytes": 3440,
+      "sha256": "0f84b45ddf5a5088e73e7262bcaa23bf08213c9e30db8a6cc371eaefbfad14a6",
+      "role": "source_or_derived_payload"
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/aafc-crop-classifications.csv.download.json",
+      "bytes": 738,
+      "sha256": "2dc1572800319c844c128db4cd006e9ea25b99166dcc12174f1097f532de25e9",
+      "role": "provenance_sidecar"
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/aafc2025-download-directory.html",
+      "bytes": 3182,
+      "sha256": "716a90c3637e627cd0ee3eed5376135756e84ef895f7f08788c26b4c19dad7f6",
+      "role": "source_or_derived_payload"
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/aafc2025-download-directory.html.download.json",
+      "bytes": 569,
+      "sha256": "e341e910c1ef81b8cfa830f448d18e29f06de671652e7df6761e013dbdbff782",
+      "role": "provenance_sidecar"
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/aafc2025-imageserver-metadata.json",
+      "bytes": 8567,
+      "sha256": "6692003ab37326d9e1facd0868ce5cc1c144c793dfa970425cfcfceacb197fff",
+      "role": "source_or_derived_payload"
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/aafc2025-imageserver-metadata.json.download.json",
+      "bytes": 605,
+      "sha256": "7bb5d3729168bf8d34d7c849f125118bc961d4c44d65caa6228bf825f9fcdcb4",
+      "role": "provenance_sidecar"
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/aci_2025_on_confidence_v1-original.extract.json",
+      "bytes": 495,
+      "sha256": "ecc33204b4a973ef1d753126df58eaf89b5624ab27394d567e9f1272d3425267",
+      "role": "provenance_sidecar"
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/aci_2025_on_confidence_v1-original.tif",
+      "bytes": 74031349,
+      "sha256": "2ca04fb968e4f20089e87ef8393ba73e0b9a51019c3735c71f52d7b209e60d2a",
+      "role": "source_or_derived_payload"
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/aci_2025_on_v1-original.extract.json",
+      "bytes": 474,
+      "sha256": "aaaef88a7e1a28efd72cb5fbb0f296f0c3b9695fef85f7aa4d6f25b8f478a80a",
+      "role": "provenance_sidecar"
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/aci_2025_on_v1-original.tif",
+      "bytes": 131778272,
+      "sha256": "edbb998142520b0c413a6f39ebfb54927c0ea9c1d70d70a8dab93b2cdc4132d5",
+      "role": "source_or_derived_payload"
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/aci_2025_on_v1-original.zip",
+      "bytes": 195724345,
+      "sha256": "eadafb6e7a0cbfa4646a32ccce58d8815a2cf4befa36f79ca9e47329a55a3b02",
+      "role": "source_or_derived_payload"
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/aci_2025_on_v1-original.zip.download.json",
+      "bytes": 642,
+      "sha256": "d7409afe54936c78199a17d66a7ee65458af704951bca65103aec100b55e6ebe",
+      "role": "provenance_sidecar"
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/gwa4-wind-100m-ontario-native.extract.json",
+      "bytes": 1042,
+      "sha256": "d6dd465cef4a15b1d8e0c8dc470e04e8d30cb2f57c7ca041c5f5440e483e08e1",
+      "role": "provenance_sidecar"
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/gwa4-wind-100m-ontario-native.tif",
+      "bytes": 94730619,
+      "sha256": "2633199853b466625131ca209fe9ccd8c010d7b0169927c68f53b7672d95197d",
+      "role": "source_or_derived_payload"
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/mrdem-stac-item.json",
+      "bytes": 9845,
+      "sha256": "4492fba0d0588da9165de59d9ddfc76db6147c9451d251fd3469fd023e33b9a0",
+      "role": "source_or_derived_payload"
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/mrdem-stac-item.json.download.json",
+      "bytes": 515,
+      "sha256": "d33644f9048929664da38bab35ec5886db3ff0d69f8ea8e675ae7bdfca6e4a6f",
+      "role": "provenance_sidecar"
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/mrdem30-dtm-pilot-native.extract.json",
+      "bytes": 1080,
+      "sha256": "3a54cf52c5a12e154dd62c4e7bf6d85fe506a951c2147e01be5760bd96588e81",
+      "role": "provenance_sidecar"
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/mrdem30-dtm-pilot-native.tif",
+      "bytes": 20647872,
+      "sha256": "6d4db7e7e79dcc22243828c6207efeb9274b13b577de2111573579512ca3d2d8",
+      "role": "source_or_derived_payload"
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/mrdem30-slope-pilot-derived.derive.json",
+      "bytes": 631,
+      "sha256": "9df3e21b902b7dbc46fb8423f6a48b40dbf7b4de0e691136e7a214e2ed696324",
+      "role": "provenance_sidecar"
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/mrdem30-slope-pilot-derived.tif",
+      "bytes": 29512068,
+      "sha256": "e6e8dbe46e34c067cd1cbd3707948f71f8084eec7c53f064036498cbade6f87b",
+      "role": "source_or_derived_payload"
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/nrcan-solar-ghi-1998-2022-original.extract.json",
+      "bytes": 538,
+      "sha256": "1ffa2ced91f83a34bad3707d3ab0cf62d04195a024cadffa68a00520e29e7bb6",
+      "role": "provenance_sidecar"
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/nrcan-solar-ghi-1998-2022-original.tif",
+      "bytes": 24791077,
+      "sha256": "71be9c95a3a85e1a7384c24a870342ba4d810f925ace803c169d0bde508284b8",
+      "role": "source_or_derived_payload"
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/nrcan-solar-ghi-1998-2022-original.zip",
+      "bytes": 23310842,
+      "sha256": "b8ef59e89b56d5dfe39e7bbba5748f6386bda88173fadf266e74a4b065061e08",
+      "role": "source_or_derived_payload"
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/nrcan-solar-ghi-1998-2022-original.zip.download.json",
+      "bytes": 792,
+      "sha256": "814b6b2ecbce74c8f27d259a30408e515edfa54a7ac9b609f249905ddb4220d6",
+      "role": "provenance_sidecar"
+    }
+  ],
+  "hash_checks": [
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/gwa4-wind-100m-ontario-native.tif",
+      "record": "data/screening/manifests/rasters.json",
+      "field": "/layers/wind/sha256",
+      "expected_sha256": "2633199853b466625131ca209fe9ccd8c010d7b0169927c68f53b7672d95197d",
+      "actual_sha256": "2633199853b466625131ca209fe9ccd8c010d7b0169927c68f53b7672d95197d",
+      "passed": true
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/nrcan-solar-ghi-1998-2022-original.tif",
+      "record": "data/screening/manifests/rasters.json",
+      "field": "/layers/solar/sha256",
+      "expected_sha256": "71be9c95a3a85e1a7384c24a870342ba4d810f925ace803c169d0bde508284b8",
+      "actual_sha256": "71be9c95a3a85e1a7384c24a870342ba4d810f925ace803c169d0bde508284b8",
+      "passed": true
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/nrcan-solar-ghi-1998-2022-original.zip",
+      "record": "data/screening/manifests/rasters.json",
+      "field": "/layers/solar/archive/sha256",
+      "expected_sha256": "b8ef59e89b56d5dfe39e7bbba5748f6386bda88173fadf266e74a4b065061e08",
+      "actual_sha256": "b8ef59e89b56d5dfe39e7bbba5748f6386bda88173fadf266e74a4b065061e08",
+      "passed": true
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/aci_2025_on_v1-original.tif",
+      "record": "data/screening/manifests/rasters.json",
+      "field": "/layers/crop_cover/sha256",
+      "expected_sha256": "edbb998142520b0c413a6f39ebfb54927c0ea9c1d70d70a8dab93b2cdc4132d5",
+      "actual_sha256": "edbb998142520b0c413a6f39ebfb54927c0ea9c1d70d70a8dab93b2cdc4132d5",
+      "passed": true
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/aci_2025_on_v1-original.zip",
+      "record": "data/screening/manifests/rasters.json",
+      "field": "/layers/crop_cover/archive/sha256",
+      "expected_sha256": "eadafb6e7a0cbfa4646a32ccce58d8815a2cf4befa36f79ca9e47329a55a3b02",
+      "actual_sha256": "eadafb6e7a0cbfa4646a32ccce58d8815a2cf4befa36f79ca9e47329a55a3b02",
+      "passed": true
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/aafc-crop-classifications.csv",
+      "record": "data/screening/manifests/rasters.json",
+      "field": "/layers/crop_cover/class_lookup/sha256",
+      "expected_sha256": "0f84b45ddf5a5088e73e7262bcaa23bf08213c9e30db8a6cc371eaefbfad14a6",
+      "actual_sha256": "0f84b45ddf5a5088e73e7262bcaa23bf08213c9e30db8a6cc371eaefbfad14a6",
+      "passed": true
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/aci_2025_on_confidence_v1-original.tif",
+      "record": "data/screening/manifests/rasters.json",
+      "field": "/layers/crop_cover/confidence_raster/sha256",
+      "expected_sha256": "2ca04fb968e4f20089e87ef8393ba73e0b9a51019c3735c71f52d7b209e60d2a",
+      "actual_sha256": "2ca04fb968e4f20089e87ef8393ba73e0b9a51019c3735c71f52d7b209e60d2a",
+      "passed": true
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/mrdem30-slope-pilot-derived.tif",
+      "record": "data/screening/manifests/rasters.json",
+      "field": "/layers/slope/sha256",
+      "expected_sha256": "e6e8dbe46e34c067cd1cbd3707948f71f8084eec7c53f064036498cbade6f87b",
+      "actual_sha256": "e6e8dbe46e34c067cd1cbd3707948f71f8084eec7c53f064036498cbade6f87b",
+      "passed": true
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/mrdem30-dtm-pilot-native.tif",
+      "record": "data/screening/manifests/rasters.json",
+      "field": "/layers/slope/native_dem/sha256",
+      "expected_sha256": "6d4db7e7e79dcc22243828c6207efeb9274b13b577de2111573579512ca3d2d8",
+      "actual_sha256": "6d4db7e7e79dcc22243828c6207efeb9274b13b577de2111573579512ca3d2d8",
+      "passed": true
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/mrdem-stac-item.json",
+      "record": "data/screening/manifests/rasters.json",
+      "field": "/layers/slope/stac_metadata/sha256",
+      "expected_sha256": "4492fba0d0588da9165de59d9ddfc76db6147c9451d251fd3469fd023e33b9a0",
+      "actual_sha256": "4492fba0d0588da9165de59d9ddfc76db6147c9451d251fd3469fd023e33b9a0",
+      "passed": true
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/aafc-crop-classifications.csv",
+      "record": "data/screening/raw/2026-11-25/rasters/aafc-crop-classifications.csv.download.json",
+      "field": "/sha256",
+      "expected_sha256": "0f84b45ddf5a5088e73e7262bcaa23bf08213c9e30db8a6cc371eaefbfad14a6",
+      "actual_sha256": "0f84b45ddf5a5088e73e7262bcaa23bf08213c9e30db8a6cc371eaefbfad14a6",
+      "passed": true
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/aafc2025-download-directory.html",
+      "record": "data/screening/raw/2026-11-25/rasters/aafc2025-download-directory.html.download.json",
+      "field": "/sha256",
+      "expected_sha256": "716a90c3637e627cd0ee3eed5376135756e84ef895f7f08788c26b4c19dad7f6",
+      "actual_sha256": "716a90c3637e627cd0ee3eed5376135756e84ef895f7f08788c26b4c19dad7f6",
+      "passed": true
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/aafc2025-imageserver-metadata.json",
+      "record": "data/screening/raw/2026-11-25/rasters/aafc2025-imageserver-metadata.json.download.json",
+      "field": "/sha256",
+      "expected_sha256": "6692003ab37326d9e1facd0868ce5cc1c144c793dfa970425cfcfceacb197fff",
+      "actual_sha256": "6692003ab37326d9e1facd0868ce5cc1c144c793dfa970425cfcfceacb197fff",
+      "passed": true
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/aci_2025_on_confidence_v1-original.tif",
+      "record": "data/screening/raw/2026-11-25/rasters/aci_2025_on_confidence_v1-original.extract.json",
+      "field": "/sha256",
+      "expected_sha256": "2ca04fb968e4f20089e87ef8393ba73e0b9a51019c3735c71f52d7b209e60d2a",
+      "actual_sha256": "2ca04fb968e4f20089e87ef8393ba73e0b9a51019c3735c71f52d7b209e60d2a",
+      "passed": true
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/aci_2025_on_v1-original.zip",
+      "record": "data/screening/raw/2026-11-25/rasters/aci_2025_on_confidence_v1-original.extract.json",
+      "field": "/archive_sha256",
+      "expected_sha256": "eadafb6e7a0cbfa4646a32ccce58d8815a2cf4befa36f79ca9e47329a55a3b02",
+      "actual_sha256": "eadafb6e7a0cbfa4646a32ccce58d8815a2cf4befa36f79ca9e47329a55a3b02",
+      "passed": true
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/aci_2025_on_v1-original.tif",
+      "record": "data/screening/raw/2026-11-25/rasters/aci_2025_on_v1-original.extract.json",
+      "field": "/sha256",
+      "expected_sha256": "edbb998142520b0c413a6f39ebfb54927c0ea9c1d70d70a8dab93b2cdc4132d5",
+      "actual_sha256": "edbb998142520b0c413a6f39ebfb54927c0ea9c1d70d70a8dab93b2cdc4132d5",
+      "passed": true
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/aci_2025_on_v1-original.zip",
+      "record": "data/screening/raw/2026-11-25/rasters/aci_2025_on_v1-original.extract.json",
+      "field": "/archive_sha256",
+      "expected_sha256": "eadafb6e7a0cbfa4646a32ccce58d8815a2cf4befa36f79ca9e47329a55a3b02",
+      "actual_sha256": "eadafb6e7a0cbfa4646a32ccce58d8815a2cf4befa36f79ca9e47329a55a3b02",
+      "passed": true
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/aci_2025_on_v1-original.zip",
+      "record": "data/screening/raw/2026-11-25/rasters/aci_2025_on_v1-original.zip.download.json",
+      "field": "/sha256",
+      "expected_sha256": "eadafb6e7a0cbfa4646a32ccce58d8815a2cf4befa36f79ca9e47329a55a3b02",
+      "actual_sha256": "eadafb6e7a0cbfa4646a32ccce58d8815a2cf4befa36f79ca9e47329a55a3b02",
+      "passed": true
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/gwa4-wind-100m-ontario-native.tif",
+      "record": "data/screening/raw/2026-11-25/rasters/gwa4-wind-100m-ontario-native.extract.json",
+      "field": "/sha256",
+      "expected_sha256": "2633199853b466625131ca209fe9ccd8c010d7b0169927c68f53b7672d95197d",
+      "actual_sha256": "2633199853b466625131ca209fe9ccd8c010d7b0169927c68f53b7672d95197d",
+      "passed": true
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/mrdem-stac-item.json",
+      "record": "data/screening/raw/2026-11-25/rasters/mrdem-stac-item.json.download.json",
+      "field": "/sha256",
+      "expected_sha256": "4492fba0d0588da9165de59d9ddfc76db6147c9451d251fd3469fd023e33b9a0",
+      "actual_sha256": "4492fba0d0588da9165de59d9ddfc76db6147c9451d251fd3469fd023e33b9a0",
+      "passed": true
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/mrdem30-dtm-pilot-native.tif",
+      "record": "data/screening/raw/2026-11-25/rasters/mrdem30-dtm-pilot-native.extract.json",
+      "field": "/sha256",
+      "expected_sha256": "6d4db7e7e79dcc22243828c6207efeb9274b13b577de2111573579512ca3d2d8",
+      "actual_sha256": "6d4db7e7e79dcc22243828c6207efeb9274b13b577de2111573579512ca3d2d8",
+      "passed": true
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/mrdem30-slope-pilot-derived.tif",
+      "record": "data/screening/raw/2026-11-25/rasters/mrdem30-slope-pilot-derived.derive.json",
+      "field": "/sha256",
+      "expected_sha256": "e6e8dbe46e34c067cd1cbd3707948f71f8084eec7c53f064036498cbade6f87b",
+      "actual_sha256": "e6e8dbe46e34c067cd1cbd3707948f71f8084eec7c53f064036498cbade6f87b",
+      "passed": true
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/mrdem30-dtm-pilot-native.tif",
+      "record": "data/screening/raw/2026-11-25/rasters/mrdem30-slope-pilot-derived.derive.json",
+      "field": "/dem_sha256",
+      "expected_sha256": "6d4db7e7e79dcc22243828c6207efeb9274b13b577de2111573579512ca3d2d8",
+      "actual_sha256": "6d4db7e7e79dcc22243828c6207efeb9274b13b577de2111573579512ca3d2d8",
+      "passed": true
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/nrcan-solar-ghi-1998-2022-original.tif",
+      "record": "data/screening/raw/2026-11-25/rasters/nrcan-solar-ghi-1998-2022-original.extract.json",
+      "field": "/sha256",
+      "expected_sha256": "71be9c95a3a85e1a7384c24a870342ba4d810f925ace803c169d0bde508284b8",
+      "actual_sha256": "71be9c95a3a85e1a7384c24a870342ba4d810f925ace803c169d0bde508284b8",
+      "passed": true
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/nrcan-solar-ghi-1998-2022-original.zip",
+      "record": "data/screening/raw/2026-11-25/rasters/nrcan-solar-ghi-1998-2022-original.extract.json",
+      "field": "/archive_sha256",
+      "expected_sha256": "b8ef59e89b56d5dfe39e7bbba5748f6386bda88173fadf266e74a4b065061e08",
+      "actual_sha256": "b8ef59e89b56d5dfe39e7bbba5748f6386bda88173fadf266e74a4b065061e08",
+      "passed": true
+    },
+    {
+      "file": "data/screening/raw/2026-11-25/rasters/nrcan-solar-ghi-1998-2022-original.zip",
+      "record": "data/screening/raw/2026-11-25/rasters/nrcan-solar-ghi-1998-2022-original.zip.download.json",
+      "field": "/sha256",
+      "expected_sha256": "b8ef59e89b56d5dfe39e7bbba5748f6386bda88173fadf266e74a4b065061e08",
+      "actual_sha256": "b8ef59e89b56d5dfe39e7bbba5748f6386bda88173fadf266e74a4b065061e08",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Hashes establish integrity against saved acquisition records, not a new publisher comparison.",
+    "COG source windows are documented local native-grid extracts, not complete original remote COG files.",
+    "Derived slope is identified separately and linked by hash to its retained native DEM input."
+  ],
+  "passed": true
+}

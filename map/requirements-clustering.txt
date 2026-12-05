@@ -1,0 +1,10 @@
+# Install into a chosen analysis environment. Geographic inputs are already local.
+-r requirements-screening.txt
+pandas>=2.0
+scipy==1.16.3
+scikit-learn==1.7.2
+joblib==1.5.2
+threadpoolctl==3.6.0
+
+# The Excel snapshot is authored separately with the Codex artifact runtime;
+# CSV tables, model outputs, verification and Folium report rebuild with Python.

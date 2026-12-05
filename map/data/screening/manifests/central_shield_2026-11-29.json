@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "study": "Central Shield (Parry Sound - Pembroke - North Bay - Orillia)",
+  "public_sources_only": true,
+  "crs": "EPSG:26917",
+  "grid_bounds_26917": [
+    575000.0,
+    4940000.0,
+    805000.0,
+    5135000.0
+  ],
+  "halo_bbox_wgs84": [
+    -80.2,
+    44.5,
+    -76.95,
+    46.42
+  ],
+  "local_preparations": {
+    "boundary": {
+      "path": "data/screening/prepared/central_shield/central_shield_boundary.gpkg",
+      "bytes": 10993664,
+      "sha256": "3358184b90d1adcd499b9b1077fd7ff2ac1886c9c6b104af2d251332016bddcb",
+      "municipality_count": 80,
+      "polygon_count": 99,
+      "organized_area_km2": 32566.46,
+      "unorganized_or_park_area_km2": 9462.64,
+      "land_area_km2": 42029.1,
+      "bounds_26917": [
+        575000.0,
+        4940000.0,
+        805000.0,
+        5135000.0
+      ],
+      "crs": "EPSG:26917"
+    },
+    "ggh_agricultural_land_base": {
+      "path": "data/screening/prepared/central_shield/ggh_agricultural_land_base_cs.gpkg",
+      "bytes": 5767168,
+      "sha256": "59aa0dfb245036f906653592d8f102db348f1060950dfb43d4e0369dc64c9d99",
+      "feature_count": 391,
+      "source_feature_count": 2776,
+      "identification_counts": {
+        "Prime Agricultural Area": 203,
+        "Candidate Area": 188
+      }
+    },
+    "orn_major_highways": {
+      "path": "data/screening/prepared/central_shield/orn_major_highways_cs.gpkg",
+      "bytes": 843776,
+      "sha256": "d79526a05134d5f293ecaa21a4417f1e11bbea6b3d6655883f060966f826429e",
+      "feature_count": 2248,
+      "partial_events_cut": 2,
+      "length_km": 2057.87
+    },
+    "canvec_stations": {
+      "path": "data/screening/prepared/central_shield/canvec_stations_cs.gpkg",
+      "bytes": 110592,
+      "sha256": "1398a1f92098b044cca265a995319fbedd656013a2dea667c1a17eaa9ba5e698",
+      "feature_count": 45,
+      "area_km2": 0.2597
+    }
+  },
+  "external_acquisitions": {
+    "ontario_osm_pbf": {
+      "source_url": "https://download.geofabrik.de/north-america/canada/ontario-latest.osm.pbf",
+      "license": "Open Database Licence (ODbL) 1.0",
+      "retrieved_utc": "2026-11-29T23:09:04+00:00",
+      "path": "data/screening/raw/2026-11-29/osm/ontario-latest.osm.pbf",
+      "bytes": 1016513032,
+      "sha256": "b636630b705e448590e97d4d86b05750fb08ef9728a748f0f7ce4ee871c90031",
+      "http_status": 200,
+      "etag": "\"3c96c208-661669b3c04f4\"",
+      "last_modified": "Sun, 29 Nov 2026 09:06:19 GMT"
+    },
+    "osm_central_shield": {
+      "path": "data/screening/prepared/central_shield/osm_central_shield.gpkg",
+      "pbf_source": "data/screening/raw/2026-11-29/osm/ontario-latest.osm.pbf",
+      "pbf_sha256": "b636630b705e448590e97d4d86b05750fb08ef9728a748f0f7ce4ee871c90031",
+      "gpkg_bytes": 234811392,
+      "gpkg_sha256": "055f20ef486d831c357eabf604ee81254b767da9d924423f1777c2b93e95883e",
+      "elapsed_s": 60.1,
+      "scanned_pbf_features": 12236774,
+      "cs_bbox_hits": 570575,
+      "layer_counts": {
+        "occupied_landuse": 9558,
+        "buildings": 112155,
+        "aeroway_polygons": 118,
+        "water_polygons": 45315,
+        "wetland_polygons": 28432,
+        "wood_polygons": 14708,
+        "power_polygons": 38,
+        "major_highways_rail": 3700,
+        "local_roads": 51087,
+        "aeroway_lines": 124,
+        "power_lines": 234,
+        "waterways": 69978,
+        "wind_turbines_points": 0,
+        "substation_points": 23,
+        "helipad_points": 0
+      },
+      "huntsville_completeness_check": {
+        "hv_box_pbf_buildings": 5190,
+        "hv_box_overpass_buildings": 5190,
+        "hv_buildings_ratio": 1.0,
+        "hv_box_pbf_occupied_landuse": 345,
+        "hv_box_overpass_occupied_landuse": 345,
+        "hv_occupied_ratio": 1.0,
+        "hv_box_pbf_local_roads": 1216,
+        "hv_box_overpass_local_roads": 1216,
+        "hv_local_roads_ratio": 1.0
+      },
+      "extracted_utc": "2026-11-30T00:32:20+00:00"
+    },
+    "natural_heritage": {
+      "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open06/MapServer/22",
+      "license": "Open Government Licence – Ontario",
+      "path": "data/screening/raw/2026-11-29/central_shield/natural_heritage_central_shield.gpkg",
+      "gpkg_sha256": "a64b20b0c51edc3ceaf30228599e13548643bafbb59e7b471bf17e34d20502dc",
+      "gpkg_bytes": 14860288,
+      "source_object_ids": 5,
+      "feature_count": 3,
+      "retrieved_utc": "2026-11-30T00:35:06+00:00"
+    },
+    "soil_cli": {
+      "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis4/rest/services/AIA/AIA_Map/MapServer/29",
+      "license": "Open Government Licence – Ontario",
+      "path": "data/screening/raw/2026-11-29/central_shield/soil_cli_central_shield.gpkg",
+      "gpkg_sha256": "74d2aba677029e81e0e43f5dea40a301d699cbeb44ce65d515b9f47758ae63c6",
+      "gpkg_bytes": 68001792,
+      "source_object_ids": 12721,
+      "feature_count": 12721,
+      "out_fields": "OBJECTID,CLI1,CLI2,CLI3,PERCENT1,PERCENT2,PERCENT3",
+      "retrieved_utc": "2026-11-30T00:37:49+00:00"
+    },
+    "mrdem_slope": {
+      "source_url": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/mrdem-30/mrdem-30-dtm.tif",
+      "license": "Open Government Licence – Canada; includes modified Copernicus DEM data",
+      "dtm_path": "data/screening/raw/2026-11-29/central_shield/mrdem30-dtm-central-shield.tif",
+      "dtm_sha256": "c7235f2187c3993c38ac1033adb6697caad804959219f04c0b3300b6219ba5cd",
+      "dtm_bytes": 215515610,
+      "slope_path": "data/screening/raw/2026-11-29/central_shield/mrdem30-slope-central-shield.tif",
+      "slope_sha256": "bb24a0868ba53be04f5b3bc3dedf65f180b6d97f22653ea4314cf912a45d9587",
+      "slope_bytes": 302783963,
+      "retrieved_utc": "2026-11-30T00:38:42+00:00"
+    }
+  },
+  "updated_utc": "2026-11-30T00:38:42+00:00",
+  "map_protection": {
+    "unchanged": true,
+    "file_count": 125,
+    "baseline": "data/screening/manifests/active_map_baseline.json",
+    "html_sha256": "2f012ab1e45f9d5213754d610a035c1f5ae8a61770701c62a1b3f6f1fe7cd3ce"
+  }
+}

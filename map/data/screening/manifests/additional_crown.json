@@ -1,0 +1,1529 @@
+{
+  "schema_version": 1,
+  "status": "ok",
+  "started_utc": "2026-11-25T18:15:39+00:00",
+  "completed_utc": "2026-11-25T18:15:45+00:00",
+  "publisher": "Ontario Ministry of Natural Resources",
+  "source_url": "https://www.ontario.ca/page/crown-land-use-policy-atlas",
+  "license": "Open Government Licence - Ontario",
+  "license_url": "https://www.ontario.ca/page/open-government-licence-ontario",
+  "layers": {
+    "clupa_primary": {
+      "status": "ok",
+      "title": "CLUPA Provincial policy areas",
+      "geojson": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/clupa_primary.geojson",
+      "sha256": "7fba4baca587197fb396a2198e05059cab7d6b80163fbc8e7ea9c18e603bd434",
+      "bytes": 423024701,
+      "feature_count": 1261,
+      "source_url": "https://www.ontario.ca/page/crown-land-use-policy-atlas",
+      "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open06/MapServer/5",
+      "publisher": "Ontario Ministry of Natural Resources",
+      "license": "Open Government Licence - Ontario",
+      "license_url": "https://www.ontario.ca/page/open-government-licence-ontario",
+      "retrieved_utc": "2026-11-25T18:07:40+00:00",
+      "scope": "Complete publisher Ontario source layer",
+      "query_bbox": null,
+      "coverage": {
+        "province_wide_query_complete": true,
+        "survey_completeness": "not_established_by_download"
+      },
+      "pages": [
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205103-205127-25.geojson",
+          "sha256": "8039e768859febbde12a34f958d97a3de034ef0a0e2a9e10c6aec6d12fa3064d",
+          "bytes": 19522645,
+          "features": 25,
+          "first_id": 205103,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 3
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205128-205152-25.geojson",
+          "sha256": "e223041ef0f1cceaf6c7badec5a5a492edfd447e897bc68da99f3bd9c7661fbc",
+          "bytes": 9976448,
+          "features": 25,
+          "first_id": 205128,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 2
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205153-205177-25.geojson",
+          "sha256": "7739ed2b5f3b8b597fd8e95d771fab165a507b4b8e3c6fa9f11daa0ea8d9738d",
+          "bytes": 5688015,
+          "features": 25,
+          "first_id": 205153,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 0
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205178-205202-25.geojson",
+          "sha256": "51bf15f5e5212aa7b3a7dfd4a53723733b5ba0cd7df63f4a96c9d9b49f9d9b6f",
+          "bytes": 7145102,
+          "features": 25,
+          "first_id": 205178,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 0
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205203-205302-100.geojson",
+          "sha256": "f803adcc0ec44c8168024338bab1a8892a369c081ee48e3a7a6235223175bd73",
+          "bytes": 20983252,
+          "features": 100,
+          "first_id": 205203,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 2
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205303-205402-100.geojson",
+          "sha256": "35b8c16a811655194c7a890a0c53eade03925079dc2f540043e4ece8297ae756",
+          "bytes": 25132494,
+          "features": 100,
+          "first_id": 205303,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 5
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205403-205502-100.geojson",
+          "sha256": "a22239ba64519e3b7a04dbd58eaf845a39b56f72537f5a141771155211b76183",
+          "bytes": 27176311,
+          "features": 100,
+          "first_id": 205403,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 3
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205503-205527-25.geojson",
+          "sha256": "e9cee24000af51b3d3a823bb0cb3d5b91d3a4ddd80122a3953fbdb08a623bac9",
+          "bytes": 17940449,
+          "features": 25,
+          "first_id": 205503,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 1
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205528-205552-25.geojson",
+          "sha256": "06227f50d140c7ee504040069147e9a250eab17a748a7db5ad047d97616a2cd4",
+          "bytes": 5732535,
+          "features": 25,
+          "first_id": 205528,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 2
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205553-205577-25.geojson",
+          "sha256": "c8eb35a4b9a67530fcde695f95fa27bdce2d0bb0c4f4ef2062993fbc4db4323b",
+          "bytes": 2647955,
+          "features": 25,
+          "first_id": 205553,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 1
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205578-205602-25.geojson",
+          "sha256": "91203bed734d1db271c2d4c7f1d6c02528431d49c0f0987a9ab777ae3ae6d82c",
+          "bytes": 34496175,
+          "features": 25,
+          "first_id": 205578,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 2
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205603-205702-100.geojson",
+          "sha256": "97217c3e2c490695b05c55802a14eac2cdb722c9973c5eabb5f0f63784fe473e",
+          "bytes": 31402631,
+          "features": 100,
+          "first_id": 205603,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 2
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205703-205727-25.geojson",
+          "sha256": "edf260627bc81c80f15710fcf467aa4be35c253acb5d41bd056fb1f866a47db6",
+          "bytes": 9847593,
+          "features": 25,
+          "first_id": 205703,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 2
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205728-205752-25.geojson",
+          "sha256": "3b5beca0e3e2d5291cdb012c6b399b36eea6103a43d515d5c735425876388cbe",
+          "bytes": 11404915,
+          "features": 25,
+          "first_id": 205728,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 0
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205753-205777-25.geojson",
+          "sha256": "2721b6432c3db19b48512c751934b313bb0b0b8068ed79a008924db3b616a86e",
+          "bytes": 10141598,
+          "features": 25,
+          "first_id": 205753,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 1
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205778-205802-25.geojson",
+          "sha256": "20ab05bdb90ccf5720604465e3511805ea590ed738be513d5cca8dae378b94f1",
+          "bytes": 11523263,
+          "features": 25,
+          "first_id": 205778,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 1
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205803-205902-100.geojson",
+          "sha256": "ddf697cf75fb4fcaf3018735992bbb0d86f74d17ef73ef89956e036f8ee8cae9",
+          "bytes": 27936246,
+          "features": 100,
+          "first_id": 205803,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 2
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205903-205927-25.geojson",
+          "sha256": "0d61405df1ee9d8ea3607e0cd6206fadbfdfc3899024005b23324aa817073d42",
+          "bytes": 8893016,
+          "features": 25,
+          "first_id": 205903,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 2
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205928-205952-25.geojson",
+          "sha256": "0de5d5126b6e0044b8c4b40ae0b5bfd9854dde68ccf83cae666ce1383ae68c37",
+          "bytes": 13703744,
+          "features": 25,
+          "first_id": 205928,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 0
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205953-205977-25.geojson",
+          "sha256": "cdf2ac35c8dbcd4b0d92f9aaf5970f48dcb7d815210dad83b0cc2c906a2e6193",
+          "bytes": 7936889,
+          "features": 25,
+          "first_id": 205953,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 0
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205978-206002-25.geojson",
+          "sha256": "625e4d5f851b8fa4349543455e2bf2e195ae110b1e3cd50f66bcf4940ac29599",
+          "bytes": 16330765,
+          "features": 25,
+          "first_id": 205978,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 0
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/206003-206102-100.geojson",
+          "sha256": "7d4c8ce098abe8cdd4fbc662d046345e5ae0cac5632ebce20aab335445c59277",
+          "bytes": 29823266,
+          "features": 100,
+          "first_id": 206003,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 4
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/206103-206202-100.geojson",
+          "sha256": "0cd71d7055ed5b29ad21ea92331b0cf117dd53093c0a5db628ec7a0794733f74",
+          "bytes": 37839145,
+          "features": 100,
+          "first_id": 206103,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 5
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/206203-206302-100.geojson",
+          "sha256": "518dee816e3852878925cbe02d1a797ce84ae963a7a719b77d630e159c571338",
+          "bytes": 31809670,
+          "features": 100,
+          "first_id": 206203,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 2
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/206303-206363-61.geojson",
+          "sha256": "22ab669c49f0973ebb39b5e61a1fa0eea6f6218582a8890d9b93d8588bcac79d",
+          "bytes": 16642265,
+          "features": 61,
+          "first_id": 206303,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 0
+        }
+      ],
+      "metadata": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/metadata.json",
+      "geometry_processing": "Full source attributes and vertices, publisher reprojection to EPSG:4326; no simplification, clipping, repair or rounding",
+      "limitations": [
+        "Atlas policy polygons are illustrative planning boundaries, not cadastral proof of Crown ownership. Private, federal and Indigenous lands may occur within policy areas.",
+        "Yes means the activity may be considered subject to guidelines, applicable legislation, licences, tenure, consultation and site-specific approvals; it is never project approval.",
+        "No is a recorded commercial-power policy direction for the applicable Crown policy area, not an independently verified present-day legal opinion on every property within a polygon.",
+        "No row, missing report, conflicting rows, and absent geometry remain unknown; omission never means permitted.",
+        "Park reports commonly defer to separate approved management plans. Modifying policies and spatial overlays may add or change primary policy direction.",
+        "The table has a general commercial-power activity rather than separate wind and solar permissions. Hydro-only guidelines or technology-specific restrictions require review.",
+        "Public policy records warn that later legislation and management plans may supersede table content. Retrieval date does not replace policy update dates.",
+        "Complete source retrieval does not establish full Ontario legal/policy coverage, Far North plan coverage, ownership or survey completeness."
+      ],
+      "null_geometry_count": 0,
+      "empty_geometry_count": 0,
+      "invalid_geometry_count": 42
+    },
+    "clupa_overlay": {
+      "status": "ok",
+      "title": "CLUPA modifying policy overlays",
+      "geojson": "data/screening/raw/2026-11-25/additional_crown/clupa_overlay/clupa_overlay.geojson",
+      "sha256": "494e9fed581a52f70bf8badf10fd00e121232926603b164a625a6ff4fec6bf86",
+      "bytes": 23419252,
+      "feature_count": 36,
+      "source_url": "https://www.ontario.ca/page/crown-land-use-policy-atlas",
+      "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open06/MapServer/4",
+      "publisher": "Ontario Ministry of Natural Resources",
+      "license": "Open Government Licence - Ontario",
+      "license_url": "https://www.ontario.ca/page/open-government-licence-ontario",
+      "retrieved_utc": "2026-11-25T18:13:49+00:00",
+      "scope": "Complete publisher Ontario source layer",
+      "query_bbox": null,
+      "coverage": {
+        "province_wide_query_complete": true,
+        "survey_completeness": "not_established_by_download"
+      },
+      "pages": [
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_overlay/pages/789-1173-25.geojson",
+          "sha256": "83253d26af7aa5e5e56ffbc8c4bea3973c338a975f649bd58450c7c52dd26ee7",
+          "bytes": 21508710,
+          "features": 25,
+          "first_id": 789,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 4
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_overlay/pages/1189-1349-11.geojson",
+          "sha256": "9cc0270dc60093aada2f951626d823e8e0bcda738176d71a97e2eea06ac589f6",
+          "bytes": 4278584,
+          "features": 11,
+          "first_id": 1189,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 0
+        }
+      ],
+      "metadata": "data/screening/raw/2026-11-25/additional_crown/clupa_overlay/metadata.json",
+      "geometry_processing": "Full source attributes and vertices, publisher reprojection to EPSG:4326; no simplification, clipping, repair or rounding",
+      "limitations": [
+        "Atlas policy polygons are illustrative planning boundaries, not cadastral proof of Crown ownership. Private, federal and Indigenous lands may occur within policy areas.",
+        "Yes means the activity may be considered subject to guidelines, applicable legislation, licences, tenure, consultation and site-specific approvals; it is never project approval.",
+        "No is a recorded commercial-power policy direction for the applicable Crown policy area, not an independently verified present-day legal opinion on every property within a polygon.",
+        "No row, missing report, conflicting rows, and absent geometry remain unknown; omission never means permitted.",
+        "Park reports commonly defer to separate approved management plans. Modifying policies and spatial overlays may add or change primary policy direction.",
+        "The table has a general commercial-power activity rather than separate wind and solar permissions. Hydro-only guidelines or technology-specific restrictions require review.",
+        "Public policy records warn that later legislation and management plans may supersede table content. Retrieval date does not replace policy update dates.",
+        "Complete source retrieval does not establish full Ontario legal/policy coverage, Far North plan coverage, ownership or survey completeness."
+      ],
+      "null_geometry_count": 0,
+      "empty_geometry_count": 0,
+      "invalid_geometry_count": 4
+    }
+  },
+  "tables": {
+    "policy": {
+      "status": "ok",
+      "path": "data/screening/raw/2026-11-25/additional_crown/policy_table/policy_table.json",
+      "sha256": "99aa6ddab48dfce2973fcfac570822fe0165b09361cadae52bb4fa5e2a4b1348",
+      "bytes": 8293610,
+      "source_url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open06/MapServer/8",
+      "record_count": 1429,
+      "where": "1=1",
+      "pages": [
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/policy_table_probe.json",
+          "sha256": "843b93007774fa925420af6a3cf21d36520fa1a2d1737aa4113cf69ae27a70d6",
+          "bytes": 8052485,
+          "record_count": 1429,
+          "original_all_row_response_verified_against_exact_source_ids": true
+        }
+      ],
+      "object_id_field": "OBJECTID",
+      "full_selection_verified": true,
+      "metadata": "data/screening/raw/2026-11-25/additional_crown/policy_table/metadata.json"
+    },
+    "energy_use": {
+      "status": "ok",
+      "path": "data/screening/raw/2026-11-25/additional_crown/energy_use_table/energy_use_table.json",
+      "sha256": "461ef4f6106548ba61ac770ce2604787a3b88d6299f28b0373001c8400d40860",
+      "bytes": 1127260,
+      "source_url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open06/MapServer/13",
+      "record_count": 1555,
+      "where": "PERMITTED_USE_TYPE_ENG LIKE '%Power%' OR PERMITTED_USE_TYPE_ENG LIKE '%Energy%' OR PERMITTED_USE_TYPE_ENG LIKE '%Solar%' OR PERMITTED_USE_TYPE_ENG LIKE '%Wind%'",
+      "pages": [
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/energy_use_probe.json",
+          "sha256": "14a1e93a6d7e1dafa57d4f3d7a58e3746597bea31d02c961659ccd38a607cbf9",
+          "bytes": 975213,
+          "record_count": 1555,
+          "original_all_row_response_verified_against_exact_source_ids": true
+        }
+      ],
+      "object_id_field": "OBJECTID",
+      "full_selection_verified": true,
+      "metadata": "data/screening/raw/2026-11-25/additional_crown/energy_use_table/metadata.json"
+    }
+  },
+  "policy_screening": {
+    "path": "data/screening/raw/2026-11-25/additional_crown/derived/policy_screening.json",
+    "sha256": "bbd7a54277ad98722fc0af87659b2e4a21adcfc85c8e4d95a597cd4d3b4014fd",
+    "bytes": 5620059,
+    "derived": true,
+    "join": "geometry.POLICY_IDENT → policy.POLICY_IDENT; policy.OGF_ID → permitted_use.CLUPA_POLICY_ID"
+  },
+  "recommended_screening_use": {
+    "crown_context": "All retrieved primary policy polygons; this is planning context, not ownership.",
+    "crown_restrictive_review": "Primary reported_no or reported_maybe polygons, plus every retrieved overlay as unresolved localized policy review. No automatic legal exclusion from these polygons alone.",
+    "restrictive_primary_dispositions": [
+      "reported_no",
+      "reported_maybe"
+    ],
+    "unresolved_overlay_count": 36,
+    "overlay_reason": "No overlay has been fully resolved for present energy-policy applicability. Modifying policy identifiers use primary/overlay suffixes and retain primary foreign keys; no missing row is interpreted as permission."
+  },
+  "statistics": {
+    "policy_records": 1429,
+    "primary_policy_records": 1329,
+    "energy_rows": 1555,
+    "commercial_power_rows": 825,
+    "primary_disposition_counts": {
+      "reported_no": 364,
+      "reported_yes_subject_to_approval": 451,
+      "no_explicit_power_row": 510,
+      "conflicting_or_duplicate_rows": 1,
+      "reported_maybe": 3
+    },
+    "mapped_primary_disposition_counts": {
+      "reported_no": 342,
+      "reported_yes_subject_to_approval": 435,
+      "no_explicit_power_row": 447,
+      "conflicting_or_duplicate_rows": 1,
+      "reported_maybe": 3
+    },
+    "geometry_identifiers_without_primary_policy": [
+      "C2269",
+      "C4380",
+      "C4381",
+      "C4382",
+      "C4383",
+      "C4384",
+      "C4385",
+      "D3102b",
+      "F1715d",
+      "P1715d",
+      "P173d",
+      "P1930",
+      "P2250a",
+      "P2653s",
+      "P443",
+      "P4432a1",
+      "P4432d",
+      "P444",
+      "P4494a",
+      "P4719",
+      "W1002",
+      "W1004",
+      "W1005",
+      "W1007",
+      "W1008",
+      "W1010",
+      "W16",
+      "W2001",
+      "W2004",
+      "W2016",
+      "W2019",
+      "W28",
+      "W3001",
+      "W3002",
+      "W3003",
+      "W4001",
+      "W4002",
+      "W4003",
+      "W4004",
+      "W4005",
+      "W4006",
+      "W4007",
+      "W4008"
+    ],
+    "primary_with_modifying_policies": 64,
+    "invalid_modifying_parent_links": [
+      "F159/CGP4",
+      "G1787/CGP2"
+    ],
+    "report_spot_checks": 7
+  },
+  "report_checks": [
+    {
+      "policy_ident": "G4200",
+      "report": {
+        "source_url": "https://www.lioapplications.lrc.gov.on.ca/services/CLUPA/xmlReader.aspx?policy_ident=G4200&type=primary&xsl=web-primary.xsl",
+        "resolved_url": "https://www.lioapplications.lrc.gov.on.ca/services/CLUPA/xmlReader.aspx?policy_ident=G4200&type=primary&xsl=web-primary.xsl",
+        "retrieved_utc": "2026-11-25T18:01:59+00:00",
+        "file": "data/screening/raw/2026-11-25/additional_crown/reports/G4200.html",
+        "bytes": 37470,
+        "sha256": "4582abc9e6f02dc65ea7e661f894fe20a394364b4d990b712f091a2263c716c2",
+        "http_status": 200,
+        "etag": null,
+        "last_modified": null,
+        "content_type": "text/html; charset=utf-8"
+      },
+      "power_rows": [
+        {
+          "activity": "Commercial Power Generation Development",
+          "permission": "Yes",
+          "guidelines": ""
+        }
+      ],
+      "last_updated_text": "January 01, 2020 DESCRIPTION: This policy report applies to various Crown land areas designated as General Use Areas managed by Ministry of Natural Resources and Forestry’s (MNRF) Guelph District, including the beds of lakes and rivers under Crown ownership. Guelph District covers over 14,800 square kilometres, including numerous upper tier municipalities. It touches the shores of three Great Lakes - Huron, Ontario and Erie - and contains over 250 kilometres of the Niagara Escarpment. Despite the presence of large numbers of people in an intensively managed agricultural and rural/urban setting, significant natural landscapes and features persist. The majority of land in the district is in private ownership and the Crown lands managed by Guelph District are interspersed throughout the area. Some of these Crown lands are located within the A Place to Grow: Growth Plan for the Greater Golden Horseshoe and Greenbelt Plan. These lands may contribute to the Natural Heritage System identified under these plans. LAND USE INTENT: These Crown lands, designated as General Use Areas, provide opportunities for a range of outdoor recreation and resource development activities. MNRF supports and promotes the sustainable use and management of natural resources on Crown lands for the benefit of future generations. Crown lands are to be used responsibly to help protect the natural environment, and with respect for other users of Crown land. These Crown lands are generally unmaintained, support a variety of uses and should be used with an understanding and acceptance of the associated risks. MANAGEMENT DIRECTION: MNRF will consider the",
+      "table_matches_report": true
+    },
+    {
+      "policy_ident": "PW4202",
+      "report": {
+        "source_url": "https://www.lioapplications.lrc.gov.on.ca/services/CLUPA/xmlReader.aspx?policy_ident=PW4202&type=primary&xsl=web-primary.xsl",
+        "resolved_url": "https://www.lioapplications.lrc.gov.on.ca/services/CLUPA/xmlReader.aspx?policy_ident=PW4202&type=primary&xsl=web-primary.xsl",
+        "retrieved_utc": "2026-11-25T18:01:59+00:00",
+        "file": "data/screening/raw/2026-11-25/additional_crown/reports/PW4202.html",
+        "bytes": 39669,
+        "sha256": "dc030e346ef76e4ed1075d750f6aa354e0dd2a03a42f1d362278a131a52e7902",
+        "http_status": 200,
+        "etag": null,
+        "last_modified": null,
+        "content_type": "text/html; charset=utf-8"
+      },
+      "power_rows": [
+        {
+          "activity": "Commercial Power Generation Development",
+          "permission": "Yes",
+          "guidelines": ""
+        }
+      ],
+      "last_updated_text": "January 01, 2020 DESCRIPTION: Luther Marsh Wildlife Management Area is situated in central southwestern Ontario west of the Town of Arthur in Wellington and Dufferin Counties. In 1980, MNRF designated Luther Marsh as an Area of Natural and Scientific Interest (ANSI). Significant natural and earth science features are present. It is also identified as to be a Provincially Significant Wetland and federally designated Important Bird Area. MNRF owns a small portion of the total property area. The Grand River Conservation Authority (GRCA) manage the marsh jointly. The gate house, located at the main entrance, provides an interpretive kiosk, parking and access to a network of roads. The Crown land provides opportunities for a range of recreational activities, such as hunting, hiking, snowshoeing, cross-country skiing, birding, canoeing, picnicking, boating and fishing. The Provincial Wildlife Area is located within the boundaries of the A Place to Grow: Growth Plan for the Greater Golden Horseshoe. These lands contribute to the Natural Heritage System identified under this plan. LAND USE INTENT: The primary goals for management of the Luther Marsh Provincial Wildlife Management Area are: ·\tto protect the provincially significant wetlands and other significant features and species; ·\tto optimize habitat value and benefits to wildlife; ·\tto accommodate compatible human uses that do not impair significant features; and ·\tto provide low flow augmentation to the Grand River. MANAGEMENT DIRECTION: MNRF will consider the",
+      "table_matches_report": true
+    },
+    {
+      "policy_ident": "C4382",
+      "report": {
+        "source_url": "https://www.lioapplications.lrc.gov.on.ca/services/CLUPA/xmlReader.aspx?policy_ident=C4382&type=primary&xsl=web-primary.xsl",
+        "resolved_url": "https://www.lioapplications.lrc.gov.on.ca/services/CLUPA/xmlReader.aspx?policy_ident=C4382&type=primary&xsl=web-primary.xsl",
+        "retrieved_utc": "2026-11-25T18:01:59+00:00",
+        "file": "data/screening/raw/2026-11-25/additional_crown/reports/C4382.html",
+        "bytes": 7425,
+        "sha256": "58377824b726cc51f50e45a5e91e44ec5a6c1cd3e2337eaf4f0183fcb6a7eaaf",
+        "http_status": 200,
+        "etag": null,
+        "last_modified": null,
+        "content_type": "text/html; charset=utf-8"
+      },
+      "power_rows": [],
+      "last_updated_text": "DESCRIPTION: LAND USE INTENT: MANAGEMENT DIRECTION: ADDITIONAL INFORMATION: Note: MNR will consider the",
+      "table_matches_report": true
+    },
+    {
+      "policy_ident": "P4428",
+      "report": {
+        "source_url": "https://www.lioapplications.lrc.gov.on.ca/services/CLUPA/xmlReader.aspx?policy_ident=P4428&type=primary&xsl=web-primary.xsl",
+        "resolved_url": "https://www.lioapplications.lrc.gov.on.ca/services/CLUPA/xmlReader.aspx?policy_ident=P4428&type=primary&xsl=web-primary.xsl",
+        "retrieved_utc": "2026-11-25T18:01:59+00:00",
+        "file": "data/screening/raw/2026-11-25/additional_crown/reports/P4428.html",
+        "bytes": 9911,
+        "sha256": "a6aed0c7b6c3349be1b91b0924ea2a7dcd167b23cd6a97f9063dccdb0c54ef5d",
+        "http_status": 200,
+        "etag": null,
+        "last_modified": null,
+        "content_type": "text/html; charset=utf-8"
+      },
+      "power_rows": [],
+      "last_updated_text": "March 02, 2011 DESCRIPTION: Located approximately 30km east of Owen Sound and 15km west of Meaford, in Grey County. This park is part of the Niagara Escarpment Parks System and the Niagara Escarpment Biosphere Reserve. The park was regulated in 1985. LAND USE INTENT: This nature reserve class park is protected by regulation under the Provincial Parks and Conservation Reserves Act. MANAGEMENT DIRECTION: The permitted uses associated with provincial parks are found in approved management direction, which are available on the Ontario Parks website. ADDITIONAL INFORMATION: Note: MNR will consider the",
+      "table_matches_report": true
+    },
+    {
+      "policy_ident": "E2283a",
+      "report": {
+        "source_url": "https://www.lioapplications.lrc.gov.on.ca/services/CLUPA/xmlReader.aspx?policy_ident=E2283a&type=primary&xsl=web-primary.xsl",
+        "resolved_url": "https://www.lioapplications.lrc.gov.on.ca/services/CLUPA/xmlReader.aspx?policy_ident=E2283a&type=primary&xsl=web-primary.xsl",
+        "retrieved_utc": "2026-11-25T18:15:26+00:00",
+        "file": "data/screening/raw/2026-11-25/additional_crown/reports/E2283a.html",
+        "bytes": 41474,
+        "sha256": "ea60fc8e20914e907eb940841d76188233bef79aff1ae4115cd9cc798940b680",
+        "http_status": 200,
+        "etag": null,
+        "last_modified": null,
+        "content_type": "text/html; charset=utf-8"
+      },
+      "power_rows": [
+        {
+          "activity": "Commercial Power Generation Development",
+          "permission": "No",
+          "guidelines": "Commercial water power, wind power and solar power development is not permitted in the EMA."
+        }
+      ],
+      "last_updated_text": "June 18, 2007 DESCRIPTION: The Miniss Enhanced Management Area together with the St. Raphael Provincial Park combine to form one of nine Featured Areas (Signature Sites) described in the Ontario's Living Legacy Land Use Strategy (July 1999).  The enhanced management area is surrounded by or is adjacent to St. Raphael Provincial Park and has potential for future tourism and backcountry recreational activities.  It will also help maintain the remote character of the park while enhancing woodland caribou habitat. The Miniss Enhanced Management Area is within the Caribou Forest. This area is subject to the Range Management Policy in Support of Woodland Caribou Conservation and Recovery (2014). The Range Management Policy is accessible via the “Source of Direction.” LAND USE INTENT: The St. Raphael Signature Site Strategy was completed in January 2007. The strategy provides the overall vision for the signature site, and land use and resource management direction for the component land use designations (St. Raphael Provincial Park and Miniss Enhanced Management Area). The Miniss Enhanced Management Area Resource Management Plan was completed in June 2007. The management focus is to provide economic resource utilization opportunities (e.g. forestry and mining) while maintaining remote characteristics. The following land use and resource management direction has been developed considering government mandate and policy, scientific information, and data collected in the signature site. Further guidance was provided from public comment on the preceding planning documents (i.e. background document, issues and options document for the signature site, final strategy, and the preliminary Miniss EMA plan). MANAGEMENT DIRECTION: Remote access enhanced management areas are intended to maintain the remote character of selected areas. Typically, these are relatively large areas which provide the public and tourism operators with high-quality remote recreational experiences including hunting, fishing, canoeing, and camping.  Given the large size, remoteness, and relative absence of roads, these areas will play a significant role in protecting wilderness values outside the parks and protected areas system. Commercial Activities Activity Permitted Guidelines Aggregate Extraction Maybe Aggregate extraction will be permitted where essential for exploration and mining activities and for forest industry road construction and maintenance. Aggregate for the purpose of sale is not permitted. Bait Fishing Yes Motorized use of authorized trails and traditional use of waterways to access bait harvest areas is permitted. Motorized use of forestry, mineral exploration or mining roads is not permitted. Commercial Fishing No Commercial fish harvesting operations will not be authorized in the EMA. Commercial Fur Harvesting Yes Active fur harvesting license holders will have continued traditional access and use of the EMA. Motorized use of forestry or mining roads is not permitted unless a trapper is hired to assist in road maintenance. Trail relocation proposals, construction of cabins and boat caches will be considered by the MNR on an individual basis. Commercial Hydro Development No Commercial water power, wind power and solar power development is not permitted in the EMA. Commercial Power Generation Development No Commercial water power, wind power and solar power development is not permitted in the EMA. Commercial Timber Harvest Yes Timber harvesting is permitted. Direction in the Miniss Enhanced Management Area Resource Management Plan must be adhered to. Mineral Exploration and Development Yes Mineral exploration and development carried out in a manner that considers signature site values is permitted in the EMA. Peat Extraction No Commercial use of roads for other than mining and forestry is not permitted. Wild Rice Harvesting No Land and Resource Management Activities Activity Permitted Guidelines Crown Land Disposition Maybe Commercial Crown land dispositions for new operations may be authorized if proposed activities are compatible with the management intent of the EMA. Construction of utility corridors for energy transmission and communication lines is discouraged but may be considered. Crown Land Disposition, Agriculture No Crown Land Disposition, Cottaging No Land disposition for private recreation purposes including recreation camps (i.e. cottages) and recreation boat caches is not permitted. Crown Land Disposition, Rural Residential No Crown Land Disposition, Urban Development No Road Development and Maintenance, Existing No There are no existing roads in the Miniss Enhanced Management Area. Road Development and Maintenance, New Yes Direction for roads is found in the Miniss Enhanced Management Area Resource Management Plan. Recreation Activities and Facilities Activity Permitted Guidelines Crown Land Recreation Yes The use of ATVs and snowmachines is permitted on commercial trails for authorized purposes only (e.g. fur harvesting, bait harvesting operations, and bear hunting services). General public motorized use of commercial trails is not permitted. Hunting Yes Hunting is permitted in accordance with the Fish and Wildlife Conservation Act and regulations.  For more information, visit https://www.ontario.ca/hunting .  Some municipalities have by-laws that apply to hunting including restricting the discharge of firearms. Check with the local municipal office for details. Road Use (public), Existing No There are no existing roads within the Enhanced Management Area. Existing authorized off-road access (trails) will continue. Public motorized use of forestry, mineral exploration or mining roads is not permitted. Road Use (public), New No Public motorized use of forestry, mineral exploration or mining roads is not permitted. See the Miniss Enhanced Management Area Resource Management Plan for more detail. Sport Fishing Yes Recreational fishing is permitted in accordance with the Ontario Fishery Regulations. For more information, visit https://www.ontario.ca/fishing and  review the Ontario Recreational Fishing Regulations Summary or Fish ON-Line to determine the seasons, catch limits and other restrictions that apply in this area including the location of fish sanctuaries. ADDITIONAL INFORMATION: Note: MNR will consider the",
+      "table_matches_report": true
+    },
+    {
+      "policy_ident": "C1519",
+      "report": {
+        "source_url": "https://www.lioapplications.lrc.gov.on.ca/services/CLUPA/xmlReader.aspx?policy_ident=C1519&type=primary&xsl=web-primary.xsl",
+        "resolved_url": "https://www.lioapplications.lrc.gov.on.ca/services/CLUPA/xmlReader.aspx?policy_ident=C1519&type=primary&xsl=web-primary.xsl",
+        "retrieved_utc": "2026-11-25T18:15:26+00:00",
+        "file": "data/screening/raw/2026-11-25/additional_crown/reports/C1519.html",
+        "bytes": 63992,
+        "sha256": "ea24ee4875b7521ea9dfa0ff284b9440e0fdce54dcde690eaaaf65dafa6c707c",
+        "http_status": 200,
+        "etag": null,
+        "last_modified": null,
+        "content_type": "text/html; charset=utf-8"
+      },
+      "power_rows": [
+        {
+          "activity": "Commercial Power Generation Development",
+          "permission": "No",
+          "guidelines": ""
+        }
+      ],
+      "last_updated_text": "January 31, 2006 DESCRIPTION: This site is very diverse. It is dominated by moderately broken bedrock with mixed forests, and sparse forest.  Also represented is moderately broken outwash. The boundary was extended to follow a waterway down to Lake Superior's shoreline.  This was done as this creek was part of the natural drainage way, to facilitate gene flow to the shoreline, and to maintain the logical connection of the upland to Lake Superior. This area provides critical habitat for caribou. This area is located within the Great Lakes Heritage Coast Signature Site, one of 9 such areas featured in the Ontario’s Living Legacy Land Use Strategy (1999).  Signature Sites are identified for their range of natural and recreational values and their potential to contribute to future recreation and tourism. This area contains lake(s) designated for lake trout management. For a current list of designated lakes associated with this area, refer to the Lake Trout Lake Search Index accessible via the ‘Source of Direction’ portion of this policy report. LAND USE INTENT: The intent is to regulate this area as a conservation reserve. Management of this area is also governed by the general policies contained in the Land Use Strategy (1999). Lake Superior Highlands Conservation Reserve is located in an area in which one or more First Nations have asserted Aboriginal rights and title, including an unextinguished Aboriginal right to exclusive use and occupancy of the land.  The First Nations’ claims are the subject of litigation and negotiations. Dispositions in Lake Superior Highlands Conservation Reserve  may be subject to heightened Crown consultation and accommodation obligations. This may mean a greater degree of engagement with First Nation communities asserting rights and title prior to a decision regarding potential authorizations or dispositions of public lands or resources. For a map of areas affected by these claims, please go to the Notice of Caution on the Mining Lands Administration System (MLAS) at https:// https:///www.geologyontario.mndm.gov.on.ca/mines/lands/withreop/notices_e.html . MANAGEMENT DIRECTION: Those uses and management activities not listed in the following table are governed by existing conservation reserve policy.  Over time the management direction will be elaborated in a Statement of Conservation Interest or Resource Management plan.  Any new uses, and commercial activities associated with conservation reserves, will be considered on a case by case basis, and they must pass a test of compatibility to be acceptable.  Compatibility is normally determined through a planning process. The following tables aim to present current information.  However, with the passage of new legislation, updates to provincial policy and the development of protected areas management direction documents, certain content elements may be out of date. Commercial Activities Activity Permitted Guidelines Aggregate Extraction No Bait Fishing, Existing Yes Existing use permitted to continue, unless there are significant demonstrated conflicts. Bait Fishing, New Maybe New operations can be considered, subject to the 'test of compatibility'. Bear Hunting by Non-residents (guided), Existing Yes Existing authorized operations permitted to continue. Bear Hunting by Non-residents (guided), New No New operations not permitted. Commercial Fishing, Existing Yes Existing use permitted to continue, unless there are significant demonstrated conflicts. Commercial Fishing, New Maybe New operations can be considered, subject to the 'test of compatibility'. Commercial Fur Harvesting, Existing Yes Existing use permitted to continue, unless there are significant demonstrated conflicts.  Existing trap cabins can continue. Commercial Fur Harvesting, New Maybe New cabins are not permitted.  New operations can be considered, subject to the 'test of compatibility'. Commercial Hydro Development No Commercial Power Generation Development No Commercial Timber Harvest No Commercial Tourism (Services and/or Facilities), Existing Yes Existing authorized facilities can continue, unless there are significant demonstrated conflicts. Commercial Tourism (Services and/or Facilities), New Maybe New tourism facilities can be considered during the planning for an individual reserve. Energy Transmission and Communications Corridors, Existing Yes These facilities should avoid conservation reserve lands wherever possible. Energy Transmission and Communications Corridors, New No Food Harvest (Commercial), Existing Maybe Food Harvest (Commercial), New Maybe Mineral Exploration and Development No Peat Extraction No Wild Rice Harvesting, Existing Yes Wild Rice Harvesting, New Maybe Land and Resource Management Activities Activity Permitted Guidelines Crown Land Disposition, Commercial or Public Use Maybe Sale of lands is not permitted, except for minor dispositions in support of existing uses (e.g., reconstruction of a septic system).  Renewals of existing leases and land use permits are permitted.  Requests for transfer of tenure will be considered in the context of the Statement of Conservation Interest or Resource Management Plan.  New leases or land use permits permitted for approved activities.  Tourism facilities can apply to upgrade tenure from LUP to lease. Crown Land Disposition, Private Use Maybe Sale of lands is not permitted, except for minor dispositions in support of existing uses (e.g., reconstruction of a septic system).  Renewals of existing leases and land use permits are permitted.  Requests for transfer of tenure will be considered in the context of the Statement of Conservation Interest or Resource Management Plan.  New leases or land use permits permitted for approved activities.  Existing authorized seasonal recreation camps may be eligible for enhanced tenure, but not purchase of land. Fire Suppression Yes Fire suppression policies are similar to adjacent Crown lands, unless alternative fire policies have been developed through a planning process. Fish Habitat Management Maybe Fish Stocking, Native Species Maybe Conservation Reserves policy indicates that 'featured species management' may be permitted. Insect/disease Suppression Maybe Inventory/Monitoring Yes Prescribed Burning Maybe Private Recreation Camp, Existing Yes Existing camps permitted to continue, and may be eligible for enhanced tenure, but not purchase of land. Private Recreation Camp, New No Road Development and Maintenance, Existing Yes Existing roads can continue to be used.  Continued use will include maintenance and may include future upgrading. Road Development and Maintenance, New Maybe New roads for resource extraction will not be permitted, with the exception of necessary access to existing forest reserves for mineral exploration and development. Vegetation Management Maybe Conservation Reserves policy indicates that Featured Species Management and Natural Systems Management may be permitted.  Vegetation management can be considered in a planning process. Wildlife Population Management Maybe Recreation Activities and Facilities Activity Permitted Guidelines All Terrain Vehicle Use, Off Trails No ATV off trails is not permitted except for direct retrieval of game. All Terrain Vehicle Use, On Trails Yes Existing use permitted to continue where it does not adversely affect the values being protected. Campgrounds Maybe Food Gathering Yes Horseback Riding (trail) Yes Existing use on trails permitted. Hunting Yes Hunting is permitted in accordance with the Fish and Wildlife Conservation Act and regulations.  For more information, visit https://www.ontario.ca/hunting .  Some municipalities have by-laws that apply to hunting including restricting the discharge of firearms. Check with the local municipal office for details. Motor Boat Use, Commercial Yes Motor Boat Use, Private Yes Mountain Bike Use Yes Existing use on trails permitted. Non-motorized Recreation Travel Yes Rock Climbing Maybe Snowmobiling, Off Trails No Except for the direct retrieval of game. Snowmobiling, On Trails Yes Sport Fishing Yes Recreational fishing is permitted in accordance with the Ontario Fishery Regulations. For more information, visit https://www.ontario.ca/fishing and review the Ontario Recreational Fishing Regulations Summary or Fish ON-Line to determine the seasons, catch limits and other restrictions that apply in this area including the location of fish sanctuaries. Trail Development, Existing Yes Existing authorized trails (e.g. hiking, skiing, snowmobiling) can continue unless there are significant demonstrated conflicts. Trail Development, New Maybe Development of trails for a variety of activities (e.g., hiking, cross-country skiing, cycling, horseback riding, snowmobiling) can be considered as part of planning for an individual reserve. ADDITIONAL INFORMATION: Management of this conservation reserve is carried out under the provisions of the Provincial Parks and Conservation Reserves Act and within the context of conservation reserve policy. Note: MNR will consider the",
+      "table_matches_report": true
+    },
+    {
+      "policy_ident": "E2260w",
+      "report": {
+        "source_url": "https://www.lioapplications.lrc.gov.on.ca/services/CLUPA/xmlReader.aspx?policy_ident=E2260w&type=primary&xsl=web-primary.xsl",
+        "resolved_url": "https://www.lioapplications.lrc.gov.on.ca/services/CLUPA/xmlReader.aspx?policy_ident=E2260w&type=primary&xsl=web-primary.xsl",
+        "retrieved_utc": "2026-11-25T18:15:26+00:00",
+        "file": "data/screening/raw/2026-11-25/additional_crown/reports/E2260w.html",
+        "bytes": 58884,
+        "sha256": "de7ee9096dc965cb8653bc9a4c05de40e58454f7ca9b6425792e815cbc27dea5",
+        "http_status": 200,
+        "etag": null,
+        "last_modified": null,
+        "content_type": "text/html; charset=utf-8"
+      },
+      "power_rows": [
+        {
+          "activity": "Commercial Power Generation Development",
+          "permission": "Maybe",
+          "guidelines": "Portions of the existing Greenwich Wind Farm lie within the EMA and will be allowed to remain.  Proposed new power generation infrastructure and activities are not permitted within 600m and the groundwater recharge zones of the focal lakes. New power generation infrastructure and activities are not permitted within 120m and the groundwater recharge zones of the secondary lakes. Outside of these areas proposals will only be considered where they are demonstrated to be consistent with the land use intent and specific land use policies (i.e. road restriction) of this EMA."
+        }
+      ],
+      "last_updated_text": "August 21, 2020 DESCRIPTION: This Enhanced Management Area (EMA) referred to as the Amethyst Highlands is centred on a group of sixteen naturally reproducing brook trout lakes, which have limited or no road access. It is located approximately 50 kilometres northeast of the City of Thunder Bay, within the Municipality of Shuniah, the Township of Dorion and unorganized territory.  There are substantial areas of private land interspersed throughout the eastern portion of the EMA. Of the sixteen naturally reproducing brook trout lakes to be protected in the EMA; -\tFocal Lakes: Thirteen lakes are considered to be focal lakes; namely Anderson, Bigger, Bisect, Elbow, Hilma, Little Hilma, Hunter’s 2 and Hunter’s 3 (collectively known as Hunters Lakes), Upper Hunter’s, MacIntosh, Clegg, Long and Wideman -\tSecondary Lakes: Three lakes are considered to be secondary lakes; namely Nalla, Sprat and Mackenzie. Access to the EMA will be through existing routes only, providing a regionally unique and sustainable angling experience, as well as other backcountry recreational opportunities. Existing activities in this area include:  mineral exploration, amethyst mining, cottaging, Crown land recreation, wind power generation, sport fishing, hunting, trapping, bait harvesting and forestry. LAND USE INTENT: The primary land use intent for this area is to provide for the sustainability of the brook trout resource and to maintain the remoteness of the area.  Other land uses and activities may occur in a manner that is consistent with the primary intent and where permitted by the specific land use policies for this area. The key means to achieve this primary intent will be through: 1)\tManaging access within the EMA to reduce the risk of introductions of non-native species and overfishing. This will be accomplished by: I.\tProhibiting development of new roads or trails (including winter road or trails) for any purpose within 1000m of the thirteen focal brook trout lakes.  Any activities occurring within this zone that require road access must use existing roads or trails. II.\tProhibiting development of new roads or trails for any purposes (including winter road or trails) within 120m of the three secondary brook trout lakes. III.\tApplying road use restrictions and rehabilitation requirements to all new permitted roads that are planned and/or developed. Upgrades of existing roads will be considered for commercial purposes; however public access within the area will not be improved. IV.\tAllowing recreational access into the Highlands through existing routes, including trails and portages. 2)\tExcluding activities within 600 m of the thirteen focal lakes and within 120m three secondary lakes that have the potential to negatively impact the water quality and aesthetic of these lakes.  Good water quality is important to the success of brook trout populations.  The aesthetics of these lakes is needed to preserve the remote fishing experience. 3)\tExcluding activities within the groundwater recharge areas that eventually discharge into the thirteen above named focal lakes and the three secondary lakes.  Intact groundwater flow systems are critical for the spawning success of brook trout.  In order to protect these sensitive recharge areas, activities that could result in an adverse impact will not be permitted. This area also contains lakes designated for lake trout management: Nolan, Mackenzie, MacInotsh, Hilma, Little Hilma and Nalla. For a current list of the designated lakes associated with this area, please refer to the Lake Trout Lake Search Index, accessible via the ‘Source of Direction’ portion of this policy report. Management of this area is also governed by the general policies contained within the Thunder Bay District Land Use Guidelines (1983). MANAGEMENT DIRECTION: Fish and Wildlife Enhanced Management Areas are intended to be managed for the maintenance and enhancement of fish and wildlife habitat and populations, while allowing for the multiple uses of other natural resources. These areas may include:  known or potential fish or wildlife habitat for species that require special management practices, or areas where enhanced hunting and fishing opportunities may be provided through specific management and land use practices. Commercial Activities Activity Permitted Guidelines Aggregate Extraction Maybe Existing authorized operations are permitted to continue. New Aggregate extractions (including amethyst extraction) will not be permitted within 600m and the groundwater recharge zones of the focal lakes. New Aggregate extractions (including amethyst extraction) will not be permitted within 120m and the groundwater recharge zones of the secondary lakes. Outside of these areas new aggregate extraction  proposals (including amethyst extraction) will only be considered where they are demonstrated to be consistent with the land use intent and specific land use policies (i.e. road restrictions) of this EMA. Bait Fishing Maybe Commercial Bait Harvesting - Existing authorized operations are permitted to continue (unless there are significant demonstrated conflicts).  New operations are not permitted. Access to the EMA will be through existing routes only.  There is no guarantee of continued access for this activity as roads may be closed once the purpose for which they were constructed has been met. Commercial Fishing No Commercial Fur Harvesting Yes Existing use is permitted to continue (unless there are significant demonstrated conflicts). New operations can be considered. Access to the EMA will be through existing routes only.  Furthermore there is no guarantee of continued access for this activity as roads may be closed once the purpose for which they were constructed has been met. Commercial Hydro Development No Commercial Power Generation Development Maybe Portions of the existing Greenwich Wind Farm lie within the EMA and will be allowed to remain.  Proposed new power generation infrastructure and activities are not permitted within 600m and the groundwater recharge zones of the focal lakes. New power generation infrastructure and activities are not permitted within 120m and the groundwater recharge zones of the secondary lakes. Outside of these areas proposals will only be considered where they are demonstrated to be consistent with the land use intent and specific land use policies (i.e. road restriction) of this EMA. Commercial Timber Harvest Maybe Commercial timber harvest will not be permitted within 600m and the groundwater recharge zones of the focal lakes. Commercial timber harvest will not be permitted within 120m and the groundwater recharge zones of the secondary lakes. Outside of these areas, commercial timber harvesting will only be considered where they are demonstrated to be consistent with the land use intent and specific land use policies (i.e. road restrictions) of this EMA Commercial Tourism (Services and/or Facilities), Existing Yes Existing commercial tourism operations are permitted to continue. Commercial Tourism (Services and/or Facilities), New Maybe Lake-based tourism is not permitted.  Proposals for new tourist facilities and services (e.g., mini-LUPs for moose or bear hunt camps) will only be considered where they are demonstrated to be consistent with the land use intent and specific land use policies (i.e. road restrictions) of this EMA. Energy Transmission and Communications Corridors, Existing Yes Existing Hydro One transmission line exists on the south side of the EMA, running adjacent to south east side of Little Hilma Lake. Energy Transmission and Communications Corridors, New Maybe New corridors which parallel the existing transmission line corridor may be considered where they are demonstrated to be consistent with the land use intent and specific land use policies of this EMA, and where there will be no impacts to the groundwater recharge zones of the thirteen focal above named brook trout lakes and three secondary brook trout lakes. Mineral Exploration and Development Yes The policy in no way impacts a prospector’s ability to stake and work claims under the Mining Act. Prospector should practice the following principles at every stage of their exploration project: 1)\tRespect the environment in which you work 2)\tRefrain from unnecessarily disturbing the natural environment 3)\tRestore the natural setting of areas where you have worked. Furthermore to protect and best avoid impacts on fish and wildlife values encountered during mineral exploration and development activities prospectors should develop site specific mitigation measures on a case by case basis in consultation with the local MNRF District Office. Peat Extraction No Land and Resource Management Activities Activity Permitted Guidelines Crown Land Disposition Maybe Disposition proposals will only be considered where they are demonstrated to be consistent with the land use intent and specific land use policies (i.e. road restrictions) of this EMA. Additionally, there are significant restrictions on land disposition on designated lake trout lakes. See specific direction in Crown land disposition policy (PL 4.02.01 Appendix A). Crown Land Disposition, Cottaging No Crown Land Disposition, Rural Residential No Crown Land Disposition, Urban Development No Road Development and Maintenance, Existing Yes Existing roads can be maintained for commercial, industrial or recreational purposes, but will be actively and/or naturally rehabilitated and/or decommissioned (at the discretion of the MNRF) once the purpose for which they were constructed has been met. Upgrades of existing roads for commercial or industrial purposes will not be considered: 1)\twithin 120m and the groundwater recharge zones of the secondary lakes, 2)\twithin a 1000m of, and the groundwater recharge zones of the focal lakes. Outside of these areas maintenance and upgrades of existing roads may be considered where they are demonstrated to be consistent with the land use intent and specific land use policies of this EMA. Upgrades of existing roads for recreational purposes are not permitted. Road Development and Maintenance, New Maybe No new roads for any purpose (including winter roads) are permitted within 1000 metres of the focal lakes. No new roads for any purpose are permitted within 120m of the secondary lakes. No new roads for any purpose are permitted through the groundwater recharge zones of all the above named brook trout lakes (focal and secondary). New roads for commercial or industrial purposes (including winter roads) located elsewhere within the EMA will be planned in consultation with the MNRF.  They will be constructed using the lowest standard possible (as defined by the MNRF), at the lowest possible density using the least amount of entry points to the EMA as possible. Roads will be decommissioned and reforested as soon as possible after the purpose for which they are constructed has been met. Access controls (such as signs or gates) will be required for all new roads.  These controls are to be located as close to the EMA boundary as possible to prevent new public recreational access. No unauthorized access by motor vehicle will be permitted on these roads. Recreation Activities and Facilities Activity Permitted Guidelines Crown Land Recreation Yes Hunting Yes Check township by-laws which may restrict the discharge of firearms. Motor Boat Use Yes Road Use (public), Existing Yes Public use of existing roads, that are not restricted to the public (such as the Himdick Lake Road), within the EMA will be allowed to continue. Road Use (public), New No Use of new roads within this EMA created for commercial or industrial purposes will not be open to the public for recreational purposes. Sport Fishing Yes Recreational fishing is permitted in accordance with the Ontario Fishery Regulations. For more information, visit https://www.ontario.ca/fishing and review the Ontario Recreational Fishing Regulations Summary or Fish ON-Line to determine the seasons, catch limits and other restrictions that apply in this area including the location of fish sanctuaries. Trail Use, Existing Yes Maintenance of existing trails is permitted. No upgrades of existing trails to roads will be permitted. Trail Use, New No ADDITIONAL INFORMATION: Note: MNR will consider the",
+      "table_matches_report": true
+    }
+  ],
+  "limitations": [
+    "Atlas policy polygons are illustrative planning boundaries, not cadastral proof of Crown ownership. Private, federal and Indigenous lands may occur within policy areas.",
+    "Yes means the activity may be considered subject to guidelines, applicable legislation, licences, tenure, consultation and site-specific approvals; it is never project approval.",
+    "No is a recorded commercial-power policy direction for the applicable Crown policy area, not an independently verified present-day legal opinion on every property within a polygon.",
+    "No row, missing report, conflicting rows, and absent geometry remain unknown; omission never means permitted.",
+    "Park reports commonly defer to separate approved management plans. Modifying policies and spatial overlays may add or change primary policy direction.",
+    "The table has a general commercial-power activity rather than separate wind and solar permissions. Hydro-only guidelines or technology-specific restrictions require review.",
+    "Public policy records warn that later legislation and management plans may supersede table content. Retrieval date does not replace policy update dates.",
+    "Complete source retrieval does not establish full Ontario legal/policy coverage, Far North plan coverage, ownership or survey completeness."
+  ],
+  "artifacts": [
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_overlay/clupa_overlay.geojson",
+      "sha256": "494e9fed581a52f70bf8badf10fd00e121232926603b164a625a6ff4fec6bf86",
+      "bytes": 23419252
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_overlay/count.json",
+      "sha256": "593fb7a18dcb19999a056526e0f2f8e8379fee202193dc8217f963e2baa2a197",
+      "bytes": 12
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_overlay/count.json.request.json",
+      "sha256": "638cdc64012c8aa39252fa313994cc200ed5d9236d14cfac3bd1915c3590d9eb",
+      "bytes": 490
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_overlay/metadata.json",
+      "sha256": "283ccec2ff0d0fca6d991089dd8ae28971083d9ec254c79025e3fd1be5e34b1c",
+      "bytes": 5463
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_overlay/metadata.json.request.json",
+      "sha256": "d86a027925427c920e8c249d19633534ede650014ebdb77c82504b26296eeb15",
+      "bytes": 435
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_overlay/object_ids.json",
+      "sha256": "1f22fceedc8ca7991cace9c59d34c9660bd1a0a329f3dc3b23d15e81963a1bde",
+      "bytes": 212
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_overlay/object_ids.json.request.json",
+      "sha256": "a8b77f815774fabfdccd830250e3a8604a8b17d576b394450f8476d7c78cce62",
+      "bytes": 489
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_overlay/pages/1189-1349-11.geojson",
+      "sha256": "9cc0270dc60093aada2f951626d823e8e0bcda738176d71a97e2eea06ac589f6",
+      "bytes": 4278584
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_overlay/pages/1189-1349-11.geojson.request.json",
+      "sha256": "887d5ae1f554049a45c3d450557d676c981b29acc58fd6f3f6961fcb96953119",
+      "bytes": 645
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_overlay/pages/789-1173-25.geojson",
+      "sha256": "83253d26af7aa5e5e56ffbc8c4bea3973c338a975f649bd58450c7c52dd26ee7",
+      "bytes": 21508710
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_overlay/pages/789-1173-25.geojson.request.json",
+      "sha256": "6a9c75b899a6c71de2e30c96abaa759478021112dc60348473401b038b081404",
+      "bytes": 702
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_overlay/validation.json",
+      "sha256": "4dd23d540c4e84d02d735db011248e37385ffc0f097d82f5bc16c225de0b68dd",
+      "bytes": 3330
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/clupa_primary.geojson",
+      "sha256": "7fba4baca587197fb396a2198e05059cab7d6b80163fbc8e7ea9c18e603bd434",
+      "bytes": 423024701
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/count.json",
+      "sha256": "e12e3cce63556a91a72252ab26a0f8b33a233530ad50e87758b88d55aec368aa",
+      "bytes": 14
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/count.json.request.json",
+      "sha256": "07da366dfbf0fcd7dadb1fc27873c3c355431d53f6babfc6c54a32b3aac36f47",
+      "bytes": 490
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/metadata.json",
+      "sha256": "06d339dac8c39e8deaa00df25d5a7e87f4869447dc2e45f9bb429994fdfe7f8e",
+      "bytes": 5465
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/metadata.json.request.json",
+      "sha256": "1d878ea6989bdc6378881a7f0873c08f8f7d444eb31c29825a6f16c0778b082e",
+      "bytes": 435
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/object_ids.json",
+      "sha256": "3c684d7d9e69748d5bb5f110ba2906f722b3e66396c663319fdc84fbea4484f0",
+      "bytes": 8873
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/object_ids.json.request.json",
+      "sha256": "e783d16477b5cfaafc62133ca7415b825312cf67646a3a0b561c9d39db1e0bee",
+      "bytes": 490
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205103-205127-25.geojson",
+      "sha256": "8039e768859febbde12a34f958d97a3de034ef0a0e2a9e10c6aec6d12fa3064d",
+      "bytes": 19522645
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205103-205127-25.geojson.request.json",
+      "sha256": "df47ed77a0d2bff8ee10d4eb6da7edfe20040f0388a4a3aa0fdfa1dc786facf8",
+      "bytes": 766
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205128-205152-25.geojson",
+      "sha256": "e223041ef0f1cceaf6c7badec5a5a492edfd447e897bc68da99f3bd9c7661fbc",
+      "bytes": 9976448
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205128-205152-25.geojson.request.json",
+      "sha256": "7b9bfbc2c7e63f890d117f58b5ee744148bf9d0010a2e9cd6f0fd8851d6b48b6",
+      "bytes": 765
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205153-205177-25.geojson",
+      "sha256": "7739ed2b5f3b8b597fd8e95d771fab165a507b4b8e3c6fa9f11daa0ea8d9738d",
+      "bytes": 5688015
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205153-205177-25.geojson.request.json",
+      "sha256": "58560fec110445cf92a355b8599f5b222d645908940963184d3002e3f797a7bc",
+      "bytes": 765
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205178-205202-25.geojson",
+      "sha256": "51bf15f5e5212aa7b3a7dfd4a53723733b5ba0cd7df63f4a96c9d9b49f9d9b6f",
+      "bytes": 7145102
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205178-205202-25.geojson.request.json",
+      "sha256": "f9f3b705d8fe15b1ee52b127f058374b19466689b239183842e79a5da651e7b7",
+      "bytes": 765
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205203-205302-100.geojson",
+      "sha256": "f803adcc0ec44c8168024338bab1a8892a369c081ee48e3a7a6235223175bd73",
+      "bytes": 20983252
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205203-205302-100.geojson.request.json",
+      "sha256": "164b1ad01d3e2b570b41914ef81fbed78f0b82e47a0e9e5057ecd036fcff0b09",
+      "bytes": 1290
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205303-205402-100.geojson",
+      "sha256": "35b8c16a811655194c7a890a0c53eade03925079dc2f540043e4ece8297ae756",
+      "bytes": 25132494
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205303-205402-100.geojson.request.json",
+      "sha256": "50a3cf07292726d5a16da9ddde59bfd06b28dfbd259eaeb93d889bb11f7d1bc8",
+      "bytes": 1291
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205403-205502-100.geojson",
+      "sha256": "a22239ba64519e3b7a04dbd58eaf845a39b56f72537f5a141771155211b76183",
+      "bytes": 27176311
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205403-205502-100.geojson.request.json",
+      "sha256": "bd5b6b25a7502c0befb57ba6aec195c922486b7b94fc52d7581b460684ce6d6e",
+      "bytes": 1291
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205503-205527-25.geojson",
+      "sha256": "e9cee24000af51b3d3a823bb0cb3d5b91d3a4ddd80122a3953fbdb08a623bac9",
+      "bytes": 17940449
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205503-205527-25.geojson.request.json",
+      "sha256": "b759ed9d64c264336cc6195d6fff5dcd6e868d8ed44351ad4bb8c9e9c7832472",
+      "bytes": 766
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205528-205552-25.geojson",
+      "sha256": "06227f50d140c7ee504040069147e9a250eab17a748a7db5ad047d97616a2cd4",
+      "bytes": 5732535
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205528-205552-25.geojson.request.json",
+      "sha256": "c5a6254fa9f5db86ff12059b50c1520e261b4b624446b77b8d7a7fc10d9db446",
+      "bytes": 765
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205553-205577-25.geojson",
+      "sha256": "c8eb35a4b9a67530fcde695f95fa27bdce2d0bb0c4f4ef2062993fbc4db4323b",
+      "bytes": 2647955
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205553-205577-25.geojson.request.json",
+      "sha256": "be65abc29cd40884a527f79c17d0d676db06130613bfa5c2e8cbe55e9ef77b53",
+      "bytes": 765
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205578-205602-25.geojson",
+      "sha256": "91203bed734d1db271c2d4c7f1d6c02528431d49c0f0987a9ab777ae3ae6d82c",
+      "bytes": 34496175
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205578-205602-25.geojson.request.json",
+      "sha256": "4833c5d32c5c3c3284c0f9ca2909d3ffc7c54898336cee516d96656346104fb4",
+      "bytes": 766
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205603-205702-100.geojson",
+      "sha256": "97217c3e2c490695b05c55802a14eac2cdb722c9973c5eabb5f0f63784fe473e",
+      "bytes": 31402631
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205603-205702-100.geojson.request.json",
+      "sha256": "bf589a6686158f9da6c6f9f63537bb400774bed03b80ba58b00eff744af23851",
+      "bytes": 1291
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205703-205727-25.geojson",
+      "sha256": "edf260627bc81c80f15710fcf467aa4be35c253acb5d41bd056fb1f866a47db6",
+      "bytes": 9847593
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205703-205727-25.geojson.request.json",
+      "sha256": "70eadd642319f86c2293e0a1deb931a4d1cbdcb265a1d62f858a9ab72921f1ac",
+      "bytes": 765
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205728-205752-25.geojson",
+      "sha256": "3b5beca0e3e2d5291cdb012c6b399b36eea6103a43d515d5c735425876388cbe",
+      "bytes": 11404915
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205728-205752-25.geojson.request.json",
+      "sha256": "432789af02f149d10be032d61da7d82ace598bd01f1a3e9d550aabcc660edea4",
+      "bytes": 766
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205753-205777-25.geojson",
+      "sha256": "2721b6432c3db19b48512c751934b313bb0b0b8068ed79a008924db3b616a86e",
+      "bytes": 10141598
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205753-205777-25.geojson.request.json",
+      "sha256": "e91a0307d2e577f1bd9d6a7b6d6e5fe8d70fd75fd8f4a4beb9bc39e8f80126b4",
+      "bytes": 766
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205778-205802-25.geojson",
+      "sha256": "20ab05bdb90ccf5720604465e3511805ea590ed738be513d5cca8dae378b94f1",
+      "bytes": 11523263
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205778-205802-25.geojson.request.json",
+      "sha256": "18d08d96b95684512f473cf9b709192f392a8f856274544448a8e9debf40f3c3",
+      "bytes": 766
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205803-205902-100.geojson",
+      "sha256": "ddf697cf75fb4fcaf3018735992bbb0d86f74d17ef73ef89956e036f8ee8cae9",
+      "bytes": 27936246
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205803-205902-100.geojson.request.json",
+      "sha256": "8c2d927a850f78867ab4a59a4a8eb7524c7ad285738f66d5d2c9291a32824c41",
+      "bytes": 1291
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205903-205927-25.geojson",
+      "sha256": "0d61405df1ee9d8ea3607e0cd6206fadbfdfc3899024005b23324aa817073d42",
+      "bytes": 8893016
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205903-205927-25.geojson.request.json",
+      "sha256": "90492d6d72e48d852f86879471fb2c93e759e5d3a50ac371ff8999f26b69f6ad",
+      "bytes": 765
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205928-205952-25.geojson",
+      "sha256": "0de5d5126b6e0044b8c4b40ae0b5bfd9854dde68ccf83cae666ce1383ae68c37",
+      "bytes": 13703744
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205928-205952-25.geojson.request.json",
+      "sha256": "5b0e238677c3dd242e5930f26ea06100bb96d4755256c513824c8d2e2087e565",
+      "bytes": 766
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205953-205977-25.geojson",
+      "sha256": "cdf2ac35c8dbcd4b0d92f9aaf5970f48dcb7d815210dad83b0cc2c906a2e6193",
+      "bytes": 7936889
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205953-205977-25.geojson.request.json",
+      "sha256": "2b3c1c2103da1b1c7aa916f164967584899dc46cdedb00ef99f5963e50cd0f77",
+      "bytes": 765
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205978-206002-25.geojson",
+      "sha256": "625e4d5f851b8fa4349543455e2bf2e195ae110b1e3cd50f66bcf4940ac29599",
+      "bytes": 16330765
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205978-206002-25.geojson.request.json",
+      "sha256": "2e0209bb3ac9418c3093331ccd48277f64d3a3657d9956b9b0e85e82acea6486",
+      "bytes": 766
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/206003-206102-100.geojson",
+      "sha256": "7d4c8ce098abe8cdd4fbc662d046345e5ae0cac5632ebce20aab335445c59277",
+      "bytes": 29823266
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/206003-206102-100.geojson.request.json",
+      "sha256": "7ffa23221ea126f5eb9a8cfb6234d0bfdb607a8393b40eae4b7a6f3a2db56dd8",
+      "bytes": 1291
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/206103-206202-100.geojson",
+      "sha256": "0cd71d7055ed5b29ad21ea92331b0cf117dd53093c0a5db628ec7a0794733f74",
+      "bytes": 37839145
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/206103-206202-100.geojson.request.json",
+      "sha256": "d8954a884ca084b1b36a198a8fa4e6f07b5912f1eab3d8ef8682dc5b620c614f",
+      "bytes": 1291
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/206203-206302-100.geojson",
+      "sha256": "518dee816e3852878925cbe02d1a797ce84ae963a7a719b77d630e159c571338",
+      "bytes": 31809670
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/206203-206302-100.geojson.request.json",
+      "sha256": "6d6aa4ae2cabd13226025364d94bb57dee5a1b2dbfdeff01e7f09b9e769309a1",
+      "bytes": 1290
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/206303-206363-61.geojson",
+      "sha256": "22ab669c49f0973ebb39b5e61a1fa0eea6f6218582a8890d9b93d8588bcac79d",
+      "bytes": 16642265
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/206303-206363-61.geojson.request.json",
+      "sha256": "67a9a11de134166d6ecd41090c123cb6e6e2b3f0d5e26468f6659804ef533374",
+      "bytes": 1018
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/failed_responses/205103-205202-100.geojson.20261125T180748720243.body",
+      "sha256": "eae7188b9c10554cd82fe62897d785b68367c9f72d792b573137104346fd75ce",
+      "bytes": 7060
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/failed_responses/205103-205202-100.geojson.20261125T180748720243.receipt.json",
+      "sha256": "b0f94dcaa88af3acfcad7d89a597a0c1f649cf3f0a02fe205b2ea63b0f197eee",
+      "bytes": 1163
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/failed_responses/205103-205202-100.geojson.20261125T180758729510.body",
+      "sha256": "eae7188b9c10554cd82fe62897d785b68367c9f72d792b573137104346fd75ce",
+      "bytes": 7060
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/failed_responses/205103-205202-100.geojson.20261125T180758729510.receipt.json",
+      "sha256": "266ba682d2cc20cbd67566c841748c83030c964646688966253f00bdf878e44d",
+      "bytes": 1163
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/failed_responses/205103-205202-100.geojson.20261125T180819615468.body",
+      "sha256": "eae7188b9c10554cd82fe62897d785b68367c9f72d792b573137104346fd75ce",
+      "bytes": 7060
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/failed_responses/205103-205202-100.geojson.20261125T180819615468.receipt.json",
+      "sha256": "90b02fb08c88962b966e122f6eee126ec0e02d1db4b17bad7fb531f3b418806b",
+      "bytes": 1163
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/failed_responses/205103-205202-100.geojson.20261125T180832597902.body",
+      "sha256": "eae7188b9c10554cd82fe62897d785b68367c9f72d792b573137104346fd75ce",
+      "bytes": 7060
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/failed_responses/205103-205202-100.geojson.20261125T180832597902.receipt.json",
+      "sha256": "c6bfc3d0fbee3589466958cd77697c69124f69bcfce049d5385ffd75dce41e08",
+      "bytes": 1163
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/failed_responses/205503-205602-100.geojson.20261125T180759924311.body",
+      "sha256": "eae7188b9c10554cd82fe62897d785b68367c9f72d792b573137104346fd75ce",
+      "bytes": 7060
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/failed_responses/205503-205602-100.geojson.20261125T180759924311.receipt.json",
+      "sha256": "a76262c8fef4e132a14ffdb9d41cc9017ed0a8a253f29df319d6f1edb5f86ccc",
+      "bytes": 1163
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/failed_responses/205503-205602-100.geojson.20261125T180809775038.body",
+      "sha256": "eae7188b9c10554cd82fe62897d785b68367c9f72d792b573137104346fd75ce",
+      "bytes": 7060
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/failed_responses/205503-205602-100.geojson.20261125T180809775038.receipt.json",
+      "sha256": "bdf55f468156876595b8f185eebcda37e5d41ebc14b72a89f6dbecdb471c3f43",
+      "bytes": 1163
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/failed_responses/205503-205602-100.geojson.20261125T180820277054.body",
+      "sha256": "eae7188b9c10554cd82fe62897d785b68367c9f72d792b573137104346fd75ce",
+      "bytes": 7060
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/failed_responses/205503-205602-100.geojson.20261125T180820277054.receipt.json",
+      "sha256": "f1e764a037dbce18c6a9c8b1b0c9a18b96a5e5a568d479cfe3e7c261ad0fda82",
+      "bytes": 1163
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/failed_responses/205503-205602-100.geojson.20261125T180832258101.body",
+      "sha256": "eae7188b9c10554cd82fe62897d785b68367c9f72d792b573137104346fd75ce",
+      "bytes": 7060
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/failed_responses/205503-205602-100.geojson.20261125T180832258101.receipt.json",
+      "sha256": "cbe7056bd69438818a7a03d1c4e8009484da925cb099bee2d8f094171536fa17",
+      "bytes": 1163
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/failed_responses/205703-205802-100.geojson.20261125T180849205674.body",
+      "sha256": "eae7188b9c10554cd82fe62897d785b68367c9f72d792b573137104346fd75ce",
+      "bytes": 7060
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/failed_responses/205703-205802-100.geojson.20261125T180849205674.receipt.json",
+      "sha256": "5fcf811607e334994c2050c7287719719a0f40fe30fe80704f6dac4965536fc1",
+      "bytes": 1163
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/failed_responses/205703-205802-100.geojson.20261125T180856744775.body",
+      "sha256": "eae7188b9c10554cd82fe62897d785b68367c9f72d792b573137104346fd75ce",
+      "bytes": 7060
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/failed_responses/205703-205802-100.geojson.20261125T180856744775.receipt.json",
+      "sha256": "9d57007cf8ffbdce88b18df7207d3e0af750b487088f1f74a6ddd3147b1d66d0",
+      "bytes": 1163
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/failed_responses/205703-205802-100.geojson.20261125T180906165975.body",
+      "sha256": "eae7188b9c10554cd82fe62897d785b68367c9f72d792b573137104346fd75ce",
+      "bytes": 7060
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/failed_responses/205703-205802-100.geojson.20261125T180906165975.receipt.json",
+      "sha256": "28e3ad4ef7717e21a6b6ca4dc9e3616ef205c126fe888f820bec80d095cb0f27",
+      "bytes": 1163
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/failed_responses/205703-205802-100.geojson.20261125T180917294233.body",
+      "sha256": "eae7188b9c10554cd82fe62897d785b68367c9f72d792b573137104346fd75ce",
+      "bytes": 7060
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/failed_responses/205703-205802-100.geojson.20261125T180917294233.receipt.json",
+      "sha256": "d65ab382505a19091af8c17bffbb8083820276df8d034e0646e442c98f0eab2b",
+      "bytes": 1163
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/failed_responses/205903-206002-100.geojson.20261125T180849200809.body",
+      "sha256": "eae7188b9c10554cd82fe62897d785b68367c9f72d792b573137104346fd75ce",
+      "bytes": 7060
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/failed_responses/205903-206002-100.geojson.20261125T180849200809.receipt.json",
+      "sha256": "875085c2f2fb6d50ce72c4ce3a8697f3b5f0b415caa651accca148b2dacde02e",
+      "bytes": 1163
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/failed_responses/205903-206002-100.geojson.20261125T180856912548.body",
+      "sha256": "eae7188b9c10554cd82fe62897d785b68367c9f72d792b573137104346fd75ce",
+      "bytes": 7060
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/failed_responses/205903-206002-100.geojson.20261125T180856912548.receipt.json",
+      "sha256": "ea6d63e69cff73b01610c61dee8ae5c1f5287106ecbdb0f8b624d28ffff84510",
+      "bytes": 1163
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/failed_responses/205903-206002-100.geojson.20261125T180905800318.body",
+      "sha256": "eae7188b9c10554cd82fe62897d785b68367c9f72d792b573137104346fd75ce",
+      "bytes": 7060
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/failed_responses/205903-206002-100.geojson.20261125T180905800318.receipt.json",
+      "sha256": "6f54fc2fb8b5c09331968aaf85e89b978e4a5d885d796b5a3225500c7479472b",
+      "bytes": 1163
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/failed_responses/205903-206002-100.geojson.20261125T180917252303.body",
+      "sha256": "eae7188b9c10554cd82fe62897d785b68367c9f72d792b573137104346fd75ce",
+      "bytes": 7060
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/failed_responses/205903-206002-100.geojson.20261125T180917252303.receipt.json",
+      "sha256": "18c1cdc65aea5078c98b998a5d879fcf73a3c6d379d43f99523f33f8b607d637",
+      "bytes": 1163
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/validation.json",
+      "sha256": "a57ce83da18824e5e0aa6fdf14552c6a2fe3e42d1bbaae7a4ed413f1b782c4d5",
+      "bytes": 12049
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/commercial_power_count.json",
+      "sha256": "0e2c6e381a158cad5627c3373ac88f41b037463dab111a7d48746cb47e81fbd8",
+      "bytes": 13
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/commercial_power_count.json.request.json",
+      "sha256": "9377c27e8a30472dbe14cbee596d2a3b49d012c4dd4b0cafdfbdd4b7da1c90af",
+      "bytes": 554
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/count.json",
+      "sha256": "e12e3cce63556a91a72252ab26a0f8b33a233530ad50e87758b88d55aec368aa",
+      "bytes": 14
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/count.json.request.json",
+      "sha256": "7e78b295d526b67ecb6cb3cdcaa8301b7240110fea86dbdaa77dfe1a706abbfa",
+      "bytes": 490
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/derived/policy_screening.json",
+      "sha256": "bbd7a54277ad98722fc0af87659b2e4a21adcfc85c8e4d95a597cd4d3b4014fd",
+      "bytes": 5620059
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/energy_use_probe.json",
+      "sha256": "14a1e93a6d7e1dafa57d4f3d7a58e3746597bea31d02c961659ccd38a607cbf9",
+      "bytes": 975213
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/energy_use_probe.json.request.json",
+      "sha256": "2b41765634432cb95228c8158ba67b37dc0524e1b3aca9d0d0c1ef8a8805ade3",
+      "bytes": 705
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/energy_use_table/count.json",
+      "sha256": "39ec48ecc999248a7e31f58e71ae2cf5eb57938fa824d67b5aa602c5df44d230",
+      "bytes": 14
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/energy_use_table/count.json.request.json",
+      "sha256": "5b0f86a943f014b6618f97654901f1bf513917427dd837e4893f66911c7ecc37",
+      "bytes": 648
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/energy_use_table/energy_use_table.json",
+      "sha256": "461ef4f6106548ba61ac770ce2604787a3b88d6299f28b0373001c8400d40860",
+      "bytes": 1127260
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/energy_use_table/metadata.json",
+      "sha256": "d9faa51d22c1d60814e0dfaa99803a41d916d7ca8984bb2947047b3d7a225ce5",
+      "bytes": 3156
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/energy_use_table/metadata.json.request.json",
+      "sha256": "2bac2333a54c03cf165114a0392da3258c5199de8f311639584cf28074fde15b",
+      "bytes": 436
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/energy_use_table/object_ids.json",
+      "sha256": "60e4ae9c7df6292a3b73507f3f2957999b810112d119506241cd0d855e4968e1",
+      "bytes": 8979
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/energy_use_table/object_ids.json.request.json",
+      "sha256": "fe908ce098cc68d869e16b72b3af964d1990fc4b60bed33acd564a25d41846c8",
+      "bytes": 648
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/energy_use_table/pages/11650-22308-500.json",
+      "sha256": "6c59fabaa2ef483f269adbc20c1c8efeaceda021247ebcb451954f2332b3bcc7",
+      "bytes": 313515
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/energy_use_table/pages/11650-22308-500.json.request.json",
+      "sha256": "a9d96f033418e77fec798cf98a5c891e7c3642539cf2868aa34dd3271d080eb4",
+      "bytes": 3518
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/energy_use_table/pages/143849-169081-55.json",
+      "sha256": "2bfccb52bcaafb602e1e0df4871a086c41be275b0f4b39cb49693df210d76b68",
+      "bytes": 35609
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/energy_use_table/pages/143849-169081-55.json.request.json",
+      "sha256": "cfbaf709cc26b353ce4b413036b68f4bc628958bc67d219e72303e7520b1529a",
+      "bytes": 902
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/energy_use_table/pages/22374-141897-500.json",
+      "sha256": "edddc33e5ed2c1a83d2356ccfe1e07802c28f1f5e03499a4472148cb24005068",
+      "bytes": 315129
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/energy_use_table/pages/22374-141897-500.json.request.json",
+      "sha256": "f7a36d924faa39d4d198c0d8f2310e6be1f8f0e6a4b2d5fc237ad654600591a7",
+      "bytes": 3555
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/energy_use_table/pages/64-11627-500.json",
+      "sha256": "0b2ab659352468c1eb9fcfb968bf50c5d90cc85d22bb8ec6ffebb330ad0aef6c",
+      "bytes": 316720
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/energy_use_table/pages/64-11627-500.json.request.json",
+      "sha256": "a68c22ced0955221df17ff1065d5ec80b0d7e31f4cf74f283ef522e414f72a18",
+      "bytes": 3029
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/metadata.json",
+      "sha256": "06d339dac8c39e8deaa00df25d5a7e87f4869447dc2e45f9bb429994fdfe7f8e",
+      "bytes": 5465
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/metadata.json.request.json",
+      "sha256": "79294c94dc7420d09f227d2cb15e436756be736135c96fd416252b9bd3bdff1a",
+      "bytes": 435
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/object_ids.json",
+      "sha256": "3c684d7d9e69748d5bb5f110ba2906f722b3e66396c663319fdc84fbea4484f0",
+      "bytes": 8873
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/object_ids.json.request.json",
+      "sha256": "af1bf71b76cb287595dbc828b995545d005bc69f7429f311067b03894c451dbf",
+      "bytes": 490
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/overlay_attributes_probe.json",
+      "sha256": "277c5b1cd5e5918d9972dc02c90c31e0e16835a3092edd0716571e748fa58593",
+      "bytes": 18956
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/overlay_attributes_probe.json.request.json",
+      "sha256": "393caf15295b7a5df083d7775b34b45a6b2ad98880ca8c862c28ee752a7c39f1",
+      "bytes": 546
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/overlay_count.json",
+      "sha256": "593fb7a18dcb19999a056526e0f2f8e8379fee202193dc8217f963e2baa2a197",
+      "bytes": 12
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/overlay_count.json.request.json",
+      "sha256": "8815f442d179f9867cf8fcc4790c55d58defe226fb320e0fd29737d6fa798ea2",
+      "bytes": 490
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/overlay_metadata.json",
+      "sha256": "283ccec2ff0d0fca6d991089dd8ae28971083d9ec254c79025e3fd1be5e34b1c",
+      "bytes": 5463
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/overlay_metadata.json.request.json",
+      "sha256": "56236f5672fa96b38c06f88fad3462c0bea7fda6e7e9eef7da23334ff3c205ad",
+      "bytes": 435
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/permitted_use_metadata.json",
+      "sha256": "d9faa51d22c1d60814e0dfaa99803a41d916d7ca8984bb2947047b3d7a225ce5",
+      "bytes": 3156
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/permitted_use_metadata.json.request.json",
+      "sha256": "8521912d83e3791a1e770faa02636fcedea11a486b698e1b2cf797b8b1009892",
+      "bytes": 436
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/policy_count.json",
+      "sha256": "26ae13bdddd99e79eaa1c8c6a4b8d6ea0e442ed7fde03730e49aa04433abf4c9",
+      "bytes": 14
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/policy_count.json.request.json",
+      "sha256": "e1258ba9e4100b6b9345da477ef54e881fa49e70c058a5b756a4590804aaf3bb",
+      "bytes": 490
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/policy_metadata.json",
+      "sha256": "1e80b1cfae8b5898aaf7ad4b432d3db3d8d6fa4645e745a5b19d19818b5181d6",
+      "bytes": 4149
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/policy_metadata.json.request.json",
+      "sha256": "c00ca2681df741b30d7d065df9fe106da5b107f4a760c6c7de65169e12a9b0e7",
+      "bytes": 435
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/policy_table/count.json",
+      "sha256": "26ae13bdddd99e79eaa1c8c6a4b8d6ea0e442ed7fde03730e49aa04433abf4c9",
+      "bytes": 14
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/policy_table/count.json.request.json",
+      "sha256": "0da5e23924c4f0bcc6cfc8f6ff3823f7fc5eea86417f061cdc5c97e5b0581888",
+      "bytes": 490
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/policy_table/metadata.json",
+      "sha256": "1e80b1cfae8b5898aaf7ad4b432d3db3d8d6fa4645e745a5b19d19818b5181d6",
+      "bytes": 4149
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/policy_table/metadata.json.request.json",
+      "sha256": "f069d510d71cd9aca56e3480b9b8eff0b8f15f1558e0199b9baa8e3f2eda3841",
+      "bytes": 435
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/policy_table/object_ids.json",
+      "sha256": "8d2a277de44e581210765e06950303cd0eef8b4ac7d6bd4ceed105151dde769d",
+      "bytes": 6283
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/policy_table/object_ids.json.request.json",
+      "sha256": "5d9982bcf2ddebc04252fdf40fe229fc4bbc9f660f5d0f3b8bc456d89d3108a3",
+      "bytes": 490
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/policy_table/pages/1-546-500.json",
+      "sha256": "91f2d8b8290c1ff2678daa4307605a37a7890e5d6082060addf6e00483762c1b",
+      "bytes": 2689612
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/policy_table/pages/1-546-500.json.request.json",
+      "sha256": "73bd97c26bb35fe1e10775a484134b2c6b96d60229336b157f9214064606c14e",
+      "bytes": 2421
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/policy_table/pages/1094-26383-429.json",
+      "sha256": "e3b5eb0fb7fcd861d085ae807b588a30e1141813fc506265d20f969645bb6795",
+      "bytes": 2683016
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/policy_table/pages/1094-26383-429.json.request.json",
+      "sha256": "4a51f0951d3e4a94e0965e63ae07c599377388926cf531d94b4e20ce07c87524",
+      "bytes": 2772
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/policy_table/pages/548-1093-500.json",
+      "sha256": "8f65d5fdc7efa868bfe415a2428c08e9871c82c86c919a453f41618ffaabbdfd",
+      "bytes": 2686279
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/policy_table/pages/548-1093-500.json.request.json",
+      "sha256": "dc8531f1ad3d1134bd6e0f73352dc3cc495f50ed16e6977d4a382decf122c796",
+      "bytes": 2598
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/policy_table/policy_table.json",
+      "sha256": "99aa6ddab48dfce2973fcfac570822fe0165b09361cadae52bb4fa5e2a4b1348",
+      "bytes": 8293610
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/policy_table_probe.json",
+      "sha256": "843b93007774fa925420af6a3cf21d36520fa1a2d1737aa4113cf69ae27a70d6",
+      "bytes": 8052485
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/policy_table_probe.json.request.json",
+      "sha256": "c3a9abf6995bddfbb7f24bc34781f0ad75e29399f1a6991dda602b1c6bc94a7c",
+      "bytes": 548
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/reports/C1519.html",
+      "sha256": "ea24ee4875b7521ea9dfa0ff284b9440e0fdce54dcde690eaaaf65dafa6c707c",
+      "bytes": 63992
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/reports/C1519.html.download.json",
+      "sha256": "180e7c38904925f9a4dfabb3f95b25aaeef1a2dbf5e65cf1a131e22f2151dd21",
+      "bytes": 625
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/reports/C4382.html",
+      "sha256": "58377824b726cc51f50e45a5e91e44ec5a6c1cd3e2337eaf4f0183fcb6a7eaaf",
+      "bytes": 7425
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/reports/C4382.html.download.json",
+      "sha256": "ccfed66ee9ad68c27f056c90b622543f0d680d5b847fdea58893b5778c1de124",
+      "bytes": 624
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/reports/E2260w.html",
+      "sha256": "de7ee9096dc965cb8653bc9a4c05de40e58454f7ca9b6425792e815cbc27dea5",
+      "bytes": 58884
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/reports/E2260w.html.download.json",
+      "sha256": "a1d6b71d36ef6f4115d16408cb50e477ab10090979eb8259550a68702c0aba39",
+      "bytes": 628
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/reports/E2283a.html",
+      "sha256": "ea60fc8e20914e907eb940841d76188233bef79aff1ae4115cd9cc798940b680",
+      "bytes": 41474
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/reports/E2283a.html.download.json",
+      "sha256": "c942ca6e68f6acf3fb21c4d44b93bc86a89fbfab9a71ff435ef282ca7d315332",
+      "bytes": 628
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/reports/G362.html",
+      "sha256": "94940f55439cdbdc07632726981c00c35e9329dbb9afab8b4fda65f549337c9f",
+      "bytes": 38042
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/reports/G362.html.download.json",
+      "sha256": "fad53b64ca67053803afea143011fec58cf5b99c492dfde2bbed8574a3446f5b",
+      "bytes": 622
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/reports/G4200.html",
+      "sha256": "4582abc9e6f02dc65ea7e661f894fe20a394364b4d990b712f091a2263c716c2",
+      "bytes": 37470
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/reports/G4200.html.download.json",
+      "sha256": "f0b0a626e61c346920ecaebbbe1bd8de2b4891f822c89d90d7f4885bf4c3a9bc",
+      "bytes": 625
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/reports/P4428.html",
+      "sha256": "a6aed0c7b6c3349be1b91b0924ea2a7dcd167b23cd6a97f9063dccdb0c54ef5d",
+      "bytes": 9911
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/reports/P4428.html.download.json",
+      "sha256": "314f0b583af3146d561ac10e0a80711dfb428c605389be99cda1572c1b65722f",
+      "bytes": 624
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/reports/PW4202.html",
+      "sha256": "dc030e346ef76e4ed1075d750f6aa354e0dd2a03a42f1d362278a131a52e7902",
+      "bytes": 39669
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/reports/PW4202.html.download.json",
+      "sha256": "47defa9a38ff6b030608e2440b5e103167f76b511f9c5082e40ef5837b426ae4",
+      "bytes": 628
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/service_metadata.json",
+      "sha256": "08b7a28ea114d096836e939c954bdcbebd3fc1a0a87ffb52b267960affd690a6",
+      "bytes": 7303
+    },
+    {
+      "path": "data/screening/raw/2026-11-25/additional_crown/service_metadata.json.request.json",
+      "sha256": "7b860fc43a892da39defb51ac178f7333bd24084eb0d88d358f676c6241c2c61",
+      "bytes": 433
+    }
+  ],
+  "retained_bytes": 947617208,
+  "code": {
+    "path": "tools/screening/additional_crown.py",
+    "sha256": "4be0800b1dd8ced950edfa5867aeed62a971e92affd832078109990a9215117c",
+    "bytes": 19712
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Wellington–Dufferin Solar OSM Screening (20 m)",
+  "source_raster": "outputs/screening/2026-11-28-wellington-dufferin-osm-01/solar_status.tif",
+  "source_raster_sha256": "192d9ab9fae5b6ffc9e9dfafdd002b93251ce2e7cd6ed8167f6f0aa85340c613",
+  "minimum_contiguous_patch_ha": 5.0,
+  "display_crs": "EPSG:3857",
+  "display_bounds_epsg4326": [
+    -80.75177471309647,
+    43.699648176302816,
+    -79.99723319601445,
+    44.29797775168242
+  ],
+  "display_bounds_epsg3857": [
+    -8989246.441715045,
+    5419079.08716353,
+    -8905251.26425109,
+    5511671.3198896125
+  ],
+  "display_width": 1633,
+  "display_height": 1800,
+  "status_counts_display": {
+    "excluded": 2785019,
+    "sliver_below_min_ha": 15730,
+    "viable_rez": 94575
+  },
+  "output_sha256": "ab643567eeb1bbde355debafd70a061d019e19ea9ee1d44048013a89450103e9"
+}

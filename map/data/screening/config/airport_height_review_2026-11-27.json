@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-11-27",
+  "status": "interim_10km_study_buffer_selected_precise_local_height_fit_unresolved_not_applied",
+  "public_sources_only": true,
+  "map_or_completed_clustering_changed": false,
+  "authorities_contacted": false,
+  "interim_screening_buffer": {
+    "authorization": "User asked for a general adjustable buffer using the saved 2012 data and delegated selection of distance",
+    "selected_by": "assistant_under_user_delegation",
+    "user_confirmed": true,
+    "user_confirmation": "Okay, nice. Good work. So let's apply that and move on to the next, next layer.",
+    "wind_outward_buffer_m": 10000,
+    "distance_basis": "shortest_distance_from_saved_airport_polygon; include_footprint_and_points_at_or_within_10000m",
+    "source_scope": "all_saved_airport_types_including_heliports_hospital_heliports_seaplane_bases_and_unknown_status; include_nearby_sources_outside_analysis_boundary_before_clipping",
+    "applies_to_blade_tip_heights_m_agl": [200, 250, 300],
+    "inside": "exclude_wind_from_screening_candidates_under_study_assumption",
+    "outside": "pass_this_distance_check_only; retain_later_aviation_review; other_known_constraints_still_apply",
+    "solar_extra_buffer_m": 0,
+    "solar_airport_footprint_exclusion_unchanged": true,
+    "rationale": "Precautionary expansion of the previous 6km review proxy, selected as a practical adjustable screening assumption. Official research does not establish 10km or any universal airport radius as safe for these heights. 20km and 30km lack universal safety justification too.",
+    "height_dependent_distances_supported_by_current_evidence": false,
+    "buffer_does_not_correct_stale_or_missing_airport_geometry": true,
+    "regulatory_safe_distance": false,
+    "adjustable_later": true,
+    "sensitivity_record": "outputs/screening/2026-11-27-airport-buffer-review-01/Buffer Sensitivity.json",
+    "sensitivity_is_safety_validation": false,
+    "dnd_later_review": "DND publishes a 56km military-airfield consultation zone, not exclusion; relevant to checking nearby Borden and not an automatic pilot-wide no-build mask",
+    "source_ids": ["TC_AC601007", "CAR60123", "TC_TP1247", "NAVCANADA", "DND_WIND"],
+    "applied_to_map_or_completed_runs": false
+  },
+  "approved_study_choice": {
+    "airport_footprints": {"wind": "not_feasible", "solar": "not_feasible"},
+    "blade_tip_heights_m_agl": [200, 250, 300],
+    "height_basis": "maximum_ground_to_vertical_blade_tip_not_hub_height",
+    "user_height_selection": "Compare 200 m, 250 m and 300 m blade-tip heights"
+  },
+  "binding_height_method": {
+    "formula": "tip_elevation = ground_elevation + blade_tip_height; height_margin = lowest_applicable_binding_surface_elevation - tip_elevation",
+    "vertical_datum": "ground_and_restriction_surface_must_use_the_same_verified_vertical_reference",
+    "positive_margin": "passes_this_evaluated_height_surface_only_not_aviation_or_project_approval",
+    "negative_margin": "exceeds_this_verified_applicable_height_limit_for_this_height_scenario",
+    "near_limit_or_uncertain_geometry": "unresolved_until_accuracy_and_survey_review",
+    "missing_surface_or_unverified_applicability": "unresolved_do_not_invent_a_height_limit_or_infer_clearance",
+    "complete_design_review": ["rotor_swept_envelope_and_overhang", "construction_cranes", "instrument_flight_procedures", "radar_and_navigation_interference", "marking_and_lighting", "operator_and_applicable_local_requirements"],
+    "no_universal_airport_exclusion_radius": true,
+    "no_safe_distance_inferred_from_6_or_15_km": true,
+    "source_ids": ["TC_AZR", "TC_TP1247", "NAVCANADA"]
+  },
+  "notification_rules_are_not_height_permissions": {
+    "basic_tc_aaf_threshold_m_agl": 60,
+    "threshold_operator": "greater_than",
+    "wind_height_measurement": "vertical_blade_tip",
+    "near_aerodrome_guidance": [
+      {"type": "certified_runway_or_registered_runway_with_instrument_approach", "slope": 0.01, "extent_m": 6000, "origin": "nearest_runway_edge", "use": "notification_only"},
+      {"type": "registered_runway_without_instrument_approach", "slope": 0.02, "extent_m": 3000, "origin": "nearest_runway_edge", "use": "notification_only"},
+      {"type": "heliport_with_instrument_approach", "slope": 0.04, "extent_m": 1500, "origin": "nearest_FATO_edge", "use": "notification_only"}
+    ],
+    "near_surface_comparison": "object_top_elevation_and_notification_surface_elevation_in_compatible_mean_sea_level_reference; assigned_origin_elevation_depends_on_facility_type",
+    "routine_notification_alone_excludes_land": false,
+    "source_ids": ["TC_AC601007"]
+  },
+  "obstacle_classification_is_not_blanket_prohibition": {
+    "car60123_height_anywhere_m_agl": 150,
+    "threshold_operator": "greater_than",
+    "other_triggers": "include_OLS_penetration_and_over_90m_AGL_within_6km_of_aerodrome_geographical_centre",
+    "source_ids": ["CAR60123", "CAR60124"]
+  },
+  "height_scenario_findings": [
+    {"blade_tip_m_agl": 200, "exceeds_basic_tc_notification_threshold": true, "exceeds_car60123_150m_obstacle_threshold": true, "outside_footprint_local_height_fit": "unresolved_missing_verified_applicable_surfaces"},
+    {"blade_tip_m_agl": 250, "exceeds_basic_tc_notification_threshold": true, "exceeds_car60123_150m_obstacle_threshold": true, "outside_footprint_local_height_fit": "unresolved_missing_verified_applicable_surfaces"},
+    {"blade_tip_m_agl": 300, "exceeds_basic_tc_notification_threshold": true, "exceeds_car60123_150m_obstacle_threshold": true, "outside_footprint_local_height_fit": "unresolved_missing_verified_applicable_surfaces"}
+  ],
+  "solar_surroundings": {
+    "wind_height_scenarios_apply": false,
+    "outside_footprint": "actual_equipment_height_and_site_specific_glare_and_aviation_review_remain_required",
+    "wind_review_radius_inherited": false
+  },
+  "local_evidence": {
+    "inventory": "outputs/screening/2026-11-27-airport-review-01/Airport Inventory.json",
+    "pilot_intersecting_source_records": 8,
+    "source_records_within_30km_of_rectangle": 49,
+    "search_extent_is_regulatory_boundary": false,
+    "source_effective_date": "2012-03-28",
+    "source_status": "all_403_saved_records_unknown",
+    "current_operational_boundary_verified": false,
+    "local_binding_height_surface_geometries_verified": 0,
+    "minimum_additional_inputs": ["current_airport_and_heliport_geometry_and_status", "runway_or_FATO_geometry_and_applicable_approach_classification", "airport_specific_AZR_or_other_applicable_height_surface_with_vertical_datum", "current_instrument_navigation_and_radar_constraints", "survey_grade_turbine_and_crane_positions_heights_for_final_review"],
+    "operator_checks": [
+      {"airport_id": "CPC3", "finding": "York_Soaring_operator_has_2026_activity_and_two_grass_runway_information", "height_surface_verified": false, "source_ids": ["YORK_SOARING"]},
+      {"airport_id": "CPB2", "finding": "Groves_replacement_hospital_has_new_onsite_helipad_opened_2020; reconcile_2012_polygon_with_current_location; old_pad_closure_not_established", "height_surface_verified": false, "source_ids": ["GROVES_REPORT", "GROVES_ONTARIO"]}
+    ],
+    "terrain": {"product": "MRDEM_30m_DTM", "units": "metres", "vertical_datum": "CGVD2013", "vertical_epsg": 6647, "source_id": "NRCAN_MRDEM", "valid_parent_cell_centre_samples": 3960, "all_pixels_or_site_survey_verified": false},
+    "existing_6000m_wind_proxy": "saved_results_use_polygon_distance_review_mask; not_actual_AZR_or_notification_surface; unchanged_during_rule_review"
+  },
+  "worked_example": {
+    "purpose": "arithmetic_example_using_published_Waterloo_outer_surface_not_a_pilot_site_clearance",
+    "source_id": "WATERLOO_AZR",
+    "airport_reference_elevation_m_cgvd28_1978": 311.5,
+    "outer_surface_offset_m": 45,
+    "ordinary_outer_surface_elevation_m_cgvd28_1978": 356.5,
+    "regulation_high_ground_exception": "where_outer_surface_is_less_than_9m_above_ground_it_is_9m_above_ground",
+    "hypothetical_point_assumptions": "off_airport_point_within_this_verified_outer_surface_zone_with_ground_elevation_311.5m_in_same_datum; actual_point_not_selected_or_mapped",
+    "height_results": [
+      {"blade_tip_m_agl": 200, "tip_elevation_m": 511.5, "outer_surface_margin_m": -155},
+      {"blade_tip_m_agl": 250, "tip_elevation_m": 561.5, "outer_surface_margin_m": -205},
+      {"blade_tip_m_agl": 300, "tip_elevation_m": 611.5, "outer_surface_margin_m": -255}
+    ],
+    "all_applicable_surfaces_still_matter": true,
+    "waterloo_regulation_applied_to_other_airports": false
+  },
+  "sources": {
+    "DND_WIND": {"publisher": "Department of National Defence / Royal Canadian Air Force", "url": "https://www.canada.ca/en/air-force/services/wind-turbine-impact-assessment-for-industry.html", "type": "consultation_guidance_not_exclusion", "accessed": "2026-11-27"},
+    "TC_AZR": {"publisher": "Transport Canada", "url": "https://tc.canada.ca/en/aviation/operating-airports-aerodromes/airport-zoning-regulations", "type": "official_explanation"},
+    "TC_TP1247": {"publisher": "Transport Canada", "url": "https://tc.canada.ca/en/aviation/publications/aviation-land-use-vicinity-aerodromes-tp-1247", "type": "guidance_not_airport_specific_legal_surface"},
+    "TC_AC601007": {"publisher": "Transport Canada", "url": "https://tc.canada.ca/en/aviation/reference-centre/advisory-circulars/advisory-circular-ac-no-601-007", "sections": "4.3-4.9", "type": "notification_guidance"},
+    "CAR60123": {"publisher": "Justice Canada", "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-601.23.html", "type": "regulation_obstacle_classification"},
+    "CAR60124": {"publisher": "Justice Canada", "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-601.24.html", "type": "regulation_marking_lighting_and_notification"},
+    "NAVCANADA": {"publisher": "NAV CANADA", "url": "https://www.navcanada.ca/en/aeronautical-information/land-use-program.aspx", "type": "navigation_and_land_use_review_not_construction_permit"},
+    "NRCAN_MRDEM": {"publisher": "Natural Resources Canada", "url": "https://download-telecharger.services.geo.ca/pub/elevation/dem_mne/MRDEM_MNEMR/CanElevation-MRDEM-Product-Specifications.pdf", "sections": "6.2_and_6.2.1", "version": "1.2_2025-06-20"},
+    "WATERLOO_AZR": {"publisher": "Justice Canada", "url": "https://laws.justice.gc.ca/eng/regulations/SOR-2006-78/FullText.html", "sections": "1(2),3_and_Schedule_Part3", "type": "airport_specific_regulation_example_only"},
+    "YORK_SOARING": {"publisher": "York Soaring Association", "url": "https://yorksoaring.com/operations/", "type": "operator_information_not_regulatory_surface"},
+    "GROVES_REPORT": {"publisher": "Groves Hospital Foundation", "url": "https://www.grovesfoundation.com/REST/module-files/859/original/Annual%20Report%202020-2021.pdf", "type": "operator_foundation_annual_report"},
+    "GROVES_ONTARIO": {"publisher": "Ontario", "url": "https://news.ontario.ca/en/release/57934/ontario_celebrates_groves_memorial_community_hospitals_grand_opening", "type": "public_hospital_opening_announcement"}
+  }
+}

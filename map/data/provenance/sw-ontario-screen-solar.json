@@ -1,0 +1,27 @@
+{
+  "title": "Southwestern Ontario Solar OSM Screening (50 m)",
+  "source_raster": "outputs/screening/2026-11-29-sw-ontario-osm-01/solar_status.tif",
+  "source_raster_sha256": "fe022107b24efa4882e099d52f1aaa90f0fdc6c5b3ee214c023a0d1af94d1c43",
+  "minimum_contiguous_patch_ha": 5.0,
+  "display_crs": "EPSG:3857",
+  "display_bounds_epsg4326": [
+    -83.29807828116377,
+    41.66642955769588,
+    -79.3398847834156,
+    45.37851480735673
+  ],
+  "display_bounds_epsg3857": [
+    -9272699.65831739,
+    5111142.438930664,
+    -8832075.57368682,
+    5681309.037707444
+  ],
+  "display_width": 1700,
+  "display_height": 2200,
+  "status_counts_display": {
+    "excluded": 1034875,
+    "sliver_below_min_ha": 7087,
+    "viable_rez": 34326
+  },
+  "output_sha256": "c2b535b6e9d3626651aa6dafb252f8d87a8e375901171cb2f010ce903791bd9a"
+}

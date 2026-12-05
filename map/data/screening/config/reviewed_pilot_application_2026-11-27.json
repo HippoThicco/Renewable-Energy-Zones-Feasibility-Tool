@@ -1,0 +1,9 @@
+{
+  "review_record": "data/screening/config/rule_review_2026-11-27.json",
+  "screening_run": "outputs/screening/2026-11-27-wellington-dufferin-reviewed-02/run.json",
+  "clustering_run": "outputs/clustering/2026-11-27-wellington-dufferin-reviewed-02/run.json",
+  "status": "separate_pilot_verified_with_recorded_infrastructure_geometry_gaps",
+  "published_ontario_map_updated": false,
+  "current_pointers_changed": false,
+  "completion_receipt": "outputs/screening/2026-11-27-wellington-dufferin-reviewed-02/Completion Receipt.json"
+}

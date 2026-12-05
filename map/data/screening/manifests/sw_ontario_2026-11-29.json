@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "study": "Southwestern Ontario",
+  "public_sources_only": true,
+  "crs": "EPSG:26917",
+  "grid_bounds_26917": [
+    320000.0,
+    4615000.0,
+    630000.0,
+    5025000.0
+  ],
+  "halo_bbox_wgs84": [
+    -83.2,
+    41.62,
+    -79.38,
+    45.42
+  ],
+  "local_preparations": {
+    "boundary": {
+      "path": "data/screening/prepared/sw_ontario/sw_ontario_boundary.gpkg",
+      "bytes": 14737408,
+      "sha256": "1567d3309b80db87dcd3e70a18b1333b995b16bd6d30b8f3eb6e3ca58296d91f",
+      "municipality_count": 105,
+      "polygon_count": 123,
+      "land_area_km2": 37974.06,
+      "bounds_26917": [
+        323465.29,
+        4615766.4,
+        627622.65,
+        5022704.29
+      ],
+      "crs": "EPSG:26917"
+    },
+    "ggh_agricultural_land_base": {
+      "path": "data/screening/prepared/sw_ontario/ggh_agricultural_land_base_sw.gpkg",
+      "bytes": 25694208,
+      "sha256": "36f39bccee0beefb6ea38bd5304671ca9eb7e491fe62c651c20ca8c21a697cde",
+      "feature_count": 1593,
+      "source_feature_count": 2776,
+      "identification_counts": {
+        "Candidate Area": 1067,
+        "Prime Agricultural Area": 512,
+        "Specialty Crop Area": 14
+      }
+    },
+    "orn_major_highways": {
+      "path": "data/screening/prepared/sw_ontario/orn_major_highways_sw.gpkg",
+      "bytes": 1490944,
+      "sha256": "76c15b8051822bd46f79215895e87af07043de31ea7058536139081dc7b224c2",
+      "feature_count": 4804,
+      "partial_events_cut": 72,
+      "length_km": 4475.14
+    },
+    "canvec_stations": {
+      "path": "data/screening/prepared/sw_ontario/canvec_stations_sw.gpkg",
+      "bytes": 147456,
+      "sha256": "50d672461536d4e0a65e8d7e29b0b66c85d48bdafa9dff2cd9a309bc4a81431c",
+      "feature_count": 153,
+      "area_km2": 4.6857
+    }
+  },
+  "external_acquisitions": {
+    "ontario_osm_pbf": {
+      "source_url": "https://download.geofabrik.de/north-america/canada/ontario-latest.osm.pbf",
+      "license": "Open Database Licence (ODbL) 1.0",
+      "retrieved_utc": "2026-11-29T23:09:04+00:00",
+      "path": "data/screening/raw/2026-11-29/osm/ontario-latest.osm.pbf",
+      "bytes": 1016513032,
+      "sha256": "b636630b705e448590e97d4d86b05750fb08ef9728a748f0f7ce4ee871c90031",
+      "http_status": 200,
+      "etag": "\"3c96c208-661669b3c04f4\"",
+      "last_modified": "Sun, 29 Nov 2026 09:06:19 GMT"
+    },
+    "osm_sw_ontario": {
+      "path": "data/screening/prepared/sw_ontario/osm_sw_ontario.gpkg",
+      "pbf_source": "data/screening/raw/2026-11-29/osm/ontario-latest.osm.pbf",
+      "pbf_sha256": "b636630b705e448590e97d4d86b05750fb08ef9728a748f0f7ce4ee871c90031",
+      "gpkg_bytes": 416665600,
+      "gpkg_sha256": "e7a733bd4432cd5e687fcd88b0f1baa9dbec2c6320ff8041067868d43d1c8bb5",
+      "elapsed_s": 70.3,
+      "scanned_pbf_features": 12236774,
+      "sw_bbox_hits": 2704470,
+      "layer_counts": {
+        "occupied_landuse": 94916,
+        "buildings": 772388,
+        "aeroway_polygons": 351,
+        "water_polygons": 24570,
+        "wetland_polygons": 7315,
+        "wood_polygons": 48171,
+        "power_polygons": 269,
+        "major_highways_rail": 10478,
+        "local_roads": 254124,
+        "aeroway_lines": 504,
+        "power_lines": 1224,
+        "waterways": 94228,
+        "wind_turbines_points": 2159,
+        "substation_points": 204,
+        "helipad_points": 8
+      },
+      "wd_completeness_check": {
+        "wd_box_pbf_buildings": 15522,
+        "wd_box_overpass_buildings": 15522,
+        "wd_buildings_ratio": 1.0,
+        "wd_box_pbf_occupied_landuse": 2868,
+        "wd_box_overpass_occupied_landuse": 2868,
+        "wd_occupied_ratio": 1.0,
+        "wd_box_pbf_local_roads": 10811,
+        "wd_box_overpass_local_roads": 10811,
+        "wd_local_roads_ratio": 1.0
+      },
+      "extracted_utc": "2026-11-29T23:24:56+00:00"
+    },
+    "natural_heritage": {
+      "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open06/MapServer/22",
+      "license": "Open Government Licence – Ontario",
+      "path": "data/screening/raw/2026-11-29/sw_ontario/natural_heritage_sw_ontario.gpkg",
+      "gpkg_sha256": "ff85b38ce639044e97d7b657df70c470168588ca21fbfc982d72dc83828c1c35",
+      "gpkg_bytes": 37408768,
+      "source_object_ids": 1096,
+      "feature_count": 1096,
+      "retrieved_utc": "2026-11-29T23:25:32+00:00"
+    },
+    "soil_cli": {
+      "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis4/rest/services/AIA/AIA_Map/MapServer/29",
+      "license": "Open Government Licence – Ontario",
+      "path": "data/screening/raw/2026-11-29/sw_ontario/soil_cli_sw_ontario.gpkg",
+      "gpkg_sha256": "1d8174ab2dd1bef374d790db9aec2e28aa396442ffff5d8c76af518e6a7ebac0",
+      "gpkg_bytes": 187965440,
+      "source_object_ids": 53553,
+      "feature_count": 53553,
+      "out_fields": "OBJECTID,CLI1,CLI2,CLI3,PERCENT1,PERCENT2,PERCENT3",
+      "retrieved_utc": "2026-11-29T23:27:10+00:00"
+    },
+    "mrdem_slope": {
+      "source_url": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/mrdem-30/mrdem-30-dtm.tif",
+      "license": "Open Government Licence – Canada; includes modified Copernicus DEM data",
+      "dtm_path": "data/screening/raw/2026-11-29/sw_ontario/mrdem30-dtm-sw-ontario.tif",
+      "dtm_sha256": "60d92cb8ee7998c6726212d34ba69acf608ac5b7e56552e108df39f986ca4511",
+      "dtm_bytes": 304559900,
+      "slope_path": "data/screening/raw/2026-11-29/sw_ontario/mrdem30-slope-sw-ontario.tif",
+      "slope_sha256": "8b9023c648f32a36e19693c570961414a964b65342691c6fa5a657880d3b72b9",
+      "slope_bytes": 533546755,
+      "retrieved_utc": "2026-11-29T23:29:28+00:00"
+    }
+  },
+  "updated_utc": "2026-11-29T23:29:29+00:00",
+  "map_protection": {
+    "unchanged": true,
+    "file_count": 113,
+    "baseline": "data/screening/manifests/active_map_baseline.json",
+    "html_sha256": "c82020034dbc4687972ad1f6116af1cec50f5a3ba9d14db153c1b5ea9818d3cb"
+  }
+}

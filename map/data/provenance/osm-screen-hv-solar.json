@@ -1,0 +1,27 @@
+{
+  "title": "Huntsville Solar OSM Screening (20 m)",
+  "source_raster": "outputs/screening/2026-11-28-huntsville-osm-01/solar_status.tif",
+  "source_raster_sha256": "c2732ef1cd73c63c215e7e4e1c24ffb575fb263bfb2a5909d661cf9c8899ca65",
+  "minimum_contiguous_patch_ha": 5.0,
+  "display_crs": "EPSG:3857",
+  "display_bounds_epsg4326": [
+    -79.28275064385792,
+    45.280659841918606,
+    -79.15239704987893,
+    45.37266611123243
+  ],
+  "display_bounds_epsg3857": [
+    -8825715.430364348,
+    5665814.383362684,
+    -8811204.534659531,
+    5680382.184540854
+  ],
+  "display_width": 510,
+  "display_height": 512,
+  "status_counts_display": {
+    "excluded": 244333,
+    "sliver_below_min_ha": 1714,
+    "viable_rez": 3956
+  },
+  "output_sha256": "f5132177dacaad9584a8114afe67a656d1c6f6ec83d6fba0aca9ba29cca48832"
+}

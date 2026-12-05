@@ -2,6 +2,7 @@
 """Build the local, single-file Ontario REZ Screening Map."""
 import argparse
 import base64
+import hashlib
 from collections import Counter
 from html import escape
 import json
@@ -149,6 +150,41 @@ def catalogue():
         for item in entry.get("legend", []):
             if item.get("file"):
                 item["image"] = data_url(item.pop("file"))
+    current_siting = ROOT / "data/screening/config/current_siting_run.json"
+    if current_siting.exists():
+        current = json.loads(current_siting.read_text(encoding="utf-8"))
+        bundle_path = (ROOT / current["map_bundle"]).resolve()
+        if not bundle_path.is_relative_to(ROOT) or not bundle_path.is_file():
+            raise ValueError("The current siting bundle must belong to this map project.")
+        raw = bundle_path.read_bytes()
+        if hashlib.sha256(raw).hexdigest() != current["map_bundle_sha256"]:
+            raise ValueError("The current siting bundle changed after verification.")
+        bundle = json.loads(raw)
+        data["sitingBundle"] = bundle
+        results = []
+        for technology in ("wind", "solar"):
+            counts = bundle["cellCounts"][technology]
+            legend = [{"label": bundle["statusLabels"][str(code)],
+                       "color": "#" + "".join(f"{x:02x}" for x in bundle["colors"][str(code)][:3])}
+                      for code in (1, 2, 3)]
+            results.append({
+                "id": "siting_" + technology, "title": technology.title() + " siting results",
+                "type": "siting", "siting": technology, "group": "Ontario siting results",
+                "pane": "siting", "default": technology == "wind", "opacity": 1,
+                "publisher": "Derived locally from public Statistics Canada, Ontario and federal inputs",
+                "source": "https://open.canada.ca/data/en/dataset/edf21f3a-33c2-4602-9694-d6e1361692a9",
+                "license": "Source-specific public-data licences; see run manifest",
+                "credit": "Public-data Ontario siting screen · Statistics Canada · Geospatial Ontario · AAFC · NRCan",
+                "vintage": "Run 25 November 2026; source dates vary", "scale": "250 m regional analysis; no parcel clearance",
+                "note": " ".join(bundle["notes"]), "legend": legend,
+                "legendNote": "250 m cells · General Ontario profile · " +
+                    ("No green cells: required checks remain unresolved. " if not counts["3"] else "") +
+                    "Click a location for reasons. No scores.",
+                "check": f"{counts['1']:,} excluded; {counts['2']:,} uncertain; {counts['3']:,} potentially buildable cells.",
+                "relatedSources": bundle.get("sourceRecords") or [{"title": "AAFC annual crop inventory", "url": "https://open.canada.ca/data/en/dataset/89073037-d2fc-4a6d-9ce9-f0b1bcb48745"}],
+            })
+        data["layers"] = results + data["layers"]
+        data["groups"].insert(0, {"title": "Ontario siting results", "open": True})
     return data
 
 
@@ -172,7 +208,7 @@ def folium_map(data):
     )
     attach(figure, map_view, "rez")
     for pane, rank in {
-        "resource": 320, "screen": 350,
+        "resource": 320, "screen": 350, "siting": 360,
         "labels": 365, "planning-agriculture": 372, "planning-municipal": 376,
         "boundaries": 380, "grid": 410, "locations": 430,
     }.items():
@@ -243,6 +279,7 @@ def build(output):
         "BINDINGS": bindings,
         "LEAFLET_JS": text("assets/vendor/leaflet.js").split("//# sourceMappingURL=", 1)[0],
         "MAP_JS": text("src/map.js"),
+        "SITING_RESULTS_JS": text("src/siting_results.js"),
         "LAYER_PANEL_JS": text("src/layer_panel.js"),
         "COORDINATE_SEARCH_JS": text("src/coordinate_search.js"),
         "INSPECT_MAP_JS": text("src/inspect_map.js"),

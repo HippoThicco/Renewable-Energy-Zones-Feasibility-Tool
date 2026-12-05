@@ -16,6 +16,9 @@ const resourceNote = document.getElementById("resource-note");
 const coordinates = document.getElementById("coordinates");
 const legend = document.getElementById("map-legend");
 const legendContent = document.getElementById("legend-content");
+const sitingStore = catalogue.sitingBundle ? SitingResults.createStore(catalogue.sitingBundle) : null;
+let sitingControls;
+if (sitingStore) SitingResults.configureLegend(catalogue.layers, catalogue.sitingBundle);
 let resource = "";
 
 map.attributionControl.setPrefix(false);
@@ -57,10 +60,12 @@ map.on("moveend zoomend resize", updateOntarioFocus);
 
 const regions = {
   ontario: [[41.55, -95.35], [57.03, -74.24]],
-  southwest: [[41.75, -83.4], [44.72, -79.23]],
+  southwest: [[41.65, -83.20], [45.35, -79.45]],
   central: [[43.25, -82.1], [46.65, -77.55]],
   east: [[43.94, -80.02], [46.1, -74.23]],
-  north: [[46.1, -95.27], [57.03, -79.2]]
+  north: [[46.1, -95.27], [57.03, -79.2]],
+  pilot_wd: [[43.69, -80.76], [44.31, -79.99]],
+  pilot_huntsville: [[45.275, -79.29], [45.378, -79.145]]
 };
 
 function fitRegion(id) {
@@ -236,7 +241,8 @@ function geojsonLayer(entry, {attribution, ...options}) {
     return {
       ...pathOptions,
       fillColor: symbol?.color || pathOptions.fillColor,
-      color: symbol?.shape === "line" ? symbol.color : pathOptions.color,
+      color: symbol?.shape === "line" ? symbol.color : (symbol?.strokeColor || pathOptions.color),
+      fillOpacity: symbol?.fillOpacity ?? pathOptions.fillOpacity,
       dashArray: symbol?.dashArray || pathOptions.dashArray
     };
   }
@@ -414,6 +420,10 @@ function buildOverlay(entry) {
     opacity: entry.resource ? Number(opacity.value) / 100 : (entry.opacity ?? 1),
     interactive: false
   };
+  if (entry.type === "siting") {
+    if (!sitingStore) return L.layerGroup();
+    return SitingResults.createLayer(entry, options, sitingStore, (message, kind) => setStatus(entry, message, kind));
+  }
   if (entry.type === "geojson") return geojsonLayer(entry, options);
   if (entry.type === "raster") return L.imageOverlay(entry.image, entry.bounds, options);
   if (entry.type === "tile") {
@@ -456,6 +466,7 @@ function syncLayers() {
   opacityRow.hidden = resource === "";
   resourceNote.hidden = resource === "";
   renderLegend(visible);
+  sitingControls?.sync();
 }
 
 document.getElementById("open-sources").addEventListener("click", () => showSource());
@@ -464,14 +475,24 @@ layersMenu.addEventListener("click", event => {
   const input = event.target;
   if (input.type !== "checkbox" || !input.checked) return;
   const layerId = input.closest("label").querySelector(".rez-layer-name")?.dataset.layer;
-  if (!byId.get(layerId)?.resource) return;
+  const selected = byId.get(layerId);
+  const family = selected?.siting ? "siting" : selected?.resource ? "resource" : "";
+  if (!family) return;
   for (const node of layersMenu.querySelectorAll(".rez-layer-name")) {
     const entry = byId.get(node.dataset.layer);
-    if (entry.id !== layerId && entry.resource) node.closest("label").querySelector("input").checked = false;
+    if (entry.id !== layerId && entry[family]) node.closest("label").querySelector("input").checked = false;
   }
 }, true);
 let overlaySyncPending = false;
-map.on("overlayadd overlayremove", () => {
+map.on("overlayadd overlayremove", event => {
+  if (event.type === "overlayadd") {
+    const selected = catalogue.layers.find(entry => entry.siting && layerGroups[entry.id] === event.layer);
+    if (selected) {
+      for (const entry of catalogue.layers) {
+        if (entry.siting && entry.id !== selected.id && map.hasLayer(layerGroups[entry.id])) map.removeLayer(layerGroups[entry.id]);
+      }
+    }
+  }
   if (overlaySyncPending) return;
   overlaySyncPending = true;
   queueMicrotask(() => {
@@ -494,6 +515,9 @@ document.getElementById("region").addEventListener("change", event => fitRegion(
 map.on("click", event => inspectLocation(event.latlng));
 
 renderCatalogue();
+sitingControls = SitingResults.installControls({bundle: catalogue.sitingBundle,
+  selector: document.getElementById("siting-selector"), summary: document.getElementById("siting-summary"),
+  map, layers: catalogue.layers, groups: layerGroups});
 installContextHover();
 installLayerPanel();
 installCoordinateSearch();

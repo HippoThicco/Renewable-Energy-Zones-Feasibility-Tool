@@ -1,0 +1,4157 @@
+{
+  "schema_version": 1,
+  "pilot": "Huntsville footprint comparison",
+  "pilot_bbox": [
+    -79.28275064385794,
+    45.280704711684095,
+    -79.15238377570486,
+    45.37266611123243
+  ],
+  "download_halo_bbox": [
+    -79.29576516182166,
+    45.271501353853346,
+    -79.13932488160305,
+    45.38185500443539
+  ],
+  "public_sources_only": true,
+  "layers": {
+    "specialty_crops": {
+      "status": "ok",
+      "title": "Greenbelt specialty crop areas",
+      "geojson": "data/screening/raw/2026-11-25/vectors/specialty_crops/specialty_crops.geojson",
+      "sha256": "c4d45c39cd89c226a9498c126476f2a50232e2f45550bca19f61149da3beffa8",
+      "bytes": 544401,
+      "feature_count": 4,
+      "source_url": "https://data.ontario.ca/en/dataset/greenbelt-specialty-crop-areas",
+      "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open06/MapServer/19",
+      "license": "Open Government Licence – Ontario",
+      "publisher": "Geospatial Ontario",
+      "retrieved_utc": "2026-11-25T15:53:11+00:00",
+      "scope": "Ontario source layer / Ontario attribute selection",
+      "limitations": [
+        "Check current official-plan designations and project-specific LT2 requirements; avoid double counting overlapping agricultural datasets."
+      ],
+      "reused_from_manifest": "data/screening/manifests/vectors.json",
+      "historical_input_unchanged": true,
+      "coverage": {
+        "province_wide_query_complete": true,
+        "survey_completeness": "not_established_by_download"
+      }
+    },
+    "hydro_sites": {
+      "status": "ok",
+      "title": "Mapped electrical stations",
+      "geojson": "data/screening/raw/2026-11-25/vectors/hydro_sites/hydro_sites.geojson",
+      "sha256": "4038e401ef95315f4b7c256ae8e0d20cbcc28bfe3b527e8d1fb8f225908dc92f",
+      "bytes": 346373,
+      "feature_count": 395,
+      "source_url": "https://data.ontario.ca/en/dataset/utility-site",
+      "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open05/MapServer/10",
+      "license": "Open Government Licence – Ontario",
+      "publisher": "Geospatial Ontario",
+      "retrieved_utc": "2026-11-25T15:53:12+00:00",
+      "scope": "Ontario source layer / Ontario attribute selection",
+      "limitations": [
+        "Mapped station geography does not establish interconnection role, voltage or capacity."
+      ],
+      "reused_from_manifest": "data/screening/manifests/vectors.json",
+      "historical_input_unchanged": true,
+      "coverage": {
+        "province_wide_query_complete": true,
+        "survey_completeness": "not_established_by_download"
+      }
+    },
+    "clean_generation": {
+      "status": "ok",
+      "title": "Clean power stations",
+      "geojson": "data/screening/raw/2026-11-25/vectors/clean_generation/clean_generation.geojson",
+      "sha256": "63e2f9980837fb633eff4df2d02acc5f6000f2879f8ba2348b4f0e4add31906f",
+      "bytes": 176859,
+      "feature_count": 458,
+      "source_url": "https://open.canada.ca/data/en/dataset/65d3db23-b83c-4f49-ab93-65c59ee0e6aa",
+      "endpoint": "https://geoappext.nrcan.gc.ca/arcgis/rest/services/Energy/clean_energy_generating_stations_fgp/MapServer/0",
+      "license": "Open Government Licence – Canada",
+      "publisher": "Natural Resources Canada",
+      "retrieved_utc": "2026-11-25T15:53:13+00:00",
+      "scope": "Ontario source layer / Ontario attribute selection",
+      "limitations": [
+        "Historical 2016–2019 point inventory; points do not establish plant footprints or available capacity."
+      ],
+      "reused_from_manifest": "data/screening/manifests/vectors.json",
+      "historical_input_unchanged": true,
+      "coverage": {
+        "province_wide_query_complete": true,
+        "survey_completeness": "not_established_by_download"
+      }
+    },
+    "hydro_lines": {
+      "status": "ok",
+      "title": "Mapped power lines",
+      "geojson": "data/screening/raw/2026-11-25/vectors/hydro_lines/hydro_lines.geojson",
+      "sha256": "a0a9fe32fdc8b56d2882baa9cad66ed81962ee70fefb1756205fae2d8e5c6222",
+      "bytes": 6386053,
+      "feature_count": 2019,
+      "source_url": "https://open.canada.ca/data/en/dataset/f8e9fedb-a014-402a-ae16-679fa2c4f92a",
+      "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open05/MapServer/11",
+      "license": "Open Government Licence – Ontario",
+      "publisher": "Geospatial Ontario",
+      "retrieved_utc": "2026-11-25T15:53:15+00:00",
+      "scope": "Ontario source layer / Ontario attribute selection",
+      "limitations": [
+        "Mapped geography does not establish voltage, interconnection suitability or available capacity."
+      ],
+      "reused_from_manifest": "data/screening/manifests/vectors.json",
+      "historical_input_unchanged": true,
+      "coverage": {
+        "province_wide_query_complete": true,
+        "survey_completeness": "not_established_by_download"
+      }
+    },
+    "municipal": {
+      "status": "ok",
+      "title": "Lower- & single-tier municipalities",
+      "geojson": "data/screening/raw/2026-11-25/vectors/municipal/municipal.geojson",
+      "sha256": "5364d70982bf2552d45efd9086adf9a81be3189d8ba91bc13f2f627cd56926e8",
+      "bytes": 224126064,
+      "feature_count": 685,
+      "source_url": "https://data.ontario.ca/en/dataset/lower-tier-and-single-tier-municipal-boundaries",
+      "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open03/MapServer/14",
+      "license": "Open Government Licence – Ontario",
+      "publisher": "Geospatial Ontario",
+      "retrieved_utc": "2026-11-25T15:58:26+00:00",
+      "scope": "Ontario source layer / Ontario attribute selection",
+      "limitations": [
+        "Boundaries describe jurisdiction, not municipal support. WCO wind-opposition classifications are not added to this analytical source.",
+        "Raw geometry defects are retained; the preparation step must account for repairs or unusable records."
+      ],
+      "reused_from_manifest": "data/screening/manifests/vectors.json",
+      "historical_input_unchanged": true,
+      "coverage": {
+        "province_wide_query_complete": true,
+        "survey_completeness": "not_established_by_download"
+      }
+    },
+    "wind_turbines": {
+      "status": "ok",
+      "title": "Existing wind turbine inventory",
+      "geojson": "data/screening/raw/2026-11-25/vectors/wind_turbines/wind_turbines.geojson",
+      "sha256": "16eeb6aab1ff37498db52cca115f7be02196e093b8d0c4bc355ceb599a9bad94",
+      "bytes": 1500837,
+      "feature_count": 2712,
+      "source_url": "https://open.canada.ca/data/en/dataset/79fdad93-9025-49ad-ba16-c26d718cc070",
+      "endpoint": "https://maps-cartes.services.geo.ca/server_serveur/rest/services/NRCan/wind_turbine_database2_en/MapServer/7",
+      "license": "Open Government Licence – Canada",
+      "publisher": "Natural Resources Canada",
+      "retrieved_utc": "2026-11-25T15:54:56+00:00",
+      "scope": "Ontario source layer / Ontario attribute selection",
+      "limitations": [
+        "Inventory points are not turbine site certificates, complete noise receptors or current development boundaries."
+      ],
+      "reused_from_manifest": "data/screening/manifests/vectors.json",
+      "historical_input_unchanged": true,
+      "coverage": {
+        "province_wide_query_complete": true,
+        "survey_completeness": "not_established_by_download"
+      }
+    },
+    "agricultural_land_base": {
+      "title": "Prime agriculture, candidate & specialty crop areas",
+      "source_url": "https://www.arcgis.com/home/item.html?id=dcd2ec8a0da34f3fae280103a46b6a63",
+      "endpoint": "https://ws.gisetl.lrc.gov.on.ca/fmedatadownload/Packages/AgriculturalLandBaseGGH.zip",
+      "license": "Open Government Licence – Ontario",
+      "publisher": "Ontario Ministry of Agriculture, Food and Agribusiness",
+      "retrieved_utc": "2026-11-25T15:55:36+00:00",
+      "limitations": [
+        "This GGH2018inventory does not establish current agricultural designations in Huntsville. Zero mapped features is not proof of no prime or specialty-crop land; retain later policy review."
+      ],
+      "status": "ok",
+      "geojson": "data/screening/raw/2026-11-27/huntsville/vectors/agricultural_land_base/agricultural_land_base.gpkg",
+      "sha256": "f0a4798f70f9d9922bc2be56d5c924f5ed262bd85971a1caf00a8d9e0b9725b8",
+      "bytes": 98304,
+      "feature_count": 0,
+      "source_feature_count": 2776,
+      "source_spatial_reference": "PROJCS[\"MNR_Lambert_Conformal_Conic\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Lambert_Conformal_Conic_2SP\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-85],PARAMETER[\"standard_parallel_1\",44.5],PARAMETER[\"standard_parallel_2\",53.5],PARAMETER[\"false_easting\",930000],PARAMETER[\"false_northing\",6430000],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "crs": "EPSG:4326",
+      "source_archive": "data/screening/raw/2026-11-25/vectors/agricultural_land_base/AgriculturalLandBaseGGH.zip",
+      "source_archive_sha256": "66e4e4811ef920103ebe37b01a1c39e01cc40d7340e31aebf30e448571641c66",
+      "source_archive_bytes": 8846669,
+      "source_layer": "Agricultural_Land_Base_GGH",
+      "designation_field": "Identification",
+      "query_bbox": [
+        -79.29576516182166,
+        45.271501353853346,
+        -79.13932488160305,
+        45.38185500443539
+      ],
+      "pilot_bbox": [
+        -80.75,
+        43.7,
+        -80.0,
+        44.3
+      ],
+      "scope": "Selection from complete retained2018GreaterGoldenHorseshoe agricultural land-base archive; Huntsville is outside its regional coverage.",
+      "release": "2018-02-09",
+      "metadata": "data/screening/raw/2026-11-25/vectors/agricultural_land_base/metadata.json",
+      "source_metadata_modified": 1792786528000,
+      "transformation": "Native GDB read with all attributes; reprojected to EPSG:4326; intersects-halo selection only; no simplification, rounding, geometry repair or clipping.",
+      "geometry_types": {
+        "MultiPolygon": 1041
+      },
+      "invalid_geometry_count": 16,
+      "null_geometry_count": 0,
+      "empty_geometry_count": 0,
+      "actual_geometry_bbox": [
+        -80.99155830051001,
+        42.84305316608633,
+        -78.14415505830024,
+        44.784454768035964
+      ],
+      "metadata_sha256": "fb6af6d00daf50741e4df4549300386a70c5e9df9d8cbe090ee2d2b2f273e8d2",
+      "currency_note": "Retrieval date is not survey/current-condition date. Attribute date ranges describe their named source fields only; completeness and currency still require review.",
+      "format": "GPKG",
+      "columns": [
+        "Identification",
+        "Shape_Length",
+        "Shape_Area",
+        "geometry"
+      ],
+      "native_provenance": {
+        "id": "agriculture_historic",
+        "path": "data/screening/raw/2026-11-25/vectors/agricultural_land_base/AgriculturalLandBaseGGH.zip",
+        "sha256": "66e4e4811ef920103ebe37b01a1c39e01cc40d7340e31aebf30e448571641c66",
+        "layer": "Agricultural_Land_Base_GGH",
+        "feature_count": 2776,
+        "source_url": "https://www.arcgis.com/home/item.html?id=dcd2ec8a0da34f3fae280103a46b6a63",
+        "license": "Open Government Licence – Ontario",
+        "public": true,
+        "retrieved_utc": "2026-11-25T15:55:36+00:00",
+        "scope": "Complete 2018 Greater Golden Horseshoe native archive, not the former pilot subset",
+        "limitations": [
+          "Historical 2018 regional agricultural base, not current municipal designations or Ontario-wide absence evidence.",
+          "2018 Greater Golden Horseshoe planning snapshot, not current municipal official-plan confirmation.",
+          "Candidate agricultural classes are not automatically confirmed prime agricultural designations.",
+          "Outside the source's coverage, absent polygons do not mean agriculture is unrestricted.",
+          "A gap between mapped polygons does not independently establish land-use permission."
+        ]
+      },
+      "designation_coverage": "outside_regional_inventory",
+      "scope_status": "outside_source_scope",
+      "scope_note": "Huntsville lies outside this historical Greater Golden Horseshoe regional designation inventory. Missing local agricultural designations require later review; absence is not clearance."
+    },
+    "protected": {
+      "status": "ok",
+      "title": "CPCAD complete Ontario protected and conserved areas",
+      "format": "GPKG",
+      "data_path": "data/screening/raw/2026-11-25/additional/protected/protected_ontario.gpkg",
+      "layer": "protected",
+      "sha256": "3d6d1d531c3fce74dd202e3d2efdd51c4bad16ea4c0913e66ed58c19834f5d07",
+      "bytes": 316061,
+      "feature_count": 2,
+      "crs": "EPSG:4326",
+      "fields": [
+        "NAME_E",
+        "NAME_F",
+        "NAME_IND",
+        "PA_OECM_DF",
+        "IPCA",
+        "IUCN_CAT",
+        "STATUS",
+        "QUALYEAR",
+        "ESTYEAR",
+        "BIOME",
+        "LOC",
+        "O_AREA_HA",
+        "PARENT_ID",
+        "ZONE_ID",
+        "ZONEDESC_E",
+        "IND_TERM",
+        "MECH_E",
+        "TYPE_E",
+        "OWNER_TYPE",
+        "OWNER_E",
+        "GOV_TYPE",
+        "MGMT_E",
+        "SUBSRIGHT",
+        "NO_TAKE",
+        "NO_TAKE_HA",
+        "CONS_OBJ",
+        "AUDITYEAR",
+        "AUDITRES",
+        "PROVIDER",
+        "JUR_ID",
+        "MPLAN",
+        "MPLAN_REF",
+        "M_EFF",
+        "Shape_Length",
+        "Shape_Area",
+        "OBJECTID",
+        "PA_BIOME"
+      ],
+      "pages": [
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5649-5658-10.esrijson",
+          "sha256": "829cc8e1f56592b270bb4019427d106d376bc3b7c23bc000bb4f0b5595f9b267",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5659-5668-10.esrijson",
+          "sha256": "9554f030fa08691df368b204d7a3d8982a4787b01843dfee9052ecc60475ceb6",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5669-5678-10.esrijson",
+          "sha256": "34a28dda5b5b06dac6c2f0d0754aa3d7dbb4e7f7ce5c76f26c8f6d5da0960e43",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5679-5688-10.esrijson",
+          "sha256": "9fa48ef0687329d9915f89058fba22e7a674ab9eeb84f5ae97fdd30600b50381",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5689-5698-10.esrijson",
+          "sha256": "c4eee1e5864255a047f1a0bc8d62f77f9468a66552f2cf4efc1e7a599fe432c6",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5699-5708-10.esrijson",
+          "sha256": "35ca97e9914fc1d18b06935387a36ce01cfabf5bf761b9e2de0f069f259e057a",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5709-5718-10.esrijson",
+          "sha256": "ac1098c844141c6768575fec3ff2ae34800495a8255766baf19330bfb945aec6",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5719-5728-10.esrijson",
+          "sha256": "23fbb60ce1e8b4bf791d7e302bf8ed225b5f31e46778560874169766656b563c",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5729-5738-10.esrijson",
+          "sha256": "7f7aa29ac392c43f8dae6788395fa30ff8cd2f30230fc71dfa9e8872e4613090",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5739-5748-10.esrijson",
+          "sha256": "c7b551d80d01fb046b2303077485fe1ead4978bae6cca255c5d7b87d4e8cbb78",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5749-5758-10.esrijson",
+          "sha256": "78e46394b92cb7544e27c1600a4f1321b2e92f5a485102f3996d877e6fd65aa2",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5759-5768-10.esrijson",
+          "sha256": "045dff693df767cd30521393062102bf36fe35c417be763b6c42b2256b32170b",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5769-5778-10.esrijson",
+          "sha256": "978955956d3dca2153f25e6e554d1aff09774123b6c6e924bde0ca968ecb51ec",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5779-5788-10.esrijson",
+          "sha256": "b8899ec419bc4c82199159f97e56aa9f884644e9a9ed3c63ce90e1d41fb267b0",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5789-5798-10.esrijson",
+          "sha256": "28d55791b8458d89aec9b79dc55bba3faf7ceeafcb702f6de9f81b46a9500876",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5799-5808-10.esrijson",
+          "sha256": "e88b36b42dbca6314bc74ac32668296842fe8321093ad4e34f42ee03c1fcc7f5",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5809-5818-10.esrijson",
+          "sha256": "c07c83af213bfa69d4855e1962849bd4c4c869e305a074ba0a9a53cc0f26f58c",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5819-5828-10.esrijson",
+          "sha256": "c915e53cc7535fea6ad77f9f78132c08c34bc54696e341479dc7ba03482bf40a",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5829-5838-10.esrijson",
+          "sha256": "201c2c46697203a0a9eb4f4e9fc534f62d6df163cf635e1faa67772bbf20702d",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5839-5848-10.esrijson",
+          "sha256": "3af5a352a624567846df6a46a53fab10f7882bfdc0abe467fc3c65c9f47dbb92",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5849-5858-10.esrijson",
+          "sha256": "169732f3e0c4e9972a5c9ad8e8232cd19128afd3478b164c4257879bee9bd806",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5859-5868-10.esrijson",
+          "sha256": "04b532e3921b52fa59e1d9f0577c2368613dc71107825d84be19c4981938104b",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5869-5878-10.esrijson",
+          "sha256": "5bf7f6925a43dd117df5b781ea91cf09fc3b5049ef199ca64325ea5d2f92df9f",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5879-5888-10.esrijson",
+          "sha256": "c521903ebf5bdb849db1a65a0e3c586c35806f6d8db8d18a79894c6817e812f9",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5889-5898-10.esrijson",
+          "sha256": "a7a549efd49c138b4f5016145e1da3e0874d36717c3302da929c4867163aae44",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5899-5908-10.esrijson",
+          "sha256": "8acd9ae10ee44b56e77313c338885506a06ec4665f4ffa0193cfe3cb25c6b0f3",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5909-5918-10.esrijson",
+          "sha256": "f1209b3e24d30f634487a6fb206e5b885a057083eb1ee8ad0ba067f0588b6ce0",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5919-5928-10.esrijson",
+          "sha256": "efcfe2a20c7c78a3389ea00652c99e06d8c4d77795cb8e14f0cffd8b480e3842",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5929-5938-10.esrijson",
+          "sha256": "2effb97e4895556cdea77846a3ca9249dafd248317e6be5722c4391ac0a784da",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5939-5948-10.esrijson",
+          "sha256": "5ae138314d1763005962dd5b6a3561cf0bdc1a54ea6bdd748e1c84bfd2f04e59",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5949-5958-10.esrijson",
+          "sha256": "8cac58b5aae43e9d6aadf7096e21cd03422b44d1b4df7755bd3883e3e5c69861",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5959-5968-10.esrijson",
+          "sha256": "01231d805f2f88c1b63657f14555740fa57361d873622c4db5628f23b2db68b0",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5969-5978-10.esrijson",
+          "sha256": "8fbbf951cfe3d545c42090f14327aef0480cda5fd26a87a377231d4281e53f6d",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5979-5988-10.esrijson",
+          "sha256": "6953520464a8b3489714b086321ed72424d55493f681214ca62339a08dd43c87",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5989-5998-10.esrijson",
+          "sha256": "5ffc93e601a30acd9b2115c44b9f38001d7d15e8c2e378268f9d5b5de53c18a0",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/5999-6008-10.esrijson",
+          "sha256": "5f6561f3a3be685bf24b09b42987567be03699af71e79d6b8f3f04b0559d8d20",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6009-6018-10.esrijson",
+          "sha256": "394fe54be134ad40a6a18fc8d00be57106a3a10d5c0ba536ba828145a94c6286",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6019-6028-10.esrijson",
+          "sha256": "b7755cf53b2e12a061c122eb68dff5771352ae8ca5ca9edc07e5334eaaca87e7",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6029-6038-10.esrijson",
+          "sha256": "f4198e25b9198bbaf62f3844e875271a4becb3a012790d4a7efff2f5d0984a84",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6039-6048-10.esrijson",
+          "sha256": "597c0d379c8175d90fcec2443b8bc10916bb8e9d5c078b81d66636282ddc2166",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6049-6058-10.esrijson",
+          "sha256": "14bbbad5417fab94141706442c31d9c391a07e9eda5fdf83a7c188e2c745b31f",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6059-6068-10.esrijson",
+          "sha256": "414f1357af58687f22e178e28215d0982516e7d9ef3a8a91c93a8b250150aac8",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6069-6078-10.esrijson",
+          "sha256": "14d0f17c4bcd255a3eee7a61c026070b07a6bb174ae216dc31d9100bb3d8e5a0",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6079-6088-10.esrijson",
+          "sha256": "2059495e77e76ebb579a6b1094ed38895d870b4f8b5977c47cddbe2982eb5701",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6089-6098-10.esrijson",
+          "sha256": "6dcfb6c9cf8eed6f059e38aededa95a4c1a99de080a508a1871bd696ac5cf5d5",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6099-6108-10.esrijson",
+          "sha256": "e1d062ec29f2a287052e66139b4582a11746c3abade3f3b22cb7bd4d1128fd09",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6109-6118-10.esrijson",
+          "sha256": "ec6657b12e8649ee372d4293bb21e8e340e1614ab98b37b2e33fc4977a41f4cb",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6119-6128-10.esrijson",
+          "sha256": "3f263e0e1c35d531c47d959a8d1d79a5daaa64b9a47096b47d75a871d97f16fb",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6129-6138-10.esrijson",
+          "sha256": "8067f8cc1068b7ce81f2d431efc977e0f6ebc1ea47c3fd1982e9dee50241a708",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6139-6148-10.esrijson",
+          "sha256": "8e0be2a6612a5fcddc81d2635bde884e72c5a42e48b55841356fee4b1a8af38e",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6149-6158-10.esrijson",
+          "sha256": "2b9a06262efccab33b98bebf3bc189bea4d73eeed602790d58440c9be6b0f17a",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6159-6168-10.esrijson",
+          "sha256": "ce8e97d59ca5d2f797e06f9e8fdd5022c4004ed05dbe78a5f2d2765f6fd59973",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6169-6178-10.esrijson",
+          "sha256": "e9ba260962578df83d4a60443d0f956015e924972385710c2c37e7b06a561912",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6179-6188-10.esrijson",
+          "sha256": "6b07fe99a5c3ff4319d60e5737b711c53e356079d8b5489474a747e21f494f7e",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6189-6198-10.esrijson",
+          "sha256": "a948a949b0a74b56c799f281bb4a49ec3c445c62cb9548f11b211d0096e73da6",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6199-6208-10.esrijson",
+          "sha256": "11ae418bd704fedd7c692d11d13dc3edb28627bea8f82adbe6723d9338b64839",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6209-6218-10.esrijson",
+          "sha256": "9fac3540c28d2221d85cb50fa94ddb5ac22d0b177be09f12506be68b06175b1e",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6219-6228-10.esrijson",
+          "sha256": "50fcd3bbd1f69da4f28c18beb5d21bcb2ec53b8ff9b7cbab5a66f152aa1cb0fa",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6229-6238-10.esrijson",
+          "sha256": "2c50c51e9aa7d04310b86d103657d43174468a03b857b5390859b01e8e4dcefa",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6239-6248-10.esrijson",
+          "sha256": "4132fca4bc0b84369a347f4223e04b1cd75d2d10842f8833db03aaecf33b7f40",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6249-6258-10.esrijson",
+          "sha256": "3005be79b301262c4882ce9e10e85c7a25184ee14d97e9100b300f5fbfe6bf21",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6259-6268-10.esrijson",
+          "sha256": "11b8598a9f4ecf1e0c016c7e7c49a6809bf545e505e4cde3e95727e6feca5c91",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6269-6278-10.esrijson",
+          "sha256": "842df5a10f2776f0f72441d8663443a24b95404b3cd64c2c48a2be26398e1e73",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6279-6288-10.esrijson",
+          "sha256": "73fd1177010765eefccae2b1d4e6d13bbef449cdaf47832ebfd3dcd959f38354",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6289-6298-10.esrijson",
+          "sha256": "1a7eae6982107c53df4777d23b8be0f2e74b6f077ec48e3d7f709f66f1660660",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6299-6308-10.esrijson",
+          "sha256": "21421ab121bbfb7544231d4183d7d2cda313fc1ed5c7bcda7ea7eb55e7a65b34",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6309-6318-10.esrijson",
+          "sha256": "bbbda55e2202ff65af0288240ae5bd5bd5025e6038d8012ca291efa643d5a888",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6319-6328-10.esrijson",
+          "sha256": "c469b5590dd5216052236325ce38d3707f14fede06f91e6edf57571b56aee8e5",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6329-6338-10.esrijson",
+          "sha256": "bc6da800e7f57eebc79ac9381fa3816f4a90b81c24292663e8f510a570f8a825",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6339-6348-10.esrijson",
+          "sha256": "0dbb81cdbde4f2cc079f32468b9c3cef2e6b2c9ef6ffcd8050692f1eb114f0ff",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6349-6358-10.esrijson",
+          "sha256": "dbff652e6ec160fe3280b8e9de1d9be588d6b1052f674ff3c591d256e1f7d20f",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6359-6368-10.esrijson",
+          "sha256": "a9ae5112205a3b533686fb4db3acb0ccfdedefbad008638ca5617d672e5e2e42",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6369-6378-10.esrijson",
+          "sha256": "2d5a33407cfccfbfa0c300d7ad0f9d750c5f872bbc926da5535a18cbafa5a811",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6379-6388-10.esrijson",
+          "sha256": "1fc3820643ee7a713d35086da85416812851d945e8cc7db6fe33bf47d3d84c84",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6389-6398-10.esrijson",
+          "sha256": "8be250f3df4b059f0cf56cbfba6b3c0239f56d490244d6e3e1e72475714aa883",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6399-6408-10.esrijson",
+          "sha256": "7106eb3c80191cb5db8d502827eba8f8d32b6d40e8ac6723b8e002078df09cff",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6409-6418-10.esrijson",
+          "sha256": "f896d353bc3b31666703e7433d4dcdf557aec0d09bcbb594a24ae50e9ae677f3",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6419-6428-10.esrijson",
+          "sha256": "fb9c36a9315d66252941c826ec21d6c4d0cc5442903b8730e204c4d98d89fbbb",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6429-6438-10.esrijson",
+          "sha256": "a3e7a8bfe2c81d378be08a4ef4e7d595db621ab05f8b18c23d64089edd2fea56",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6439-6448-10.esrijson",
+          "sha256": "4de92e1d86a7f1e7fbdf7f53d046e9c3b1b5fedd8028041ef1f72fe66dac7859",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6449-6458-10.esrijson",
+          "sha256": "d9ad0a0025bd24d634bf4ff310ebe056a45ba33044ff8b38ced44594e1339484",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6459-6468-10.esrijson",
+          "sha256": "5f06c697f194686004c919462c4a2a1858903be994238c92dc377836f7cacbe5",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6469-6478-10.esrijson",
+          "sha256": "cabd1ed2db9c0d1166d59fbd8b9d8573ebd6ed71e0f90473a108aafb8d8300e4",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6479-6488-10.esrijson",
+          "sha256": "a6a9590d281aa855435b438491fb26acfb778b5e53508c5e58a4e10e6e8f1290",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6489-6498-10.esrijson",
+          "sha256": "fe6f4b09fb6de4b6964ce73fc9440e3dd8f7417d51275f39101c5988069d251f",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6499-6508-10.esrijson",
+          "sha256": "2832a13ff564e18a45674012963a83442681664aff58529267ac868656116057",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6509-6518-10.esrijson",
+          "sha256": "101d35ec64bacd7f1088b81433d3aebb214be584065d765d14b1ae45055f877b",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6519-6528-10.esrijson",
+          "sha256": "2f6f29fe6716cd8797f043371b08da63db427381f3a33d4595892527666367bb",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6529-6538-10.esrijson",
+          "sha256": "3af49c43b4d29f61a9d71088185ce58f970b42cbca9a6937df7c1e987ae7cf27",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6539-6548-10.esrijson",
+          "sha256": "c977248477923412e08081c1537d07af9cb0ec7a962e486a7700c6878e28b123",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/6549-8363-10.esrijson",
+          "sha256": "0b10730d5112da960dd5a11e6c08e616a8201777281edb658483a380245ad110",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/8403-8867-10.esrijson",
+          "sha256": "494140c4adf09a8ee537f6f12db53a746e065c982a882bbc5a899069a77779e6",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/8904-9385-10.esrijson",
+          "sha256": "01fe248d071ad597b7d376257c5525476b7e7eb31d014fa1097e299c90d235ca",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/9503-9816-10.esrijson",
+          "sha256": "6f484ae457b85c7739e8c16663d8b06d496f664326802e828f20a2ea6e839756",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/9853-10200-10.esrijson",
+          "sha256": "e888a95612f55808d0a6619d550f5ffc307b6c371c51416f5577d1a6d819b97e",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/10201-15879-10.esrijson",
+          "sha256": "fc16b9359bca4d3eb14e25e91050ec03eb6e0025d3b7b62ca409fe0128094587",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/15880-15889-10.esrijson",
+          "sha256": "fbd8204ffe2ea6dca1f4c4249c0cc42f43c29b1f583b2dbb08b04de585f08a6e",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/15890-15899-10.esrijson",
+          "sha256": "1425eafcca93957514b407e8c4a055f7694d677bedd2b07adb5efd5ef7bd4165",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/15900-15909-10.esrijson",
+          "sha256": "3ae74083f7475d201c247802c588c1136c71e91556851a5d872971adbca2f659",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/15910-15919-10.esrijson",
+          "sha256": "263cde6a4c1b717c4fa010d93329e282d7f75036655ad25e634c3f703407cd47",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/15920-15929-10.esrijson",
+          "sha256": "b018c3726ba955029babc74edc2455b59ff776e697fb868321d066275e61ec03",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/15930-15939-10.esrijson",
+          "sha256": "3786d04f1428601d0e836199e677c78ec48b53f573d49f02969d73c1ac04e278",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/15940-15949-10.esrijson",
+          "sha256": "746560cd42397c61bea4c2c57d7e71f21db8a8b78dcf038735bce485e8a7fe3c",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/15950-15959-10.esrijson",
+          "sha256": "17e28818502ddca95eb8b13ffc37f4e95b7e9f731937394dae7fbfb2b1041be4",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/15960-15969-10.esrijson",
+          "sha256": "ccc33ca94318f34c5cf9178ce335bd149f181898d7ae276fcddc96c156b8bdce",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/15970-15979-10.esrijson",
+          "sha256": "e9d16772492922a4305854778055c25935bf90b0085bed316f9d368f3c0e9b62",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/15980-15989-10.esrijson",
+          "sha256": "15c209381d5cb23eeb4ff23e73270913f83f8b8b8de3fcff3dd3289a4d135c14",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/15990-15999-10.esrijson",
+          "sha256": "5b81424c9e56bd9e3229de30b82b36d2630305ce66303188328a0be9d0255cea",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16000-16009-10.esrijson",
+          "sha256": "aefd19464177f956f3a4353be86e2e917e304fadd3ed10755947b24a901d0f88",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16010-16019-10.esrijson",
+          "sha256": "5c63d45f7dd8e36dd08fdb40206e509af6908bf00d9278521b937ae80c089b4d",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16020-16029-10.esrijson",
+          "sha256": "d9c7b9971ada037613d56a47bc6b8a1f2cec3d1a315589825dae02a3e559d65a",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16030-16039-10.esrijson",
+          "sha256": "8a992c35560d7bb531edd24af4767195be38f071ce6d246a2abfef5107d6a32f",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16040-16049-10.esrijson",
+          "sha256": "27d6312480326f9333e3c4d89f27eaffca543f6083534818bcdaa45ee0a516f6",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16050-16059-10.esrijson",
+          "sha256": "9aee724eb9f6a31b9132f8379ec6b1ae9b7ce548cfb6945e4b9da42661e91460",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16060-16069-10.esrijson",
+          "sha256": "c123b89392152af7f934272f7b91728963020f3064eb402092940217894bc62d",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16070-16079-10.esrijson",
+          "sha256": "499b5061b5e5341309126f69459fa78c9145a7bd7bb1c7d2011ff0e241c68a86",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16080-16089-10.esrijson",
+          "sha256": "1dbbabdfecab5f4280a5e78eb11adb5066638439229260be42c08df3f63ad5f5",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16090-16099-10.esrijson",
+          "sha256": "039ffb4e4cceed157963cabf5e7d6ca2904edab30b442623cf436784402e582e",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16100-16109-10.esrijson",
+          "sha256": "320c1581a78a561daf22e465f71a5e082e63b49488ed04b036e91662b0f669d1",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16110-16119-10.esrijson",
+          "sha256": "0bbdf1eb963c0f283990f7a958151fcff37146ed2e10acc41ea51f30d1ef28ad",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16120-16129-10.esrijson",
+          "sha256": "a87c914f2de46ffb4f227d43c1fb609dca20081b47864bb44d7bb1221b2565d9",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16130-16139-10.esrijson",
+          "sha256": "2b851146ca1664266c68193d1dea180df502bfde3ada536053cea4eacc48d663",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16140-16149-10.esrijson",
+          "sha256": "b59f3734b2b908feafb72dc03836b2034408e4ee4f70299f5fffdc649ff6df13",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16150-16159-10.esrijson",
+          "sha256": "fb6f1ee5d7ac761c4804049ebbe10a1669ce19d617d6ed5b66b4d423b3fb26ab",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16160-16169-10.esrijson",
+          "sha256": "0a46db2a3f44285926c350a62d0b41fab34bacb8fb08c8803375930eefce3759",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16170-16179-10.esrijson",
+          "sha256": "ebdd3d404b3e29c3a4c6f927453fad953ab5e0360cea66fcefa28015e8fa599f",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16180-16189-10.esrijson",
+          "sha256": "aedb0f7a113b96f1f0d788c53dab72d527c5166a036d4f3edf623f4918ca14de",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16190-16199-10.esrijson",
+          "sha256": "c4da991191305a8a42e13343b9b4ab8751cc13281c944e4abb672bfa92973df9",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16200-16209-10.esrijson",
+          "sha256": "5812c7b72aacd35441da2944df9d79d4147d6a85c000730dd2efe0d6515c16f5",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16210-16219-10.esrijson",
+          "sha256": "0da7131492213233652fc7cb6de22208acc17ec618cadc0d1f449bf627e43c6c",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16220-16229-10.esrijson",
+          "sha256": "27be74ed0171913babee717976e7f94de2feca35cf9e0cd64d85172060f11aa0",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16230-16239-10.esrijson",
+          "sha256": "291763a65e70b4ac2575463bac7f4660b55c33e41e29b45fae7f7bbddeb69afd",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16240-16249-10.esrijson",
+          "sha256": "c2739466f64f4cf17da0c610935c5264af43a5f2d4d9a0a9b7626b5d0c1143e0",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16250-16259-10.esrijson",
+          "sha256": "c98f11a4667d3204285eec05133c2d44e9ca0adb7d423b89c5d9d38fcf64df0a",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16260-16269-10.esrijson",
+          "sha256": "9eb0b7dd3222653aa8dcd6803e6525fcfed48709fe2a7c87d0f1247d0ba1ce73",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16270-16279-10.esrijson",
+          "sha256": "2113bb756c171b1a875d4d1b3d8fb26edcb4b977ab6eb3f0f5cc6ea2beb562a9",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16280-16289-10.esrijson",
+          "sha256": "a7f295303af5f9a310bb08de033933d2619cfab843bab126e49707e2bf3c6701",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16290-16299-10.esrijson",
+          "sha256": "f18e815d31f6a3bf54feecb2f89652c3fbd5a713d9f49a62a438c94517590e9e",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16300-16309-10.esrijson",
+          "sha256": "f507292e5a398cd5502f2987c60cf4ccd0e2c32539dbb7b450101f39818d1e94",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16310-16319-10.esrijson",
+          "sha256": "426ec3943d6486d7809b23b41d0cec5ace90e948c4d44507bd8a061614d87116",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16320-16329-10.esrijson",
+          "sha256": "c9f5a1a35a5446cb21fbc7cc29a9356dc8edd4d0f3c7b64bba044e42487753c8",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16330-16339-10.esrijson",
+          "sha256": "519316cd318b11e7c1d180ea807d72e75f9468870706aa6e6b65ef628528a26f",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16340-16349-10.esrijson",
+          "sha256": "777b6af84222ca1ee1d812483564c6de7c3649602e234e8b2e9e3266a63e2d14",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16350-16359-10.esrijson",
+          "sha256": "4c72a4f33d53cf7702957154d497ff7bb5ace5d79779f90c47993f9cef43c1ca",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16360-16369-10.esrijson",
+          "sha256": "c8419e54fd9d0244ad5e7d18894854d5b820cf04a5995613a7391dd0ec707d51",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16370-16379-10.esrijson",
+          "sha256": "acbe198ee2aced99bab023d08829ec450b0ff516f348182a033c2a564c349e66",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16380-16389-10.esrijson",
+          "sha256": "201cca64a9227914a4fb1ec1f43676b5423112e56e95e867a89a6e57f1715831",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16390-16399-10.esrijson",
+          "sha256": "69350be43bacb2461af7dadcb88bfe1ff9e0f3378ee628d14f66d34f12a6b24f",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16400-16409-10.esrijson",
+          "sha256": "12323568d2832a37a1d559541e5e410f23bfdcc1781cd4723600c79af4657af0",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16410-16419-10.esrijson",
+          "sha256": "f8d5c070bfbbc636003285cdc6d6112ed7535106652a1551d1383dd750645e3b",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16420-16429-10.esrijson",
+          "sha256": "118e7ea3397983a6c5fd9aade4cb89483756016cfd33b794e93bc46d01bf72ae",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16430-16439-10.esrijson",
+          "sha256": "f9714ab66b18018704c9694eb3326141a347e79ac0f6f6116882c711b0638644",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16440-16449-10.esrijson",
+          "sha256": "6f9a75bce24f09b3cbc1d11d0be558529a0605ca7f28b71d15fd88fcac75fc11",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16450-16459-10.esrijson",
+          "sha256": "523a01afd318e3ec89ece87e7c7bbde833f2db81b16e0abf153e247c57473ddc",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16460-16469-10.esrijson",
+          "sha256": "b457c20fb694fe6efa82db55c720558f3c014a61190be3ea8454eaa89dd2ba81",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16470-16479-10.esrijson",
+          "sha256": "d519a4b6b9a76865b7050ad9b266de005fca68a00fc3207f6686d2e9462cd71c",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16480-16489-10.esrijson",
+          "sha256": "bfd186d83b29572c9f9fa5596eddbef90de32d0ee572c5e757a2c8815d1247fc",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16490-16499-10.esrijson",
+          "sha256": "ac1bd166d826ff0f57ec40df9dba1b77492f4e48df87e312e192c8fe25cac564",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16500-16509-10.esrijson",
+          "sha256": "01997fc926597a645c0cd2239aecbeff10dc96fc34e44a2276fadac5d2301969",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16510-16519-10.esrijson",
+          "sha256": "c084718110adb290190e5c9d964f6ca9cb627e157a7852cd4ac3838ed4def903",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16520-16529-10.esrijson",
+          "sha256": "7e5e5c0972c9c3e9357635bea7552e8100ddb352526f8748c066a05484779cb3",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16530-16539-10.esrijson",
+          "sha256": "461be7250e2779dd52024a1ed18279e22dcfb1ec8d20163df7f66e9856307bb9",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16540-16549-10.esrijson",
+          "sha256": "70b26f3e1774ae6d87fb9b05acd862f90c4670ceba6b5b56d84a0f4f2dbfd3b1",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16550-16559-10.esrijson",
+          "sha256": "f705bc23ac6989afc492b9d15403cbea41fff15e3f6f4adc6168e35eefb11219",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16560-16569-10.esrijson",
+          "sha256": "dfeca53672c4eb261063855fc094787782eb07084a42ae2d74a7216e8e0867e5",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16570-16579-10.esrijson",
+          "sha256": "d6619193e71e3d40570a2449baca9dc3b0629175c88bef18080ba7033a485206",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16580-16589-10.esrijson",
+          "sha256": "b1c93892d74bae05e2803c6f25c64515051e327449d6591e8ef74ebb6013477f",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16590-16599-10.esrijson",
+          "sha256": "ab3a4598463a0d1f0dcc52b460fb07e03babb3f0ec5243fd815e72e135092ac6",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16600-16609-10.esrijson",
+          "sha256": "b3ebad5847764c41d684ab63da88e3cb3462471103ae8ab91751204152a70e85",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16610-16619-10.esrijson",
+          "sha256": "c59810338112af9c144c9c6c9731b3decee870d6296de0143e251fd3252b14ad",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16620-16629-10.esrijson",
+          "sha256": "6c3187551d714fdf77e62bc063755d8562ab9712790075fc6efdda2554b5155e",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16630-16639-10.esrijson",
+          "sha256": "ac1b5143b06ddbdeeabe50528096e2d3cbbc1726c881b76dde140be78961639b",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16640-16649-10.esrijson",
+          "sha256": "2673fba1e88f1ac42419b29ec710055ec38cdf53159a34ec62eada49cafde4dd",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16650-16659-10.esrijson",
+          "sha256": "205f7833086a7142d6491ede8124e1dc220c6953be7817af3f64f071f66458b4",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16660-16669-10.esrijson",
+          "sha256": "aeadc51809d0590e9b091c16275b371b744ed162ea108c060650c5258d6ebd79",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16670-16679-10.esrijson",
+          "sha256": "11bbb5d8ab6d1309b49b3edc6329597b41b176316c3ad18daab908b316cd4ba4",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16680-16689-10.esrijson",
+          "sha256": "c7487e5fffd381c45215d87ed7ac768758f9fc282f7c769eec1ab309040d53fc",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16690-16699-10.esrijson",
+          "sha256": "26bb8f08739b0d30318b5579945976e8831ee7c6af52473c194fc5d48ce269b9",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16700-16709-10.esrijson",
+          "sha256": "60171696c44f0f8b7241cdb983c7a93c02e3f15938d87024a6cbbe5fc27337e4",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16710-16719-10.esrijson",
+          "sha256": "cba6e8f1f2b4e9ade3ea233d32ac527069a8782a4c38eaef69e2f1438c0fb00a",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16720-16729-10.esrijson",
+          "sha256": "d3a4820f3df58246ceab5d6640a251a320c21b2b4ead0342150785f27e7ef5b8",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16730-16739-10.esrijson",
+          "sha256": "b47792b3cb3a8d33ade6a3932de619b9fa521ccfb15bc41458a291e2526c63cf",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16740-16749-10.esrijson",
+          "sha256": "d37f18ada9e79af6325390d5eaa337f843a302b6e2c880aa8196af2cffe68c9f",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16750-16759-10.esrijson",
+          "sha256": "51a515d5d0611990402dd8fb11d10c42c3bcdfd173e7c1830ece2346cd209a88",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16760-16769-10.esrijson",
+          "sha256": "a7b0dbd8b1c55ffb06ee0df3dda37340847f5c13e90bed37f02d6343a2d673f5",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16770-16779-10.esrijson",
+          "sha256": "ab1cf0ca5eee2328bb4c6c0e86b64db545deae481c48d72df43f92b48e018f0c",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16780-16789-10.esrijson",
+          "sha256": "4513fa00cc1132de35abf750ac275e58a9f136fde578d576764cb4b3ec79792b",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16790-16799-10.esrijson",
+          "sha256": "71831d8829c5071bca7126d116b362002698798dade87e775d2d2b77bb213245",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16800-16809-10.esrijson",
+          "sha256": "dc5c8866853d09eaeaa48ce1a2ccf848e197857d11998d358084a68b0e7e2ef3",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16810-16819-10.esrijson",
+          "sha256": "b4b1f665e7f033b5f09d1c3c03f5d71e0afe846c339ef9384470b37d00853822",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16820-16829-10.esrijson",
+          "sha256": "98c9c0596cc2896639cbb822d96fd8257f83c9daa52388df3d00168edd7d47a3",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16830-16839-10.esrijson",
+          "sha256": "a8949c37fef6a6deaf5a8dad1f167cd1e9c5e36d7795ac3663256bd1cf1b2b1b",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16840-16849-10.esrijson",
+          "sha256": "f4baf524520fc5500f6800ba72d9ac0caf9a441ab2b20445b40f98b0e0668c4c",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16850-16859-10.esrijson",
+          "sha256": "adabb743bad9ad55668e4c79890935ff362f7b075aa10327eb73b560b2319d04",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16860-16869-10.esrijson",
+          "sha256": "195df7c01b3f6faa42bd62e25c050fde3b8a14be56f1912dca32d4e6e1281970",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16870-16879-10.esrijson",
+          "sha256": "a5d5b912f6b02e698a77e3010131c8f1c6c77b3c0ee78a31f5eca820af60015b",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16880-16889-10.esrijson",
+          "sha256": "37fb3e5af06df8fe55cd47400d97643b36627e8da301f64ff9738c7bd32844c6",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16890-16899-10.esrijson",
+          "sha256": "758876fe8fd02402a2e826231098ef75f0835a6264f1c18fe25ac990518e7166",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16900-16909-10.esrijson",
+          "sha256": "b8facda254dc21752afbf056489945d8679342bc69cbba28bd86bfe4d9f693b7",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16910-16919-10.esrijson",
+          "sha256": "1956e60a849a046949c485441c4a0a21ce462d1c839b2900cd042ae0a629d4bb",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16920-16929-10.esrijson",
+          "sha256": "37867d327d435b7c007887968677bcf5063e7e2687daea95c2fa0590c5d1c1c0",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16930-16939-10.esrijson",
+          "sha256": "96771ff5f81b63c2736aebc2450303c104ac62f07b9408d93cd8100d5687a06c",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16940-16949-10.esrijson",
+          "sha256": "4205974b3c7199d01ba728846076b2db1802b7e5e43a6f755fcb25bb2ec86dc3",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16950-16959-10.esrijson",
+          "sha256": "b6f295cf748ab728ea370e17f7ecbb5bb19dba687ad70c85aee00a43bf7e25b3",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16960-16969-10.esrijson",
+          "sha256": "b8960675c81a163582fcadce41e73a338ee79336584afa929bbc9dfe0f3c7b2f",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16970-16979-10.esrijson",
+          "sha256": "838cc028e29db9968233b45b8bad5f91168b371296ca41700b53356f4ab04be9",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16980-16989-10.esrijson",
+          "sha256": "de68381041ac5353bfc88160f80f63701d581734945ef616e4861d8538d76512",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/16990-16999-10.esrijson",
+          "sha256": "ee732c62865463c53c23561c2f17326cd68b454081362c826ca49ef94d93b7a8",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17000-17009-10.esrijson",
+          "sha256": "f7755fc528fdfafcef3355c1784df03cd55407b8b221bf8c3002a2b899ec3440",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17010-17019-10.esrijson",
+          "sha256": "c7a5f1f8a9a88c983ec498188011dfb0b65cccf534b5217b9dbce9e907fe42cc",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17020-17029-10.esrijson",
+          "sha256": "da4aefd5e15d377874ba0dc24cdb556afdb3e4774b2d1e967e4cf1daab5ebf15",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17030-17039-10.esrijson",
+          "sha256": "a2c187d1da5cf40b0efa491a7b02c7008d2d56c668877bb1609b7d227f732497",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17040-17049-10.esrijson",
+          "sha256": "a70bcfc1e714d5beccd7eda2551b8f98d11bb141930975b911152236c0669ae1",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17050-17059-10.esrijson",
+          "sha256": "12e28642d133309588edc447a14544a4fa167f5a7620ad505465e712b34676ee",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17060-17069-10.esrijson",
+          "sha256": "3b2f25de699954727712f7f8ff14633a409b46b4e75b585ab386e8ad48169d0b",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17070-17079-10.esrijson",
+          "sha256": "496198c4d8d527297a213e1f322142d86da30ad11a91ae09272e1bdca007173c",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17080-17089-10.esrijson",
+          "sha256": "bf16b165c2cf3a05401210e6b8d6d2045edfadf014868937b2fe96f66efee992",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17090-17099-10.esrijson",
+          "sha256": "43aec3405f68be1e2b108ae10f9fd2be7640701e05a7adc074a362e1056292cd",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17100-17109-10.esrijson",
+          "sha256": "487e010e878c0af598251fa00f02e42d92707a1ec7ce77f254bfb556f989548d",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17110-17119-10.esrijson",
+          "sha256": "727c74fe2c637719c401c9a364e628158b33f289e46cad0be83dfed34299b051",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17120-17129-10.esrijson",
+          "sha256": "e994e5e010a9aad17aec71c6d2dd7bf98698baacd5897b3fb97ac69fa2621131",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17130-17139-10.esrijson",
+          "sha256": "19ae87b596a62d01ed98d9ff05af2df26f92ff5c60f4c96085f50d46d159093d",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17140-17149-10.esrijson",
+          "sha256": "e1e9085c7333c6056651c19c64b1ec5342ed78634944dcf7efc607df2a060e97",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17150-17159-10.esrijson",
+          "sha256": "d51dce12a3eca5157dd0770a63937e985fbdf177c36d546022872ac5cf14b0f7",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17160-17169-10.esrijson",
+          "sha256": "53bd8cc24c2dc9d89e2461b73b5938de0e82613d0ebe95ac6d1dcb83cae2c828",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17170-17179-10.esrijson",
+          "sha256": "cb2a1b184e31da22111adf9093441ee97cdfd300db83da64e7ec683debf8d4ab",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17180-17189-10.esrijson",
+          "sha256": "c82d3dac0b3fcb656b4f421e57003a2090ad64fc50bcd901243f4384b0a7cc0f",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17190-17199-10.esrijson",
+          "sha256": "d39348f0928e39b97d13deded4dd063a826aa15670200ba35b115189df4b2cb1",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17200-17209-10.esrijson",
+          "sha256": "1c25030faa22247054869fb76bc40cab1722b23825587bbcd9f5b523b68734b0",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17210-17219-10.esrijson",
+          "sha256": "772421b3b7220f7d1d2739d5b146b65e56080bba79c2b9a48ceeeae5c5ad523f",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17220-17229-10.esrijson",
+          "sha256": "93fc1011126d130c6ce57f156fdc454c235d40715896ee055a94867b3eddf1be",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17230-17239-10.esrijson",
+          "sha256": "4d2ce3ce075d94a09bbb2ed1f843fe9c9838ff61c4a8977306008e4280e6d77f",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17240-17249-10.esrijson",
+          "sha256": "f72fb0b1372b2ad626e48e4ee637dbfa2c1978a4843fb77d5ce2812d291bcae7",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17250-17259-10.esrijson",
+          "sha256": "983c2feb075e590f663b60c469413f96fa7216bcb380fab5901d471e9f78ab0a",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17260-17269-10.esrijson",
+          "sha256": "0291d1488a8d3bc104fdc65c6f71734458d45e28873dd04659a3e93830fab20b",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17270-17279-10.esrijson",
+          "sha256": "02c67dbe5c17c48fbbb00bd77f232e41690a3659e3032b5f4f752699f251883a",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17280-17289-10.esrijson",
+          "sha256": "05765cafc3c1d32d64f4f0f3aef6f6ff52833a00959ecaf1541fa568f07e6ac7",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17290-17299-10.esrijson",
+          "sha256": "baad12d8ccf2ae3c46e89886f8873cb26e74276be28ce671c729838a253fdb6e",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17300-17309-10.esrijson",
+          "sha256": "6ca37eaf925a81c254fdabd1272bc6b41a835c72312094578814b2b39f038def",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17310-17319-10.esrijson",
+          "sha256": "abb3c76ffab72d6bd8a44dbc2b6de27817033ca8fc6ba4fd994a68a29c3212cd",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17320-17329-10.esrijson",
+          "sha256": "e49f0b6472b038001529a0b26d6aed1ea7401e33db0c57535fe8d3b9f8e9687d",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17330-17339-10.esrijson",
+          "sha256": "ed4352b1be0a68f25671113adc2d7006aba50e5aefbc674cbc70c393026679e7",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17340-17349-10.esrijson",
+          "sha256": "bd982ce74410bbbfbf1c2a7c3b52900358e23aa154c8420ac1ae43c41bb1c71e",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17350-17359-10.esrijson",
+          "sha256": "47b78e895438fb5c7d5c6de6cfa39aaa9528954cc92f8a994318a82f3c921d5a",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17360-17369-10.esrijson",
+          "sha256": "4cb6f31928c541a2f8a055d8c51dcb8f42674e98dcf28d99a0cbcb1a1e690a96",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17370-17379-10.esrijson",
+          "sha256": "be65d55f1d02508a72c7c733320f8288b8e5d96448d6c67198a48f42ca59aba3",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17380-17389-10.esrijson",
+          "sha256": "adcdb42c78cfa3d5b89bd0af2a2756bb85ac1c6b817eb96449abb005a7eadeb7",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17390-17399-10.esrijson",
+          "sha256": "fb4b7d3febd9cdffbc6a097dbe8cf013ab4288e3b1dbb22c9b272703b7d2586d",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17400-17409-10.esrijson",
+          "sha256": "4c569cbc60199d05ec433e97b6123520ce5d9f594d8711565aaac3b37817f122",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17410-17419-10.esrijson",
+          "sha256": "eec6ba59c8b7299bd2440c70f16e8f02d78afc127d58372d2b36098a4a74b4ac",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17420-17429-10.esrijson",
+          "sha256": "aedf5576542bc72617955f9bd6e74c5524a85549306506f4bbf3b98cc7bae281",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17430-17439-10.esrijson",
+          "sha256": "2eb731eeb39af1f79d8b6c7a5f609754a10dbea0cbfa4ab40dd6c69345e1c159",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17440-17449-10.esrijson",
+          "sha256": "ff261329d9f26580a586f5336c81ddbac91a1e67abec0a39ecde802d921422b9",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17450-17459-10.esrijson",
+          "sha256": "18209524ccf795449f2f4784795b859d8ed018a930d78b93a773eb29f790baa5",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17460-17469-10.esrijson",
+          "sha256": "5e4d0e2a442f2ae8f6060ceb24eca8132241cbaed626c2385edfa39c084680de",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17470-17479-10.esrijson",
+          "sha256": "7744c89963a88d5ceaa11b0b2314f0e033e15b114bcb7f29a3f3ed08ce40d198",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17480-17489-10.esrijson",
+          "sha256": "390006ebf5806ea147e3a6a420d332d7164ecd97a19c8d6d314f6ef4a599e894",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17490-17499-10.esrijson",
+          "sha256": "2bf350bb7fbab13a218c0e0eb636f945a99092173776fde434468966e192bb4a",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17500-17509-10.esrijson",
+          "sha256": "59f6d4dfc7e622134f08b268955abfacff20b86aa056ada1bed3bce3bb90d419",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17510-17519-10.esrijson",
+          "sha256": "579fcffd6b14b0470a9b7515d4fd6dc8849acb6d7a8bc5d6a689f0da4fa89d9a",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17520-17529-10.esrijson",
+          "sha256": "259cdba0a0f96fb6266794659a6a69ccdb120965d84a7221fdfed3ea76d03d4b",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17530-17539-10.esrijson",
+          "sha256": "59bef6ae3b7df91411e6b303e938af906f9def5e90708d9697b8ebdd9a86948c",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17540-17549-10.esrijson",
+          "sha256": "d48caa45eb8012fafd91422a816fe67cb310cc80ef1ce5c7b6811c35e385c1e1",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17550-17559-10.esrijson",
+          "sha256": "bebb08ecaa4d06dfe91a6cd8c817fb852efb64c46d9d5d26372c385894755d1a",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17560-17569-10.esrijson",
+          "sha256": "575011dd201afd4bd838956062d1534f33f620bedcae7a8f2c56d0c1a10f242f",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17570-17579-10.esrijson",
+          "sha256": "d8e503a74ff61c8b3913e06934fffdec963f4dad387a81643a5fec9f58ec9ee2",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17580-17589-10.esrijson",
+          "sha256": "a78685228fef48aa4b4db50b2356f1f77527cf9c96d28d2251ea712e63957213",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17590-17599-10.esrijson",
+          "sha256": "3f7b75f86a653d85db2bcdc62a008bdd03dcd726b9badeaf89f31f368e1b7b4e",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17600-17609-10.esrijson",
+          "sha256": "6b247201a400421212b8e6396f605ab0a1bbe23ce0940863d3e089ea0c16daf3",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17610-17619-10.esrijson",
+          "sha256": "7ac13c69a3ce6a0cc27579f21c534e043fb6fd7010a8afb74c7add9a8e89ebc7",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17620-17629-10.esrijson",
+          "sha256": "6c31e91122d7f540bcf5ec079b2748b2bc8626b221d4686a38ec862a88cf8a1b",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17630-17639-10.esrijson",
+          "sha256": "9e689db8d7ac783210d0514208d59996e6fb824dd967bcbb43a1b8978c75ba08",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17640-17649-10.esrijson",
+          "sha256": "9aaec9a1565df54baf5ba0665e265d0da2c194a8d1f4ab781fe6c1587be9d25a",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17650-17659-10.esrijson",
+          "sha256": "dfac234cc905d8bd476344e80e3ec9175a63a7b27e921e1b395c7c7643e9c624",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17660-17669-10.esrijson",
+          "sha256": "a814e7dd625bf1c37ec47df82d3ab097270792a71db013ba8d48321014db2991",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17670-17679-10.esrijson",
+          "sha256": "65bee3ada8418831a3d09e8ffc0a61d800742bad932b205698389675e1bd6f01",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17680-17689-10.esrijson",
+          "sha256": "63b45dae0a1d399d0f3b11e7be4f73bbda285576f35711b79ab9cf8775a1eebc",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17690-17699-10.esrijson",
+          "sha256": "a053bb6f2b898c57d9b06c94c65d19fa25849807806033dc357cfd2fb658e36c",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17700-17709-10.esrijson",
+          "sha256": "215dd5c0510431f65dfcb3c0c05840bf3b9989e6b9b0cfc85724ef7e6897abc9",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17710-17719-10.esrijson",
+          "sha256": "7147f23fed0b8feeb7039b314ba6e4b4d81cec15de31adf3365359dd85685a74",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17720-17729-10.esrijson",
+          "sha256": "aa7aa5a850b9b84a1402ae33332d0e7aa5e1866ba41ef41f77cca1776da424e1",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/17730-22016-10.esrijson",
+          "sha256": "be9f780e5a10479ae530b020a82fb908f7b2b00efd3c78ab33cf656bfb85ee77",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/22026-22083-10.esrijson",
+          "sha256": "9a0d155feec55f8ed56fb9fb966e6ca15fa8929db35893740af443ec87d40d3f",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/22084-22191-10.esrijson",
+          "sha256": "bf9d5e965344f5be28d438482fce653d79318d6cc1b0093ab4ee21f08aa47af3",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/22192-22306-10.esrijson",
+          "sha256": "c5b69e2722dd98418f6606e4d94b192aaafc49e9d09464701ae9adc59fd51dee",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/22313-22413-10.esrijson",
+          "sha256": "257d9e60391d69195fc3cee694a8846d751bdec81f891b400b45057155c38c0d",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/22415-22426-10.esrijson",
+          "sha256": "e254bb2d2940292ef1f53408c207d15a4760a80319b5d6aca8725d1675dde412",
+          "feature_count": 10
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional/protected/pages/22427-22438-2.esrijson",
+          "sha256": "b3c7785cfa7cb96ff3b7cb6dc9e16c23088d3cb157c9a6436f70ae22c9a34e12",
+          "feature_count": 2
+        }
+      ],
+      "source_url": "https://open.canada.ca/data/en/dataset/6c343726-1e92-451a-876a-76e17d398a1c",
+      "endpoint": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/CWS_SCF/CPCAD/MapServer/0",
+      "selection": {
+        "where": "LOC=9"
+      },
+      "license": "Open Government Licence - Canada",
+      "publisher": "Environment and Climate Change Canada",
+      "retrieved_utc": "2026-11-25T17:51:44+00:00",
+      "scope": "Huntsville study plus1km halo; full intersecting source features retained",
+      "coverage": {
+        "province_wide_source_acquired": true,
+        "real_world_completeness": "not_implied"
+      },
+      "metadata": "data/screening/raw/2026-11-25/additional/protected/service_metadata.json",
+      "geometry_processing": "Exact native Esri JSON retained; GPKG conversion for analysis in the source CRS, without simplification, rounding, clipping, projection or validity repair",
+      "limitations": [
+        "CPCAD December2025 reporting snapshot; current designation and exceptions still require applicable-rule review.",
+        "PA/OECM, interim, delisted and management distinctions are retained. Membership alone is not a universal construction prohibition.",
+        "Ontario attribute selection LOC=9 retains all matching native geometry and attributes; no spatial simplification or clipping."
+      ],
+      "geojson": "data/screening/raw/2026-11-27/huntsville/vectors/protected/protected.geojson",
+      "query_bbox": [
+        -79.29576516182166,
+        45.271501353853346,
+        -79.13932488160305,
+        45.38185500443539
+      ],
+      "columns": [
+        "NAME_E",
+        "NAME_F",
+        "NAME_IND",
+        "PA_OECM_DF",
+        "IPCA",
+        "IUCN_CAT",
+        "STATUS",
+        "QUALYEAR",
+        "ESTYEAR",
+        "BIOME",
+        "LOC",
+        "O_AREA_HA",
+        "PARENT_ID",
+        "ZONE_ID",
+        "ZONEDESC_E",
+        "IND_TERM",
+        "MECH_E",
+        "TYPE_E",
+        "OWNER_TYPE",
+        "OWNER_E",
+        "GOV_TYPE",
+        "MGMT_E",
+        "SUBSRIGHT",
+        "NO_TAKE",
+        "NO_TAKE_HA",
+        "CONS_OBJ",
+        "AUDITYEAR",
+        "AUDITRES",
+        "PROVIDER",
+        "JUR_ID",
+        "MPLAN",
+        "MPLAN_REF",
+        "M_EFF",
+        "Shape_Length",
+        "Shape_Area",
+        "OBJECTID",
+        "PA_BIOME",
+        "geometry"
+      ],
+      "native_provenance": {
+        "source_url": "https://open.canada.ca/data/en/dataset/6c343726-1e92-451a-876a-76e17d398a1c",
+        "license": "Open Government Licence - Canada",
+        "retrieved_utc": "2026-11-25T17:51:44+00:00",
+        "scope": "All Ontario LOC=9 source records; original full native-CRS responses retained",
+        "limitations": [
+          "CPCAD December2025 reporting snapshot; current designation and exceptions still require applicable-rule review.",
+          "PA/OECM, interim, delisted and management distinctions are retained. Membership alone is not a universal construction prohibition.",
+          "Ontario attribute selection LOC=9 retains all matching native geometry and attributes; no spatial simplification or clipping."
+        ],
+        "id": "protected",
+        "path": "data/screening/raw/2026-11-25/additional/protected/protected_ontario.gpkg",
+        "layer": "protected",
+        "feature_count": 2872,
+        "public": true,
+        "sha256": "779f0477821f70e1cd19326ec430afdbc601ff659d3562517069f28ade28f842"
+      },
+      "transformation": "Native geodatabase spatial selection; reprojection toEPSG4326, no geometry simplification or clipping"
+    },
+    "wetlands": {
+      "status": "ok",
+      "title": "Ontario complete native wetlands",
+      "format": "OpenFileGDB",
+      "data_path": "data/screening/raw/2026-11-25/additional/wetlands/native/Non_Sensitive.gdb",
+      "layer": "WETLAND",
+      "feature_count": 309,
+      "crs": "EPSG:4326",
+      "geometry_type": "MultiPolygon",
+      "fields": [
+        "OGF_ID",
+        "WETLAND_TYPE",
+        "EVALUATED_WETLAND_IND",
+        "EVALUATED_WETLAND_ID",
+        "EVALUATED_WETLAND_NAME",
+        "WETLAND_SIGNIFICANCE",
+        "COASTAL_IND",
+        "WETLAND_UNIT_NUMBER",
+        "VEG_COMMUNITY_CODE",
+        "SITE_TYPE",
+        "SOIL_TYPE",
+        "DOMINANT_VEG_FORM",
+        "DOMINANT_VEG_SPECIES",
+        "VEG_FORM_LIST",
+        "PERCENT_OPEN_WATER",
+        "PLAN_PROTECTION",
+        "IMPACT",
+        "MAP_CODE",
+        "GENERAL_COMMENTS",
+        "LOCATION_DESCR",
+        "LOCATION_ACCURACY",
+        "VERIFICATION_STATUS_FLG",
+        "VERIFICATION_STATUS_DATE",
+        "SYSTEM_CALCULATED_AREA",
+        "SYSTEM_CALCULATED_PERIMETER",
+        "SOURCE_NAME",
+        "SOURCE_DETAIL",
+        "GEOMETRY_UPDATE_DATETIME",
+        "EFFECTIVE_DATETIME",
+        "Shape_Length",
+        "Shape_Area"
+      ],
+      "bounds": [
+        -95.84664170000002,
+        41.73047500000001,
+        -74.34336870000001,
+        56.87107449999998
+      ],
+      "native_layers": [
+        {
+          "data_path": "data/screening/raw/2026-11-25/additional/wetlands/native/Non_Sensitive.gdb",
+          "layer": "WETLAND",
+          "feature_count": 3633332,
+          "crs": "EPSG:4269",
+          "geometry_type": "MultiPolygon",
+          "fields": [
+            "OGF_ID",
+            "WETLAND_TYPE",
+            "EVALUATED_WETLAND_IND",
+            "EVALUATED_WETLAND_ID",
+            "EVALUATED_WETLAND_NAME",
+            "WETLAND_SIGNIFICANCE",
+            "COASTAL_IND",
+            "WETLAND_UNIT_NUMBER",
+            "VEG_COMMUNITY_CODE",
+            "SITE_TYPE",
+            "SOIL_TYPE",
+            "DOMINANT_VEG_FORM",
+            "DOMINANT_VEG_SPECIES",
+            "VEG_FORM_LIST",
+            "PERCENT_OPEN_WATER",
+            "PLAN_PROTECTION",
+            "IMPACT",
+            "MAP_CODE",
+            "GENERAL_COMMENTS",
+            "LOCATION_DESCR",
+            "LOCATION_ACCURACY",
+            "VERIFICATION_STATUS_FLG",
+            "VERIFICATION_STATUS_DATE",
+            "SYSTEM_CALCULATED_AREA",
+            "SYSTEM_CALCULATED_PERIMETER",
+            "SOURCE_NAME",
+            "SOURCE_DETAIL",
+            "GEOMETRY_UPDATE_DATETIME",
+            "EFFECTIVE_DATETIME",
+            "Shape_Length",
+            "Shape_Area"
+          ],
+          "bounds": [
+            -95.84664170000002,
+            41.73047500000001,
+            -74.34336870000001,
+            56.87107449999998
+          ]
+        }
+      ],
+      "archive": "data/screening/raw/2026-11-25/additional/wetlands/WETLAND.zip",
+      "archive_sha256": "8af8c481816ad27ea2a86b96120bb1a596a8532cc25ae62ab147bb44bb844e33",
+      "archive_bytes": 2175077755,
+      "native_files_manifest": "data/screening/raw/2026-11-25/additional/wetlands/native_files.json",
+      "native_files_manifest_sha256": "2288cc318282f0548f32877f54fcf039c0fc971eb114751cbba32cc8fde1a887",
+      "source_url": "https://data.ontario.ca/en/dataset/wetlands",
+      "download_url": "https://ws.gisetl.lrc.gov.on.ca/fmedatadownload/Packages/fgdb/WETLAND.zip",
+      "license": "Open Government Licence - Ontario",
+      "publisher": "Geospatial Ontario",
+      "retrieved_utc": "2026-11-25T17:54:25+00:00",
+      "scope": "Huntsville study plus1km halo; full intersecting source features retained",
+      "coverage": {
+        "province_wide_source_acquired": true,
+        "real_world_completeness": "not_implied"
+      },
+      "service_feature_count_at_retrieval": 3633332,
+      "archive_count_matches_service": true,
+      "metadata": "data/screening/raw/2026-11-25/additional/wetlands/service_metadata.json",
+      "publisher_metadata": {
+        "path": "data/screening/raw/2026-11-25/additional/wetlands/publisher_metadata.xml",
+        "sha256": "cfe6d4d073fdab5c318c27e4d65c68bb575a4d630aad53b251f554efe249e27c"
+      },
+      "geometry_processing": "None; native geometry, attributes and available source spatial indexes retained",
+      "limitations": [
+        "Publisher explicitly states not all wetlands are identified and mapped; no feature is not field-verified absence.",
+        "Evaluated/unevaluated, significance, coastal, type and protection attributes are retained; not every wetland is a legal no-go."
+      ],
+      "geojson": "data/screening/raw/2026-11-27/huntsville/vectors/wetlands/wetlands.geojson",
+      "sha256": "e9bdfc4491f25cb99669c2e39172722d0b83fd92c4cc8af9978f0e8c60742c53",
+      "bytes": 3779447,
+      "query_bbox": [
+        -79.29576516182166,
+        45.271501353853346,
+        -79.13932488160305,
+        45.38185500443539
+      ],
+      "columns": [
+        "OGF_ID",
+        "WETLAND_TYPE",
+        "EVALUATED_WETLAND_IND",
+        "EVALUATED_WETLAND_ID",
+        "EVALUATED_WETLAND_NAME",
+        "WETLAND_SIGNIFICANCE",
+        "COASTAL_IND",
+        "WETLAND_UNIT_NUMBER",
+        "VEG_COMMUNITY_CODE",
+        "SITE_TYPE",
+        "SOIL_TYPE",
+        "DOMINANT_VEG_FORM",
+        "DOMINANT_VEG_SPECIES",
+        "VEG_FORM_LIST",
+        "PERCENT_OPEN_WATER",
+        "PLAN_PROTECTION",
+        "IMPACT",
+        "MAP_CODE",
+        "GENERAL_COMMENTS",
+        "LOCATION_DESCR",
+        "LOCATION_ACCURACY",
+        "VERIFICATION_STATUS_FLG",
+        "VERIFICATION_STATUS_DATE",
+        "SYSTEM_CALCULATED_AREA",
+        "SYSTEM_CALCULATED_PERIMETER",
+        "SOURCE_NAME",
+        "SOURCE_DETAIL",
+        "GEOMETRY_UPDATE_DATETIME",
+        "EFFECTIVE_DATETIME",
+        "Shape_Length",
+        "Shape_Area",
+        "geometry"
+      ],
+      "native_provenance": {
+        "source_url": "https://data.ontario.ca/en/dataset/wetlands",
+        "license": "Open Government Licence - Ontario",
+        "retrieved_utc": "2026-11-25T17:54:25+00:00",
+        "scope": "Complete native publisher Ontario archive; no regional clipping",
+        "limitations": [
+          "Publisher explicitly states not all wetlands are identified and mapped; no feature is not field-verified absence.",
+          "Evaluated/unevaluated, significance, coastal, type and protection attributes are retained; not every wetland is a legal no-go."
+        ],
+        "id": "wetlands",
+        "path": "data/screening/raw/2026-11-25/additional/wetlands/native/Non_Sensitive.gdb",
+        "layer": "WETLAND",
+        "feature_count": 3633332,
+        "public": true,
+        "native_files_manifest": "data/screening/raw/2026-11-25/additional/wetlands/native_files.json",
+        "native_files_manifest_sha256": "2288cc318282f0548f32877f54fcf039c0fc971eb114751cbba32cc8fde1a887",
+        "archive": "data/screening/raw/2026-11-25/additional/wetlands/WETLAND.zip",
+        "archive_sha256": "8af8c481816ad27ea2a86b96120bb1a596a8532cc25ae62ab147bb44bb844e33"
+      },
+      "transformation": "Native geodatabase spatial selection; reprojection toEPSG4326, no geometry simplification or clipping"
+    },
+    "ansi": {
+      "status": "ok",
+      "title": "Areas of natural & scientific interest",
+      "geojson": "data/screening/raw/2026-11-25/vectors/ansi/ansi.geojson",
+      "sha256": "90e75bd814d48d35cf2223452835bbae96832cb8b7137693ad60e7db6f31b224",
+      "bytes": 35996553,
+      "feature_count": 1629,
+      "source_url": "https://data.ontario.ca/en/dataset/areas-of-natural-and-scientific-interest",
+      "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open05/MapServer/3",
+      "license": "Open Government Licence – Ontario",
+      "publisher": "Geospatial Ontario",
+      "retrieved_utc": "2026-11-25T15:58:36+00:00",
+      "scope": "Ontario source layer / Ontario attribute selection",
+      "limitations": [
+        "Candidate and confirmed designations must be distinguished; absence is not ecological clearance.",
+        "Raw geometry defects are retained; the preparation step must account for repairs or unusable records."
+      ],
+      "reused_from_manifest": "data/screening/manifests/vectors.json",
+      "historical_input_unchanged": true,
+      "coverage": {
+        "province_wide_query_complete": true,
+        "survey_completeness": "not_established_by_download"
+      }
+    },
+    "soil_cli": {
+      "title": "Agricultural soil capability",
+      "source_url": "https://data.ontario.ca/en/dataset/soil-survey",
+      "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis4/rest/services/AIA/AIA_Map/MapServer/29",
+      "license": "Open Government Licence – Ontario",
+      "publisher": "Ontario AgMaps / OMAFA",
+      "retrieved_utc": "2026-11-27T21:23:16+00:00",
+      "limitations": [
+        "Soil capability is not a municipal prime-agricultural-area designation. Survey coverage may be incomplete.",
+        "Only the specified query halo is cached; do not interpret absence outside it as feature absence.",
+        "A publisher may expand an envelope when projecting it into its source CRS; exact geometry clipping must occur in preparation."
+      ],
+      "status": "ok",
+      "geojson": "data/screening/raw/2026-11-27/huntsville/vectors/soil_cli/soil_cli.geojson",
+      "sha256": "6d18edfe75b3149104038dcbca4d0096bbcb923f0f9fa4b49f4815344e75bb90",
+      "bytes": 43,
+      "feature_count": 0,
+      "query_bbox": [
+        -79.29576516182166,
+        45.271501353853346,
+        -79.13932488160305,
+        45.38185500443539
+      ],
+      "pilot_bbox": [
+        -79.28275064385794,
+        45.280704711684095,
+        -79.15238377570486,
+        45.37266611123243
+      ],
+      "scope": "Publisher envelope selection around pilot halo; whole source features retained; exact clipping required in preparation",
+      "source_count_verified": 0,
+      "object_id_field": "OBJECTID",
+      "source_selection": {
+        "where": "1=1",
+        "f": "json",
+        "geometry": "-79.29576516182166,45.271501353853346,-79.13932488160305,45.38185500443539",
+        "geometryType": "esriGeometryEnvelope",
+        "inSR": 4326,
+        "spatialRel": "esriSpatialRelIntersects"
+      },
+      "crs": "EPSG:4326",
+      "source_spatial_reference": {
+        "wkid": 102100,
+        "latestWkid": 3857,
+        "xyTolerance": 0.001,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -20037700,
+        "falseY": -30241100,
+        "xyUnits": 148923141.92838538,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      },
+      "source_geometry_type": "esriGeometryPolygon",
+      "publisher_copyright": "",
+      "source_time_info": null,
+      "source_editing_info": null,
+      "published_date_fields": {},
+      "currency_note": "Retrieval date is not survey/current-condition date. Attribute date ranges describe their named source fields only; completeness and currency still require review.",
+      "metadata": "data/screening/raw/2026-11-27/huntsville/vectors/soil_cli/metadata.json",
+      "metadata_sha256": "0acd6bbcf7884c401036c477d2abd9fc01fe4d58ecc9a97edd98dd9a2e50d289",
+      "pages": [],
+      "transformation": "Publisher full-resolution WGS84 query; outFields=*; no maxAllowableOffset or geometryPrecision; no clipping, rounding or repairs. M measures not requested; Z requested.",
+      "geometry_types": {},
+      "invalid_geometry_count": 0,
+      "null_geometry_count": 0,
+      "empty_geometry_count": 0,
+      "actual_geometry_bbox": null
+    },
+    "natural_heritage": {
+      "title": "Provincial natural heritage systems",
+      "source_url": "https://data.ontario.ca/en/dataset/natural-heritage-system-areas",
+      "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open06/MapServer/22",
+      "license": "Open Government Licence – Ontario",
+      "publisher": "Geospatial Ontario",
+      "retrieved_utc": "2026-11-27T21:23:16+00:00",
+      "limitations": [
+        "System boundaries are broad planning context; specific features and restrictions require review.",
+        "Only the specified query halo is cached; do not interpret absence outside it as feature absence.",
+        "A publisher may expand an envelope when projecting it into its source CRS; exact geometry clipping must occur in preparation."
+      ],
+      "status": "ok",
+      "geojson": "data/screening/raw/2026-11-27/huntsville/vectors/natural_heritage/natural_heritage.geojson",
+      "sha256": "6d18edfe75b3149104038dcbca4d0096bbcb923f0f9fa4b49f4815344e75bb90",
+      "bytes": 43,
+      "feature_count": 0,
+      "query_bbox": [
+        -79.29576516182166,
+        45.271501353853346,
+        -79.13932488160305,
+        45.38185500443539
+      ],
+      "pilot_bbox": [
+        -79.28275064385794,
+        45.280704711684095,
+        -79.15238377570486,
+        45.37266611123243
+      ],
+      "scope": "Publisher envelope selection around pilot halo; whole source features retained; exact clipping required in preparation",
+      "source_count_verified": 0,
+      "object_id_field": "OBJECTID",
+      "source_selection": {
+        "where": "1=1",
+        "f": "json",
+        "geometry": "-79.29576516182166,45.271501353853346,-79.13932488160305,45.38185500443539",
+        "geometryType": "esriGeometryEnvelope",
+        "inSR": 4326,
+        "spatialRel": "esriSpatialRelIntersects"
+      },
+      "crs": "EPSG:4326",
+      "source_spatial_reference": {
+        "wkid": 4269,
+        "latestWkid": 4269,
+        "xyTolerance": 2e-07,
+        "zTolerance": 2,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": 0,
+        "zUnits": 1,
+        "falseM": -100000,
+        "mUnits": 10000
+      },
+      "source_geometry_type": "esriGeometryPolygon",
+      "publisher_copyright": "https://www.ontario.ca/page/open-government-licence-ontario",
+      "source_time_info": null,
+      "source_editing_info": null,
+      "published_date_fields": {
+        "GEOMETRY_UPDATE_DATETIME": {
+          "non_null_count": 0,
+          "null_count": 0
+        },
+        "EFFECTIVE_DATETIME": {
+          "non_null_count": 0,
+          "null_count": 0
+        },
+        "SYSTEM_DATETIME": {
+          "non_null_count": 0,
+          "null_count": 0
+        }
+      },
+      "currency_note": "Retrieval date is not survey/current-condition date. Attribute date ranges describe their named source fields only; completeness and currency still require review.",
+      "metadata": "data/screening/raw/2026-11-27/huntsville/vectors/natural_heritage/metadata.json",
+      "metadata_sha256": "b1553e137e4f92c9031b5d60950ecc3f6edc85dbb97c28cb9498e79912b1d736",
+      "pages": [],
+      "transformation": "Publisher full-resolution WGS84 query; outFields=*; no maxAllowableOffset or geometryPrecision; no clipping, rounding or repairs. M measures not requested; Z requested.",
+      "geometry_types": {},
+      "invalid_geometry_count": 0,
+      "null_geometry_count": 0,
+      "empty_geometry_count": 0,
+      "actual_geometry_bbox": null
+    },
+    "water": {
+      "status": "ok",
+      "title": "Ontario Hydro Network complete waterbody polygons",
+      "format": "OpenFileGDB",
+      "data_path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+      "layer": "OHN_WATERBODY",
+      "feature_count": 171,
+      "crs": "EPSG:4326",
+      "geometry_type": "MultiPolygon",
+      "fields": [
+        "OGF_ID",
+        "WATERBODY_TYPE",
+        "OFFICIAL_NAME_LABEL",
+        "GEL_NAME_IDENT",
+        "PERMANENCY",
+        "LOCATION_ACCURACY",
+        "CAPTURE_SOURCE",
+        "GENERAL_COMMENTS",
+        "SYSTEM_CALCULATED_AREA",
+        "SYSTEM_CALCULATED_PERIMETER",
+        "GEOMETRY_UPDATE_DATETIME",
+        "EFFECTIVE_DATETIME",
+        "Shape_Length",
+        "Shape_Area"
+      ],
+      "bounds": [
+        -97.39130239999997,
+        41.38265430000007,
+        -74.30778419999997,
+        57.00000700000004
+      ],
+      "native_layers": [
+        {
+          "data_path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+          "layer": "OHN_WATERBODY",
+          "feature_count": 1407380,
+          "crs": "EPSG:4269",
+          "geometry_type": "MultiPolygon",
+          "fields": [
+            "OGF_ID",
+            "WATERBODY_TYPE",
+            "OFFICIAL_NAME_LABEL",
+            "GEL_NAME_IDENT",
+            "PERMANENCY",
+            "LOCATION_ACCURACY",
+            "CAPTURE_SOURCE",
+            "GENERAL_COMMENTS",
+            "SYSTEM_CALCULATED_AREA",
+            "SYSTEM_CALCULATED_PERIMETER",
+            "GEOMETRY_UPDATE_DATETIME",
+            "EFFECTIVE_DATETIME",
+            "Shape_Length",
+            "Shape_Area"
+          ],
+          "bounds": [
+            -97.39130239999997,
+            41.38265430000007,
+            -74.30778419999997,
+            57.00000700000004
+          ]
+        }
+      ],
+      "archive": "data/screening/raw/2026-11-25/additional/water/OHNWBDY.zip",
+      "archive_sha256": "1ac04c4eae5d37e937dd44e5eb96ab44bfbc942603253db91307904615e584e6",
+      "archive_bytes": 641492854,
+      "native_files_manifest": "data/screening/raw/2026-11-25/additional/water/native_files.json",
+      "native_files_manifest_sha256": "824ee0bbdbc8c68d1b0a5cc4586b0a020c59bb37aaf797568bdc21090b78fb4d",
+      "source_url": "https://open.canada.ca/data/en/dataset/423655e0-2bb8-4dc2-a1ec-6d7b25915d18",
+      "download_url": "https://ws.gisetl.lrc.gov.on.ca/fmedatadownload/Packages/fgdb/OHNWBDY.zip",
+      "license": "Open Government Licence - Ontario",
+      "publisher": "Geospatial Ontario",
+      "retrieved_utc": "2026-11-25T17:51:23+00:00",
+      "scope": "Huntsville study plus1km halo; full intersecting source features retained",
+      "coverage": {
+        "province_wide_source_acquired": true,
+        "real_world_completeness": "not_implied"
+      },
+      "service_feature_count_at_retrieval": 1407380,
+      "archive_count_matches_service": true,
+      "metadata": "data/screening/raw/2026-11-25/additional/water/service_metadata.json",
+      "publisher_metadata": {
+        "path": "data/screening/raw/2026-11-25/additional/water/publisher_metadata.xml",
+        "sha256": "fc34232cd1fd019ca63bee0f0a80efd114018455bacff9b90c19dac6f6748cb5"
+      },
+      "geometry_processing": "None; native geometry, attributes and available source spatial indexes retained",
+      "limitations": [
+        "Complete source hydrography is not a surveyed shoreline or proof of every water feature.",
+        "Preserve WATERBODY_TYPE, PERMANENCY and accuracy attributes; no arbitrary shoreline setback is inferred."
+      ],
+      "geojson": "data/screening/raw/2026-11-27/huntsville/vectors/water/water.geojson",
+      "sha256": "02029205a082776be89c569a736e995ea7d519bb449b5cdc57b61607af8a03e6",
+      "bytes": 1268014,
+      "query_bbox": [
+        -79.29576516182166,
+        45.271501353853346,
+        -79.13932488160305,
+        45.38185500443539
+      ],
+      "columns": [
+        "OGF_ID",
+        "WATERBODY_TYPE",
+        "OFFICIAL_NAME_LABEL",
+        "GEL_NAME_IDENT",
+        "PERMANENCY",
+        "LOCATION_ACCURACY",
+        "CAPTURE_SOURCE",
+        "GENERAL_COMMENTS",
+        "SYSTEM_CALCULATED_AREA",
+        "SYSTEM_CALCULATED_PERIMETER",
+        "GEOMETRY_UPDATE_DATETIME",
+        "EFFECTIVE_DATETIME",
+        "Shape_Length",
+        "Shape_Area",
+        "geometry"
+      ],
+      "native_provenance": {
+        "source_url": "https://open.canada.ca/data/en/dataset/423655e0-2bb8-4dc2-a1ec-6d7b25915d18",
+        "license": "Open Government Licence - Ontario",
+        "retrieved_utc": "2026-11-25T17:51:23+00:00",
+        "scope": "Complete native publisher Ontario archive; no regional clipping",
+        "limitations": [
+          "Complete source hydrography is not a surveyed shoreline or proof of every water feature.",
+          "Preserve WATERBODY_TYPE, PERMANENCY and accuracy attributes; no arbitrary shoreline setback is inferred."
+        ],
+        "id": "water",
+        "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+        "layer": "OHN_WATERBODY",
+        "feature_count": 1407380,
+        "public": true,
+        "native_files_manifest": "data/screening/raw/2026-11-25/additional/water/native_files.json",
+        "native_files_manifest_sha256": "824ee0bbdbc8c68d1b0a5cc4586b0a020c59bb37aaf797568bdc21090b78fb4d",
+        "archive": "data/screening/raw/2026-11-25/additional/water/OHNWBDY.zip",
+        "archive_sha256": "1ac04c4eae5d37e937dd44e5eb96ab44bfbc942603253db91307904615e584e6"
+      },
+      "transformation": "Native geodatabase spatial selection; reprojection toEPSG4326, no geometry simplification or clipping"
+    },
+    "built_up": {
+      "status": "ok",
+      "title": "Public built-up screen: LIO, CanVec and 2021 Huntsville population centre",
+      "geojson": "data/screening/raw/2026-11-27/huntsville/vectors/built_up/built_up_composite.geojson",
+      "sha256": "9a5733507f543ba9ab2b79cc000412d5ee8a2218e400f8feb13338c715025b61",
+      "bytes": 33165,
+      "source_url": "https://open.canada.ca/data/en/dataset/fd4369a4-21fe-4070-914a-067474da0fd6",
+      "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer/35",
+      "publisher": "Natural Resources Canada / Geospatial Ontario / Statistics Canada",
+      "license": "Open Government Licence – Canada / Ontario; Statistics Canada Open Licence",
+      "license_url": "https://www.ontario.ca/page/open-government-licence-ontario",
+      "retrieved_utc": "2026-11-25T17:21:16+00:00",
+      "feature_count": 3,
+      "object_id_field": "OBJECTID",
+      "selection": {
+        "f": "json",
+        "where": "1=1"
+      },
+      "query_bbox": [
+        -79.29576516182166,
+        45.271501353853346,
+        -79.13932488160305,
+        45.38185500443539
+      ],
+      "scope": "Huntsville study plus 1 km halo; mapped built-up polygons plus the explicitly labelled 2021 density-defined settlement proxy",
+      "coverage": {
+        "spatial_selection": "full_source",
+        "survey_completeness": "not_established_by_download",
+        "province_wide_query_complete": true
+      },
+      "source_spatial_reference": {
+        "wkid": 4269,
+        "latestWkid": 4269,
+        "xyTolerance": 2e-07,
+        "zTolerance": 2,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": 0,
+        "zUnits": 1,
+        "falseM": -100000,
+        "mUnits": 10000
+      },
+      "metadata": "data/screening/raw/2026-11-25/provincial/built_up/metadata.json",
+      "pages": [
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/1-500-500.geojson",
+          "sha256": "81eaed67576e801dd653ea56574ba8d66f20ca2eaa235ca71ceba27db3c27f98",
+          "features": 500,
+          "bytes": 1799637,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 2
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/501-1000-500.geojson",
+          "sha256": "629e297d14c98bc5973bd23a328885d4d78ba6a18aab34ccec33a4d82299f1bb",
+          "features": 500,
+          "bytes": 3386140,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 1
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/1001-1500-500.geojson",
+          "sha256": "6ab5dcceb54fbcdd0ef6157c97f1cb0c944e2b7ab8fdfe443f72ce13440cb228",
+          "features": 500,
+          "bytes": 4006632,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 0
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/1501-2000-500.geojson",
+          "sha256": "f2e6ddf3882c1685b4d680da9ad807f903481542c2809a3c3b0b29d6326cbbac",
+          "features": 500,
+          "bytes": 3053551,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 2
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/2001-2500-500.geojson",
+          "sha256": "8e513ea460b12078ca5b1f61a6a1d6aa7470b54ec0ef31f17ecce0a11d5fe871",
+          "features": 500,
+          "bytes": 3091587,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 0
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/2501-3000-500.geojson",
+          "sha256": "372f13abe18e4ff4f4163d7fa5b0ea0735d73043f156806df079c2af7d27152d",
+          "features": 500,
+          "bytes": 2918070,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 1
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/3001-3500-500.geojson",
+          "sha256": "d790ad1d727f3fb92bb8ab82e78534045c03454a21142ae4d273185f7cfdd667",
+          "features": 500,
+          "bytes": 2121758,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 0
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/3501-4000-500.geojson",
+          "sha256": "3460065aa3caca9682df81aa167e29149f0f831eaedcb25bdb54703ad9a83f7a",
+          "features": 500,
+          "bytes": 2660314,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 1
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/4001-4500-500.geojson",
+          "sha256": "0d0b8a78be45cc1d71dfa599ba715b39e40a0d9086544f013c3556fabbad30f2",
+          "features": 500,
+          "bytes": 2346764,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 1
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/4501-5000-500.geojson",
+          "sha256": "1ab3dc99a386c85d1175fa13fb792fe2c500cc339c3696f1bf2eb5eb80f15d06",
+          "features": 500,
+          "bytes": 2442066,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 2
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/5001-5500-500.geojson",
+          "sha256": "c8f2e850f36e657df7892aacc8c7d1b32b7c60921a1180d31c8f442daaa999a3",
+          "features": 500,
+          "bytes": 2309328,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 2
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/5501-6000-500.geojson",
+          "sha256": "e7c3c2b3666b454e49d6317d0541380321884e2fce00a73060eea072fee05a71",
+          "features": 500,
+          "bytes": 1489746,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 1
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/6001-6500-500.geojson",
+          "sha256": "e1f7344f8892af795a5c47ad53d19d6451f89fa39532c274340400f70f43081c",
+          "features": 500,
+          "bytes": 2052577,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 0
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/6501-7000-500.geojson",
+          "sha256": "eb36c8150e0cbdcabd0f9605f4f1d14559f689c9924647f769f7189198e20d6b",
+          "features": 500,
+          "bytes": 6011510,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 2
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/7001-7500-500.geojson",
+          "sha256": "b7c0f182508745e9ef3660d51b6d08b9a9f41c6978631972070a301e55189d2e",
+          "features": 500,
+          "bytes": 2289393,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 1
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/7501-8000-500.geojson",
+          "sha256": "9c4d1d7a00e174d3bd09ac71ae2ebe93438b18c2ad9be101ffbf548ba5c90549",
+          "features": 500,
+          "bytes": 2915326,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 1
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/8001-8500-500.geojson",
+          "sha256": "5abc7fe996d54ff487c61a4f3739843ebc08cf649cce937ff45d6030c56d1b6b",
+          "features": 500,
+          "bytes": 2657404,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 1
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/8501-9000-500.geojson",
+          "sha256": "8dacce8a781ae75c02f9df8f98d31b5ce0cc01b19149e8504a6628f30f2aaa18",
+          "features": 500,
+          "bytes": 2878666,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 1
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/9001-9500-500.geojson",
+          "sha256": "aa32dd5fcd0903d88a53ba9c1623bc27383e99de8810e434b315f36237f37e6c",
+          "features": 500,
+          "bytes": 1477733,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 0
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/9501-10000-500.geojson",
+          "sha256": "04a95c973e6637badcbaf8ae6bad3149e295b7b0d4d232fcec0b220740da0f42",
+          "features": 500,
+          "bytes": 1433070,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 0
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/10001-10500-500.geojson",
+          "sha256": "eca46e1c744b0e534de0d269bd933c6f35931653e001cb3674a70ab723261db4",
+          "features": 500,
+          "bytes": 1861484,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 2
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/10501-11000-500.geojson",
+          "sha256": "0bbe7c5bccf12e168e8bc9e575e0fca10e60e07d8fbf7c7c2ad89c7c10c471db",
+          "features": 500,
+          "bytes": 2526331,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 1
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/11001-11500-500.geojson",
+          "sha256": "a46428800cd548786b95e6162d4a8214dc8b597f1815a644125e1d895b3cd91a",
+          "features": 500,
+          "bytes": 2094951,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 2
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/11501-12000-500.geojson",
+          "sha256": "30b90f1bc6d08b30929a0d71e238226a879b81c0502a833000cb3af44fc68c44",
+          "features": 500,
+          "bytes": 2065887,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 6
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/12001-12500-500.geojson",
+          "sha256": "d111c5cd353c96bae89d96250e7b6c9cce00ab205410e3aea3c269e1d7598844",
+          "features": 500,
+          "bytes": 2455105,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 8
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/12501-13000-500.geojson",
+          "sha256": "a9ba299acc3eb3fa56f9d0b8070d97aa7368743c132a78f3bed3bc3c417d2d05",
+          "features": 500,
+          "bytes": 3312898,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 1
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/13001-13500-500.geojson",
+          "sha256": "d4955613b5e5cffa67b55debebb9c85062d4812b5c2fb7555a51147987d975c4",
+          "features": 500,
+          "bytes": 2185429,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 1
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/13501-14000-500.geojson",
+          "sha256": "0c2741395288b912a94bf1bcba28030c3bcecca06875605fb5a130c8d1cde590",
+          "features": 500,
+          "bytes": 2159708,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 2
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/14001-14500-500.geojson",
+          "sha256": "b7c48a7cfc6397c77d37db3e668cbf3c9418fd6110b99e729f60704cf34759fa",
+          "features": 500,
+          "bytes": 2078254,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 0
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/14501-15000-500.geojson",
+          "sha256": "aeaba6bc4bed9969655c282941b519e7fa2f28a787aff28e9cdfba5d6812abad",
+          "features": 500,
+          "bytes": 2773982,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 2
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/15001-15500-500.geojson",
+          "sha256": "31949627f0dc48621820a651133df34d4e2e244d67860aaf3af00a04596a0e83",
+          "features": 500,
+          "bytes": 1788904,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 0
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/15501-16000-500.geojson",
+          "sha256": "24f9fdc018b09c409e9ad5246628df0e495051e6536f8d9864da77ef40e66085",
+          "features": 500,
+          "bytes": 2200239,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 2
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/16001-16500-500.geojson",
+          "sha256": "87dabed899ef3307ef089e88846837e18191e59e473726a74dbca73485fd00ea",
+          "features": 500,
+          "bytes": 2050596,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 0
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/16501-17000-500.geojson",
+          "sha256": "a2131cfa53edc324d4097f6a63551c59f4321fd542b1459571417ac7fc2a75ed",
+          "features": 500,
+          "bytes": 2207071,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 1
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/17001-17500-500.geojson",
+          "sha256": "aed035096dea3239194df626b1b1083aadfe7d5a931e39bf3ddf1f304668622e",
+          "features": 500,
+          "bytes": 1800142,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 0
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/17501-18000-500.geojson",
+          "sha256": "515ee867efd196eb3dcbe7db65c7a12119340ee61fdbd61a1061a29bf0ac4ffe",
+          "features": 500,
+          "bytes": 2183590,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 2
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/18001-18500-500.geojson",
+          "sha256": "b27c4d52e3f7e589d8bdd72a4a9e0559d9070ba0eca00cf57973d83d4e3b1085",
+          "features": 500,
+          "bytes": 5402400,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 4
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/18501-19000-500.geojson",
+          "sha256": "d65d3e01c298d38f48107a5368aafc4a8e92eeacb0a6869062390318e842d58e",
+          "features": 500,
+          "bytes": 4077535,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 6
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/19001-19500-500.geojson",
+          "sha256": "7ac1838b2928d37174c96619461d4a83df8a07f1c07f6ed45d373f205297cb1b",
+          "features": 500,
+          "bytes": 1593844,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 2
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/19501-20000-500.geojson",
+          "sha256": "9a6c71af1c855746ae3201ba61a2a1919451157d575ca161bb1d27765be6a767",
+          "features": 500,
+          "bytes": 1811166,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 0
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/20001-20500-500.geojson",
+          "sha256": "20aee2abdd44fb7fe5552f927d8a562c2253d447465e7c6b9b65e969b0b8d3b3",
+          "features": 500,
+          "bytes": 1913376,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 2
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/20501-21000-500.geojson",
+          "sha256": "a95792585fa76fa5225a988a180da696af0ef298f3f405b7ec2090f63723fa21",
+          "features": 500,
+          "bytes": 1468516,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 1
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/21001-21500-500.geojson",
+          "sha256": "5397df97a0b2116b0d42626cb8b60597b6f9bf4144b61ad7f7bcdc85f73f6b74",
+          "features": 500,
+          "bytes": 995105,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 1
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/21501-22000-500.geojson",
+          "sha256": "b3bd03abb3b71bb1fda3a28bd4bafab62bd631ac78a35eb6a24e2680e433e2a3",
+          "features": 500,
+          "bytes": 5305162,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 3
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/22001-22500-500.geojson",
+          "sha256": "ebb3796b45b172eb76e5f747c32ab05b7291bf5ac39accbba3572c2516d5b88e",
+          "features": 500,
+          "bytes": 1073644,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 1
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/22501-23000-500.geojson",
+          "sha256": "586be3289ff30fee2e5a2aaa0ab9138a7819bc39d377b3d1a7fe15592fb3c9f3",
+          "features": 500,
+          "bytes": 1104536,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 0
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/23001-23500-500.geojson",
+          "sha256": "86b3af315d7daf8a6c72965807565b4f8a2bd247306b2c6bdd5d235b8ad9e4c4",
+          "features": 500,
+          "bytes": 1084568,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 0
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/23501-24000-500.geojson",
+          "sha256": "54d2fd28ff67b6425fea7e09ba275700744e937ea14623b38464d8f953f92ffe",
+          "features": 500,
+          "bytes": 1658509,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 0
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/24001-24500-500.geojson",
+          "sha256": "520471a0f32397f290ca9fe5cfd3d1af5f284f51a6fc02802d1545e4dad9dab4",
+          "features": 500,
+          "bytes": 1554045,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 0
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/24501-25000-500.geojson",
+          "sha256": "1eb02d6d1019f0621f90e9fc223624b2e3fff3852045b9e5f3a9544e25e48cfc",
+          "features": 500,
+          "bytes": 1318912,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 3
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/25001-25500-500.geojson",
+          "sha256": "160545035ec38775a3f15f250e4457426b74da9852fdc350500ad46f045923ab",
+          "features": 500,
+          "bytes": 1382793,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 2
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/25501-25554-54.geojson",
+          "sha256": "de3eb73696b4e4c2eef8e907564d167820ff91ea3d8b26d7b56b1f6f6a7d9e33",
+          "features": 54,
+          "bytes": 182184,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 0
+        }
+      ],
+      "geometry_processing": "Full attributes and returned vertices; no simplification, quantization, coordinate rounding, clipping or repair; publisher reprojection to EPSG:4326",
+      "limitations": [
+        "A mapped built-up extent is not a parcel-level development assessment.",
+        "Complete source query does not imply all real-world buildings/settlements are mapped or current.",
+        "Not a classified noise-receptor inventory or legal settlement/parcel boundary.",
+        "The two local CanVec polygons have 1994 source observations. Current urban expansion may extend beyond the mapped footprints.",
+        "The 2019 package date and 2026 download date are not observation dates.",
+        "No buffer, convex hull or arbitrary density cutoff was applied.",
+        "Census population-centre boundaries describe a statistically defined settlement, not precise building occupation or legal project permissions.",
+        "Digital boundaries include water; mapped water exclusions also apply independently. Do not add overlapping exclusion areas.",
+        "This is a 2021 settlement boundary and may not contain later urban expansion."
+      ],
+      "null_geometry_count": 0,
+      "empty_geometry_count": 0,
+      "invalid_geometry_count": 74,
+      "source_components": [
+        {
+          "status": "ok",
+          "title": "Built-up areas",
+          "geojson": "data/screening/raw/2026-11-25/provincial/built_up/built_up.geojson",
+          "sha256": "c3e22718714512e1eb84c1a2feeaa3967a0aeec91cf15e84fd638453b17db779",
+          "bytes": 116792294,
+          "source_url": "https://data.ontario.ca/en/dataset/built-up-area",
+          "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer/35",
+          "publisher": "Geospatial Ontario",
+          "license": "Open Government Licence – Ontario",
+          "license_url": "https://www.ontario.ca/page/open-government-licence-ontario",
+          "retrieved_utc": "2026-11-25T17:21:16+00:00",
+          "feature_count": 25554,
+          "object_id_field": "OBJECTID",
+          "selection": {
+            "f": "json",
+            "where": "1=1"
+          },
+          "query_bbox": null,
+          "scope": "Complete publisher Ontario source layer",
+          "coverage": {
+            "spatial_selection": "full_source",
+            "survey_completeness": "not_established_by_download",
+            "province_wide_query_complete": true
+          },
+          "source_spatial_reference": {
+            "wkid": 4269,
+            "latestWkid": 4269,
+            "xyTolerance": 2e-07,
+            "zTolerance": 2,
+            "mTolerance": 0.001,
+            "falseX": -400,
+            "falseY": -400,
+            "xyUnits": 11258999068426.24,
+            "falseZ": 0,
+            "zUnits": 1,
+            "falseM": -100000,
+            "mUnits": 10000
+          },
+          "metadata": "data/screening/raw/2026-11-25/provincial/built_up/metadata.json",
+          "pages": [
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/1-500-500.geojson",
+              "sha256": "81eaed67576e801dd653ea56574ba8d66f20ca2eaa235ca71ceba27db3c27f98",
+              "features": 500,
+              "bytes": 1799637,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 2
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/501-1000-500.geojson",
+              "sha256": "629e297d14c98bc5973bd23a328885d4d78ba6a18aab34ccec33a4d82299f1bb",
+              "features": 500,
+              "bytes": 3386140,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 1
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/1001-1500-500.geojson",
+              "sha256": "6ab5dcceb54fbcdd0ef6157c97f1cb0c944e2b7ab8fdfe443f72ce13440cb228",
+              "features": 500,
+              "bytes": 4006632,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 0
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/1501-2000-500.geojson",
+              "sha256": "f2e6ddf3882c1685b4d680da9ad807f903481542c2809a3c3b0b29d6326cbbac",
+              "features": 500,
+              "bytes": 3053551,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 2
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/2001-2500-500.geojson",
+              "sha256": "8e513ea460b12078ca5b1f61a6a1d6aa7470b54ec0ef31f17ecce0a11d5fe871",
+              "features": 500,
+              "bytes": 3091587,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 0
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/2501-3000-500.geojson",
+              "sha256": "372f13abe18e4ff4f4163d7fa5b0ea0735d73043f156806df079c2af7d27152d",
+              "features": 500,
+              "bytes": 2918070,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 1
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/3001-3500-500.geojson",
+              "sha256": "d790ad1d727f3fb92bb8ab82e78534045c03454a21142ae4d273185f7cfdd667",
+              "features": 500,
+              "bytes": 2121758,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 0
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/3501-4000-500.geojson",
+              "sha256": "3460065aa3caca9682df81aa167e29149f0f831eaedcb25bdb54703ad9a83f7a",
+              "features": 500,
+              "bytes": 2660314,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 1
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/4001-4500-500.geojson",
+              "sha256": "0d0b8a78be45cc1d71dfa599ba715b39e40a0d9086544f013c3556fabbad30f2",
+              "features": 500,
+              "bytes": 2346764,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 1
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/4501-5000-500.geojson",
+              "sha256": "1ab3dc99a386c85d1175fa13fb792fe2c500cc339c3696f1bf2eb5eb80f15d06",
+              "features": 500,
+              "bytes": 2442066,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 2
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/5001-5500-500.geojson",
+              "sha256": "c8f2e850f36e657df7892aacc8c7d1b32b7c60921a1180d31c8f442daaa999a3",
+              "features": 500,
+              "bytes": 2309328,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 2
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/5501-6000-500.geojson",
+              "sha256": "e7c3c2b3666b454e49d6317d0541380321884e2fce00a73060eea072fee05a71",
+              "features": 500,
+              "bytes": 1489746,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 1
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/6001-6500-500.geojson",
+              "sha256": "e1f7344f8892af795a5c47ad53d19d6451f89fa39532c274340400f70f43081c",
+              "features": 500,
+              "bytes": 2052577,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 0
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/6501-7000-500.geojson",
+              "sha256": "eb36c8150e0cbdcabd0f9605f4f1d14559f689c9924647f769f7189198e20d6b",
+              "features": 500,
+              "bytes": 6011510,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 2
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/7001-7500-500.geojson",
+              "sha256": "b7c0f182508745e9ef3660d51b6d08b9a9f41c6978631972070a301e55189d2e",
+              "features": 500,
+              "bytes": 2289393,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 1
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/7501-8000-500.geojson",
+              "sha256": "9c4d1d7a00e174d3bd09ac71ae2ebe93438b18c2ad9be101ffbf548ba5c90549",
+              "features": 500,
+              "bytes": 2915326,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 1
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/8001-8500-500.geojson",
+              "sha256": "5abc7fe996d54ff487c61a4f3739843ebc08cf649cce937ff45d6030c56d1b6b",
+              "features": 500,
+              "bytes": 2657404,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 1
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/8501-9000-500.geojson",
+              "sha256": "8dacce8a781ae75c02f9df8f98d31b5ce0cc01b19149e8504a6628f30f2aaa18",
+              "features": 500,
+              "bytes": 2878666,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 1
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/9001-9500-500.geojson",
+              "sha256": "aa32dd5fcd0903d88a53ba9c1623bc27383e99de8810e434b315f36237f37e6c",
+              "features": 500,
+              "bytes": 1477733,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 0
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/9501-10000-500.geojson",
+              "sha256": "04a95c973e6637badcbaf8ae6bad3149e295b7b0d4d232fcec0b220740da0f42",
+              "features": 500,
+              "bytes": 1433070,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 0
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/10001-10500-500.geojson",
+              "sha256": "eca46e1c744b0e534de0d269bd933c6f35931653e001cb3674a70ab723261db4",
+              "features": 500,
+              "bytes": 1861484,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 2
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/10501-11000-500.geojson",
+              "sha256": "0bbe7c5bccf12e168e8bc9e575e0fca10e60e07d8fbf7c7c2ad89c7c10c471db",
+              "features": 500,
+              "bytes": 2526331,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 1
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/11001-11500-500.geojson",
+              "sha256": "a46428800cd548786b95e6162d4a8214dc8b597f1815a644125e1d895b3cd91a",
+              "features": 500,
+              "bytes": 2094951,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 2
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/11501-12000-500.geojson",
+              "sha256": "30b90f1bc6d08b30929a0d71e238226a879b81c0502a833000cb3af44fc68c44",
+              "features": 500,
+              "bytes": 2065887,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 6
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/12001-12500-500.geojson",
+              "sha256": "d111c5cd353c96bae89d96250e7b6c9cce00ab205410e3aea3c269e1d7598844",
+              "features": 500,
+              "bytes": 2455105,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 8
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/12501-13000-500.geojson",
+              "sha256": "a9ba299acc3eb3fa56f9d0b8070d97aa7368743c132a78f3bed3bc3c417d2d05",
+              "features": 500,
+              "bytes": 3312898,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 1
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/13001-13500-500.geojson",
+              "sha256": "d4955613b5e5cffa67b55debebb9c85062d4812b5c2fb7555a51147987d975c4",
+              "features": 500,
+              "bytes": 2185429,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 1
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/13501-14000-500.geojson",
+              "sha256": "0c2741395288b912a94bf1bcba28030c3bcecca06875605fb5a130c8d1cde590",
+              "features": 500,
+              "bytes": 2159708,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 2
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/14001-14500-500.geojson",
+              "sha256": "b7c48a7cfc6397c77d37db3e668cbf3c9418fd6110b99e729f60704cf34759fa",
+              "features": 500,
+              "bytes": 2078254,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 0
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/14501-15000-500.geojson",
+              "sha256": "aeaba6bc4bed9969655c282941b519e7fa2f28a787aff28e9cdfba5d6812abad",
+              "features": 500,
+              "bytes": 2773982,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 2
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/15001-15500-500.geojson",
+              "sha256": "31949627f0dc48621820a651133df34d4e2e244d67860aaf3af00a04596a0e83",
+              "features": 500,
+              "bytes": 1788904,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 0
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/15501-16000-500.geojson",
+              "sha256": "24f9fdc018b09c409e9ad5246628df0e495051e6536f8d9864da77ef40e66085",
+              "features": 500,
+              "bytes": 2200239,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 2
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/16001-16500-500.geojson",
+              "sha256": "87dabed899ef3307ef089e88846837e18191e59e473726a74dbca73485fd00ea",
+              "features": 500,
+              "bytes": 2050596,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 0
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/16501-17000-500.geojson",
+              "sha256": "a2131cfa53edc324d4097f6a63551c59f4321fd542b1459571417ac7fc2a75ed",
+              "features": 500,
+              "bytes": 2207071,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 1
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/17001-17500-500.geojson",
+              "sha256": "aed035096dea3239194df626b1b1083aadfe7d5a931e39bf3ddf1f304668622e",
+              "features": 500,
+              "bytes": 1800142,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 0
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/17501-18000-500.geojson",
+              "sha256": "515ee867efd196eb3dcbe7db65c7a12119340ee61fdbd61a1061a29bf0ac4ffe",
+              "features": 500,
+              "bytes": 2183590,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 2
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/18001-18500-500.geojson",
+              "sha256": "b27c4d52e3f7e589d8bdd72a4a9e0559d9070ba0eca00cf57973d83d4e3b1085",
+              "features": 500,
+              "bytes": 5402400,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 4
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/18501-19000-500.geojson",
+              "sha256": "d65d3e01c298d38f48107a5368aafc4a8e92eeacb0a6869062390318e842d58e",
+              "features": 500,
+              "bytes": 4077535,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 6
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/19001-19500-500.geojson",
+              "sha256": "7ac1838b2928d37174c96619461d4a83df8a07f1c07f6ed45d373f205297cb1b",
+              "features": 500,
+              "bytes": 1593844,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 2
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/19501-20000-500.geojson",
+              "sha256": "9a6c71af1c855746ae3201ba61a2a1919451157d575ca161bb1d27765be6a767",
+              "features": 500,
+              "bytes": 1811166,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 0
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/20001-20500-500.geojson",
+              "sha256": "20aee2abdd44fb7fe5552f927d8a562c2253d447465e7c6b9b65e969b0b8d3b3",
+              "features": 500,
+              "bytes": 1913376,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 2
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/20501-21000-500.geojson",
+              "sha256": "a95792585fa76fa5225a988a180da696af0ef298f3f405b7ec2090f63723fa21",
+              "features": 500,
+              "bytes": 1468516,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 1
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/21001-21500-500.geojson",
+              "sha256": "5397df97a0b2116b0d42626cb8b60597b6f9bf4144b61ad7f7bcdc85f73f6b74",
+              "features": 500,
+              "bytes": 995105,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 1
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/21501-22000-500.geojson",
+              "sha256": "b3bd03abb3b71bb1fda3a28bd4bafab62bd631ac78a35eb6a24e2680e433e2a3",
+              "features": 500,
+              "bytes": 5305162,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 3
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/22001-22500-500.geojson",
+              "sha256": "ebb3796b45b172eb76e5f747c32ab05b7291bf5ac39accbba3572c2516d5b88e",
+              "features": 500,
+              "bytes": 1073644,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 1
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/22501-23000-500.geojson",
+              "sha256": "586be3289ff30fee2e5a2aaa0ab9138a7819bc39d377b3d1a7fe15592fb3c9f3",
+              "features": 500,
+              "bytes": 1104536,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 0
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/23001-23500-500.geojson",
+              "sha256": "86b3af315d7daf8a6c72965807565b4f8a2bd247306b2c6bdd5d235b8ad9e4c4",
+              "features": 500,
+              "bytes": 1084568,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 0
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/23501-24000-500.geojson",
+              "sha256": "54d2fd28ff67b6425fea7e09ba275700744e937ea14623b38464d8f953f92ffe",
+              "features": 500,
+              "bytes": 1658509,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 0
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/24001-24500-500.geojson",
+              "sha256": "520471a0f32397f290ca9fe5cfd3d1af5f284f51a6fc02802d1545e4dad9dab4",
+              "features": 500,
+              "bytes": 1554045,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 0
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/24501-25000-500.geojson",
+              "sha256": "1eb02d6d1019f0621f90e9fc223624b2e3fff3852045b9e5f3a9544e25e48cfc",
+              "features": 500,
+              "bytes": 1318912,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 3
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/25001-25500-500.geojson",
+              "sha256": "160545035ec38775a3f15f250e4457426b74da9852fdc350500ad46f045923ab",
+              "features": 500,
+              "bytes": 1382793,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 2
+            },
+            {
+              "path": "data/screening/raw/2026-11-25/provincial/built_up/pages/25501-25554-54.geojson",
+              "sha256": "de3eb73696b4e4c2eef8e907564d167820ff91ea3d8b26d7b56b1f6f6a7d9e33",
+              "features": 54,
+              "bytes": 182184,
+              "null_geometry_count": 0,
+              "empty_geometry_count": 0,
+              "invalid_geometry_count": 0
+            }
+          ],
+          "geometry_processing": "Full attributes and returned vertices; no simplification, quantization, coordinate rounding, clipping or repair; publisher reprojection to EPSG:4326",
+          "limitations": [
+            "A mapped built-up extent is not a parcel-level development assessment.",
+            "Complete source query does not imply all real-world buildings/settlements are mapped or current.",
+            "Not a classified noise-receptor inventory or legal settlement/parcel boundary."
+          ],
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 74
+        },
+        {
+          "source_url": "https://open.canada.ca/data/en/dataset/fd4369a4-21fe-4070-914a-067474da0fd6",
+          "publisher": "Natural Resources Canada",
+          "license": "Open Government Licence – Canada",
+          "license_url": "https://open.canada.ca/en/open-government-licence-canada",
+          "archive": "data/screening/raw/2026-11-27/huntsville/canvec_manmade/canvec_50K_ON_ManMade_fgdb.zip",
+          "archive_sha256": "ae2b9bca859c062b1836ce83ae590b58107670603d2f08991f9b2567f8c59a92",
+          "native_data_path": "data/screening/raw/2026-11-27/huntsville/canvec_manmade/native/canvec_50K_ON_ManMade.gdb",
+          "layer": "residential_area_2",
+          "native_files_manifest": "data/screening/raw/2026-11-27/huntsville/canvec_manmade/native_files.json",
+          "native_files_manifest_sha256": "4a1fed593d5242324085259d19567c1e67578ff8bb7e4bcfd672d9a3471ac464",
+          "feature_count": 2,
+          "observed_dates": [
+            "1994"
+          ],
+          "definition_reference": "data/screening/raw/2026-11-27/huntsville/canvec_manmade/native/SRDB_EXPL_ESSIM_50K_Manmade.gfc.xml",
+          "definition": "Mapped residential areas include residential and light commercial or industrial use; this is a mapped settlement footprint, not a municipality or individual-building buffer.",
+          "limitations": [
+            "The two local CanVec polygons have 1994 source observations. Current urban expansion may extend beyond the mapped footprints.",
+            "The 2019 package date and 2026 download date are not observation dates.",
+            "No buffer, convex hull or arbitrary density cutoff was applied."
+          ]
+        },
+        {
+          "title": "Statistics Canada 2021 population centres",
+          "source_url": "https://www150.statcan.gc.ca/n1/pub/92-160-g/92-160-g2021002-eng.htm",
+          "endpoint": "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Digital_boundary_files/MapServer/7",
+          "license": "Statistics Canada Open Licence",
+          "publisher": "Statistics Canada",
+          "retrieved_utc": "2026-11-27T21:23:23+00:00",
+          "limitations": [
+            "Census population-centre boundaries describe a statistically defined settlement, not precise building occupation or legal project permissions.",
+            "Digital boundaries include water; mapped water exclusions also apply independently. Do not add overlapping exclusion areas.",
+            "This is a 2021 settlement boundary and may not contain later urban expansion."
+          ],
+          "status": "ok",
+          "geojson": "data/screening/raw/2026-11-27/huntsville/vectors/population_centres_2021/population_centres_2021.geojson",
+          "sha256": "d061cfe07eb744daf15d598675b457514f75ce528c879ae13c03e31823113f47",
+          "bytes": 13845,
+          "feature_count": 1,
+          "query_bbox": [
+            -79.29576516182166,
+            45.271501353853346,
+            -79.13932488160305,
+            45.38185500443539
+          ],
+          "pilot_bbox": [
+            -79.28275064385794,
+            45.280704711684095,
+            -79.15238377570486,
+            45.37266611123243
+          ],
+          "scope": "Publisher envelope selection around pilot halo; whole source features retained; exact clipping required in preparation",
+          "source_count_verified": 1,
+          "object_id_field": "OBJECTID",
+          "source_selection": {
+            "where": "1=1",
+            "f": "json",
+            "geometry": "-79.29576516182166,45.271501353853346,-79.13932488160305,45.38185500443539",
+            "geometryType": "esriGeometryEnvelope",
+            "inSR": 4326,
+            "spatialRel": "esriSpatialRelIntersects"
+          },
+          "crs": "EPSG:4326",
+          "source_spatial_reference": {
+            "wkid": 3347,
+            "latestWkid": 3347,
+            "xyTolerance": 0.001,
+            "zTolerance": 0.001,
+            "mTolerance": 0.001,
+            "falseX": -28455800,
+            "falseY": -28572600,
+            "xyUnits": 129952262.74881823,
+            "falseZ": -100000,
+            "zUnits": 10000,
+            "falseM": -100000,
+            "mUnits": 10000
+          },
+          "source_geometry_type": "esriGeometryPolygon",
+          "publisher_copyright": "",
+          "source_time_info": null,
+          "source_editing_info": null,
+          "published_date_fields": {},
+          "currency_note": "Retrieval date is not survey/current-condition date. Attribute date ranges describe their named source fields only; completeness and currency still require review.",
+          "metadata": "data/screening/raw/2026-11-27/huntsville/vectors/population_centres_2021/metadata.json",
+          "metadata_sha256": "cbffb6a051c9e2423c42a805615175240a8da4b59920756dd44fab39a28e50ae",
+          "pages": [
+            {
+              "path": "data/screening/raw/2026-11-27/huntsville/vectors/population_centres_2021/pages/419-419-1.geojson",
+              "sha256": "922cf8022319b45b26307d590a6b571852aadc0989b9e83cddce2ab7271fd92b",
+              "features": 1
+            }
+          ],
+          "transformation": "Publisher full-resolution WGS84 query; outFields=*; no maxAllowableOffset or geometryPrecision; no clipping, rounding or repairs. M measures not requested; Z requested.",
+          "geometry_types": {
+            "Polygon": 1
+          },
+          "invalid_geometry_count": 0,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "actual_geometry_bbox": [
+            -79.24988371126304,
+            45.303039872077775,
+            -79.1819359283294,
+            45.345975691601446
+          ],
+          "license_url": "https://www.statcan.gc.ca/en/reference/licence",
+          "screening_role": "Density-defined settlement exclusion proxy; not an individual-building footprint, municipal boundary or planning envelope",
+          "reference_date": "2021-01-01"
+        }
+      ],
+      "local_lio_feature_count": 0,
+      "supplemental_feature_count": 2,
+      "population_centre_count": 1,
+      "transformation": "Source-native polygons reprojected to EPSG:4326 and concatenated without buffering, clipping or simplification."
+    },
+    "airports": {
+      "status": "ok",
+      "title": "Airports & aerodromes",
+      "geojson": "data/screening/raw/2026-11-25/vectors/airports/airports.geojson",
+      "sha256": "e5b21e60930033ee70bdd3491b6a760bb7b11ed09f1352c650f3676235b32682",
+      "bytes": 1111693,
+      "feature_count": 403,
+      "source_url": "https://data.ontario.ca/en/dataset/official-airports",
+      "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open05/MapServer/0",
+      "license": "Open Government Licence – Ontario",
+      "publisher": "Geospatial Ontario",
+      "retrieved_utc": "2026-11-25T16:00:03+00:00",
+      "scope": "Ontario source layer / Ontario attribute selection",
+      "limitations": [
+        "Airport geometry is not an obstacle limitation surface, radar consultation zone or verified operational footprint.",
+        "Raw geometry defects are retained; the preparation step must account for repairs or unusable records."
+      ],
+      "reused_from_manifest": "data/screening/manifests/vectors.json",
+      "historical_input_unchanged": true,
+      "coverage": {
+        "province_wide_query_complete": true,
+        "survey_completeness": "not_established_by_download"
+      }
+    },
+    "crown": {
+      "status": "ok",
+      "title": "CLUPA Provincial policy areas",
+      "geojson": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/clupa_primary.geojson",
+      "sha256": "7fba4baca587197fb396a2198e05059cab7d6b80163fbc8e7ea9c18e603bd434",
+      "bytes": 423024701,
+      "feature_count": 1261,
+      "source_url": "https://www.ontario.ca/page/crown-land-use-policy-atlas",
+      "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open06/MapServer/5",
+      "publisher": "Ontario Ministry of Natural Resources",
+      "license": "Open Government Licence - Ontario",
+      "license_url": "https://www.ontario.ca/page/open-government-licence-ontario",
+      "retrieved_utc": "2026-11-25T18:07:40+00:00",
+      "scope": "Complete publisher Ontario source layer",
+      "query_bbox": null,
+      "coverage": {
+        "province_wide_query_complete": true,
+        "survey_completeness": "not_established_by_download"
+      },
+      "pages": [
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205103-205127-25.geojson",
+          "sha256": "8039e768859febbde12a34f958d97a3de034ef0a0e2a9e10c6aec6d12fa3064d",
+          "bytes": 19522645,
+          "features": 25,
+          "first_id": 205103,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 3
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205128-205152-25.geojson",
+          "sha256": "e223041ef0f1cceaf6c7badec5a5a492edfd447e897bc68da99f3bd9c7661fbc",
+          "bytes": 9976448,
+          "features": 25,
+          "first_id": 205128,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 2
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205153-205177-25.geojson",
+          "sha256": "7739ed2b5f3b8b597fd8e95d771fab165a507b4b8e3c6fa9f11daa0ea8d9738d",
+          "bytes": 5688015,
+          "features": 25,
+          "first_id": 205153,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 0
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205178-205202-25.geojson",
+          "sha256": "51bf15f5e5212aa7b3a7dfd4a53723733b5ba0cd7df63f4a96c9d9b49f9d9b6f",
+          "bytes": 7145102,
+          "features": 25,
+          "first_id": 205178,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 0
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205203-205302-100.geojson",
+          "sha256": "f803adcc0ec44c8168024338bab1a8892a369c081ee48e3a7a6235223175bd73",
+          "bytes": 20983252,
+          "features": 100,
+          "first_id": 205203,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 2
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205303-205402-100.geojson",
+          "sha256": "35b8c16a811655194c7a890a0c53eade03925079dc2f540043e4ece8297ae756",
+          "bytes": 25132494,
+          "features": 100,
+          "first_id": 205303,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 5
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205403-205502-100.geojson",
+          "sha256": "a22239ba64519e3b7a04dbd58eaf845a39b56f72537f5a141771155211b76183",
+          "bytes": 27176311,
+          "features": 100,
+          "first_id": 205403,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 3
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205503-205527-25.geojson",
+          "sha256": "e9cee24000af51b3d3a823bb0cb3d5b91d3a4ddd80122a3953fbdb08a623bac9",
+          "bytes": 17940449,
+          "features": 25,
+          "first_id": 205503,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 1
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205528-205552-25.geojson",
+          "sha256": "06227f50d140c7ee504040069147e9a250eab17a748a7db5ad047d97616a2cd4",
+          "bytes": 5732535,
+          "features": 25,
+          "first_id": 205528,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 2
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205553-205577-25.geojson",
+          "sha256": "c8eb35a4b9a67530fcde695f95fa27bdce2d0bb0c4f4ef2062993fbc4db4323b",
+          "bytes": 2647955,
+          "features": 25,
+          "first_id": 205553,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 1
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205578-205602-25.geojson",
+          "sha256": "91203bed734d1db271c2d4c7f1d6c02528431d49c0f0987a9ab777ae3ae6d82c",
+          "bytes": 34496175,
+          "features": 25,
+          "first_id": 205578,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 2
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205603-205702-100.geojson",
+          "sha256": "97217c3e2c490695b05c55802a14eac2cdb722c9973c5eabb5f0f63784fe473e",
+          "bytes": 31402631,
+          "features": 100,
+          "first_id": 205603,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 2
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205703-205727-25.geojson",
+          "sha256": "edf260627bc81c80f15710fcf467aa4be35c253acb5d41bd056fb1f866a47db6",
+          "bytes": 9847593,
+          "features": 25,
+          "first_id": 205703,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 2
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205728-205752-25.geojson",
+          "sha256": "3b5beca0e3e2d5291cdb012c6b399b36eea6103a43d515d5c735425876388cbe",
+          "bytes": 11404915,
+          "features": 25,
+          "first_id": 205728,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 0
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205753-205777-25.geojson",
+          "sha256": "2721b6432c3db19b48512c751934b313bb0b0b8068ed79a008924db3b616a86e",
+          "bytes": 10141598,
+          "features": 25,
+          "first_id": 205753,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 1
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205778-205802-25.geojson",
+          "sha256": "20ab05bdb90ccf5720604465e3511805ea590ed738be513d5cca8dae378b94f1",
+          "bytes": 11523263,
+          "features": 25,
+          "first_id": 205778,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 1
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205803-205902-100.geojson",
+          "sha256": "ddf697cf75fb4fcaf3018735992bbb0d86f74d17ef73ef89956e036f8ee8cae9",
+          "bytes": 27936246,
+          "features": 100,
+          "first_id": 205803,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 2
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205903-205927-25.geojson",
+          "sha256": "0d61405df1ee9d8ea3607e0cd6206fadbfdfc3899024005b23324aa817073d42",
+          "bytes": 8893016,
+          "features": 25,
+          "first_id": 205903,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 2
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205928-205952-25.geojson",
+          "sha256": "0de5d5126b6e0044b8c4b40ae0b5bfd9854dde68ccf83cae666ce1383ae68c37",
+          "bytes": 13703744,
+          "features": 25,
+          "first_id": 205928,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 0
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205953-205977-25.geojson",
+          "sha256": "cdf2ac35c8dbcd4b0d92f9aaf5970f48dcb7d815210dad83b0cc2c906a2e6193",
+          "bytes": 7936889,
+          "features": 25,
+          "first_id": 205953,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 0
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/205978-206002-25.geojson",
+          "sha256": "625e4d5f851b8fa4349543455e2bf2e195ae110b1e3cd50f66bcf4940ac29599",
+          "bytes": 16330765,
+          "features": 25,
+          "first_id": 205978,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 0
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/206003-206102-100.geojson",
+          "sha256": "7d4c8ce098abe8cdd4fbc662d046345e5ae0cac5632ebce20aab335445c59277",
+          "bytes": 29823266,
+          "features": 100,
+          "first_id": 206003,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 4
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/206103-206202-100.geojson",
+          "sha256": "0cd71d7055ed5b29ad21ea92331b0cf117dd53093c0a5db628ec7a0794733f74",
+          "bytes": 37839145,
+          "features": 100,
+          "first_id": 206103,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 5
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/206203-206302-100.geojson",
+          "sha256": "518dee816e3852878925cbe02d1a797ce84ae963a7a719b77d630e159c571338",
+          "bytes": 31809670,
+          "features": 100,
+          "first_id": 206203,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 2
+        },
+        {
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/pages/206303-206363-61.geojson",
+          "sha256": "22ab669c49f0973ebb39b5e61a1fa0eea6f6218582a8890d9b93d8588bcac79d",
+          "bytes": 16642265,
+          "features": 61,
+          "first_id": 206303,
+          "null_geometry_count": 0,
+          "empty_geometry_count": 0,
+          "invalid_geometry_count": 0
+        }
+      ],
+      "metadata": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/metadata.json",
+      "geometry_processing": "Full source attributes and vertices, publisher reprojection to EPSG:4326; no simplification, clipping, repair or rounding",
+      "limitations": [
+        "Atlas policy polygons are illustrative planning boundaries, not cadastral proof of Crown ownership. Private, federal and Indigenous lands may occur within policy areas.",
+        "Yes means the activity may be considered subject to guidelines, applicable legislation, licences, tenure, consultation and site-specific approvals; it is never project approval.",
+        "No is a recorded commercial-power policy direction for the applicable Crown policy area, not an independently verified present-day legal opinion on every property within a polygon.",
+        "No row, missing report, conflicting rows, and absent geometry remain unknown; omission never means permitted.",
+        "Park reports commonly defer to separate approved management plans. Modifying policies and spatial overlays may add or change primary policy direction.",
+        "The table has a general commercial-power activity rather than separate wind and solar permissions. Hydro-only guidelines or technology-specific restrictions require review.",
+        "Public policy records warn that later legislation and management plans may supersede table content. Retrieval date does not replace policy update dates.",
+        "Complete source retrieval does not establish full Ontario legal/policy coverage, Far North plan coverage, ownership or survey completeness."
+      ],
+      "null_geometry_count": 0,
+      "empty_geometry_count": 0,
+      "invalid_geometry_count": 42
+    },
+    "reserve": {
+      "status": "ok",
+      "title": "First Nation reserve boundaries",
+      "geojson": "data/screening/raw/2026-11-25/vectors/reserve/reserve.geojson",
+      "sha256": "773deeeabc9adda31df55ff36bec1ac18bf4b7176baffd9830e2c13114bade8a",
+      "bytes": 25175285,
+      "feature_count": 246,
+      "source_url": "https://open.canada.ca/data/en/dataset/80e642cc-c153-4b6d-9b10-92f4d4aaff4e",
+      "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open03/MapServer/12",
+      "license": "Open Government Licence – Ontario",
+      "publisher": "Geospatial Ontario",
+      "retrieved_utc": "2026-11-25T16:00:08+00:00",
+      "scope": "Ontario source layer / Ontario attribute selection",
+      "limitations": [
+        "Reserve boundaries do not delimit Indigenous rights, interests, consultation obligations or consent.",
+        "Raw geometry defects are retained; the preparation step must account for repairs or unusable records."
+      ],
+      "reused_from_manifest": "data/screening/manifests/vectors.json",
+      "historical_input_unchanged": true,
+      "coverage": {
+        "province_wide_query_complete": true,
+        "survey_completeness": "not_established_by_download"
+      }
+    },
+    "buildings": {
+      "status": "ok",
+      "title": "Huntsville public building footprints: Ontario plus Statistics Canada ODB v3",
+      "geojson": "data/screening/raw/2026-11-27/huntsville_footprint_comparison/buildings.geojson",
+      "sha256": "a07d6b5af3f14e569312b70b4780ee6837dccd7a2bf32fe940b3c0fd95a48459",
+      "bytes": 8701031,
+      "source_url": "https://www150.statcan.gc.ca/n1/pub/34-26-0001/342600012018001-eng.htm",
+      "publisher": "Statistics Canada; Geospatial Ontario; contributing local governments",
+      "license": "Open Government Licence – Canada / Ontario",
+      "license_url": "https://open.canada.ca/en/open-government-licence-canada",
+      "feature_count": 9404,
+      "source_components": [
+        {
+          "id": "lio_buildings",
+          "source_url": "https://data.ontario.ca/en/dataset/building-to-scale",
+          "license": "Open Government Licence – Ontario",
+          "input": {
+            "path": "data/screening/raw/2026-11-25/provincial/buildings/buildings.geojson",
+            "sha256": "82f5dc7b7b20235f4d3d44544e05db3773b024ef4210159d5e8a9eb679668aaa",
+            "bytes": 142635708
+          },
+          "halo_features": 262,
+          "study_features": 250,
+          "limitations": [
+            "Public mapped buildings are not a complete or verified noise-receptor inventory; use/occupancy requires review.",
+            "Complete source query does not imply all real-world buildings/settlements are mapped or current.",
+            "Not a classified noise-receptor inventory or legal settlement/parcel boundary."
+          ]
+        },
+        {
+          "id": "ontario_part_1",
+          "source_url": "https://www150.statcan.gc.ca/n1/pub/34-26-0001/342600012018001-eng.htm",
+          "download_url": "https://www150.statcan.gc.ca/pub/34-26-0001/2018001/zip/ODB_v3_ON_1.zip",
+          "publisher": "Statistics Canada",
+          "license": "Open Government Licence – Canada; bundled provider-specific provenance and licence records retained",
+          "license_url": "https://open.canada.ca/en/open-government-licence-canada",
+          "release_date": "2025-04-15",
+          "collection_period": "2024-11/2025-04",
+          "input": {
+            "path": "data/screening/raw/2026-11-25/additional_buildings/statcan_odb_v3/part_1/ODB_v3_ON_1.gpkg",
+            "sha256": "52f6209bff6a97cdd085507d5065111dd0d1b66ef669582489b15ec55672a203",
+            "bytes": 932716544
+          },
+          "archive": {
+            "path": "data/screening/raw/2026-11-25/additional_buildings/statcan_odb_v3/ODB_v3_ON_1.zip",
+            "sha256": "b3e15a5e3ef9b6ce91f6ceb1a0b02a417adbe7c6fd2689dc05a546a203e0f367",
+            "bytes": 375394604
+          },
+          "layer": "ODB_v3_ON_1",
+          "halo_features": 0,
+          "study_features": 0,
+          "local_providers": {},
+          "local_source_types": {},
+          "limitations": [
+            "Publisher describes incomplete coverage, primarily larger cities.",
+            "Provider download dates do not establish feature observation dates.",
+            "Source type/use/address/height may be absent, sentinel-coded or unverified.",
+            "Footprints do not establish occupancy, participation, permits or vacant-lot receptors.",
+            "No current all-Ontario noise-receptor clearance is inferred.",
+            "Overlap with previously acquired Ontario building sources requires provenance-aware use; do not sum as unique real-world buildings."
+          ]
+        },
+        {
+          "id": "ontario_part_2",
+          "source_url": "https://www150.statcan.gc.ca/n1/pub/34-26-0001/342600012018001-eng.htm",
+          "download_url": "https://www150.statcan.gc.ca/pub/34-26-0001/2018001/zip/ODB_v3_ON_2.zip",
+          "publisher": "Statistics Canada",
+          "license": "Open Government Licence – Canada; bundled provider-specific provenance and licence records retained",
+          "license_url": "https://open.canada.ca/en/open-government-licence-canada",
+          "release_date": "2025-04-15",
+          "collection_period": "2024-11/2025-04",
+          "input": {
+            "path": "data/screening/raw/2026-11-25/additional_buildings/statcan_odb_v3/part_2/ODB_v3_ON_2.gpkg",
+            "sha256": "a5143a7d6a577d7c434de61791728ce2f39e0d98abc60a6be7a7c4337c4d17aa",
+            "bytes": 964411392
+          },
+          "archive": {
+            "path": "data/screening/raw/2026-11-25/additional_buildings/statcan_odb_v3/ODB_v3_ON_2.zip",
+            "sha256": "0d13af71c6013c7235eff49dfee6e044302a31ef7698476138c559687014af5c",
+            "bytes": 368962162
+          },
+          "layer": "ODB_v3_ON_2",
+          "halo_features": 0,
+          "study_features": 0,
+          "local_providers": {},
+          "local_source_types": {},
+          "limitations": [
+            "Publisher describes incomplete coverage, primarily larger cities.",
+            "Provider download dates do not establish feature observation dates.",
+            "Source type/use/address/height may be absent, sentinel-coded or unverified.",
+            "Footprints do not establish occupancy, participation, permits or vacant-lot receptors.",
+            "No current all-Ontario noise-receptor clearance is inferred.",
+            "Overlap with previously acquired Ontario building sources requires provenance-aware use; do not sum as unique real-world buildings."
+          ]
+        },
+        {
+          "id": "ontario_part_3",
+          "source_url": "https://www150.statcan.gc.ca/n1/pub/34-26-0001/342600012018001-eng.htm",
+          "download_url": "https://www150.statcan.gc.ca/pub/34-26-0001/2018001/zip/ODB_v3_ON_3.zip",
+          "publisher": "Statistics Canada",
+          "license": "Open Government Licence – Canada; bundled provider-specific provenance and licence records retained",
+          "license_url": "https://open.canada.ca/en/open-government-licence-canada",
+          "release_date": "2025-04-15",
+          "collection_period": "2024-11/2025-04",
+          "input": {
+            "path": "data/screening/raw/2026-11-25/additional_buildings/statcan_odb_v3/part_3/ODB_v3_ON_3.gpkg",
+            "sha256": "ba5d7760c0cb0fb7f1f6504153c701372ed5295c940d8a6be730e2f69288d4ea",
+            "bytes": 747864064
+          },
+          "archive": {
+            "path": "data/screening/raw/2026-11-25/additional_buildings/statcan_odb_v3/ODB_v3_ON_3.zip",
+            "sha256": "1c43c8cb631801fc192fd325c51e4415cb91a06b6fed8c21844512d2e2847c0e",
+            "bytes": 298980684
+          },
+          "layer": "ODB_v3_ON_3",
+          "halo_features": 9142,
+          "study_features": 7765,
+          "local_providers": {
+            "District of Muskoka": 9125,
+            "Government of Ontario": 17
+          },
+          "local_source_types": {
+            "..": 9142
+          },
+          "limitations": [
+            "Publisher describes incomplete coverage, primarily larger cities.",
+            "Provider download dates do not establish feature observation dates.",
+            "Source type/use/address/height may be absent, sentinel-coded or unverified.",
+            "Footprints do not establish occupancy, participation, permits or vacant-lot receptors.",
+            "No current all-Ontario noise-receptor clearance is inferred.",
+            "Overlap with previously acquired Ontario building sources requires provenance-aware use; do not sum as unique real-world buildings."
+          ]
+        }
+      ],
+      "crs": "EPSG:4326",
+      "scope": "Complete spatial selections from retained native public inventories; study plus1km halo; whole intersecting footprints retained.",
+      "query_bbox": [
+        -79.29576516182166,
+        45.271501353853346,
+        -79.13932488160305,
+        45.38185500443539
+      ],
+      "geometry_processing": "Valid original footprints; repairs logged; no simplification, buffer, hull, parcel substitution or use inference.",
+      "limitations": [
+        "Not all real-world or current buildings are guaranteed mapped.",
+        "Local ODB type values are unclassified; these are mapped building footprints, not verified residential-house labels.",
+        "Source overlaps are preserved with provenance; feature counts are not unique real-world building counts and must not be summed as occupied area.",
+        "No surrounding-house buffer is added. Raster cells touched by footprints may extend beyond actual walls at20m resolution.",
+        "2025 publication/collection dates do not prove current feature observation dates."
+      ]
+    },
+    "streams": {
+      "title": "Watercourses",
+      "source_url": "https://data.ontario.ca/en/dataset/ontario-hydro-network-watercourse",
+      "endpoint": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open01/MapServer/26",
+      "license": "Open Government Licence – Ontario",
+      "publisher": "Geospatial Ontario",
+      "retrieved_utc": "2026-11-27T21:23:16+00:00",
+      "limitations": [
+        "Line geometry does not establish channel width, banks, flood extent or crossing permissions.",
+        "Only the specified query halo is cached; do not interpret absence outside it as feature absence.",
+        "A publisher may expand an envelope when projecting it into its source CRS; exact geometry clipping must occur in preparation."
+      ],
+      "status": "ok",
+      "geojson": "data/screening/raw/2026-11-27/huntsville/vectors/streams/streams.geojson",
+      "sha256": "cf5951e5d8cab8431c8d34927d928068bfa2e94804d32248bc513bcee2715e53",
+      "bytes": 1461599,
+      "feature_count": 872,
+      "query_bbox": [
+        -79.29576516182166,
+        45.271501353853346,
+        -79.13932488160305,
+        45.38185500443539
+      ],
+      "pilot_bbox": [
+        -79.28275064385794,
+        45.280704711684095,
+        -79.15238377570486,
+        45.37266611123243
+      ],
+      "scope": "Publisher envelope selection around pilot halo; whole source features retained; exact clipping required in preparation",
+      "source_count_verified": 872,
+      "object_id_field": "OBJECTID",
+      "source_selection": {
+        "where": "1=1",
+        "f": "json",
+        "geometry": "-79.29576516182166,45.271501353853346,-79.13932488160305,45.38185500443539",
+        "geometryType": "esriGeometryEnvelope",
+        "inSR": 4326,
+        "spatialRel": "esriSpatialRelIntersects"
+      },
+      "crs": "EPSG:4326",
+      "source_spatial_reference": {
+        "wkid": 4269,
+        "latestWkid": 4269,
+        "xyTolerance": 2e-07,
+        "zTolerance": 2,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 11258999068426.24,
+        "falseZ": 0,
+        "zUnits": 1,
+        "falseM": -100000,
+        "mUnits": 10000
+      },
+      "source_geometry_type": "esriGeometryPolyline",
+      "publisher_copyright": "https://www.ontario.ca/page/open-government-licence-ontario",
+      "source_time_info": null,
+      "source_editing_info": null,
+      "published_date_fields": {
+        "GEOMETRY_UPDATE_DATETIME": {
+          "non_null_count": 872,
+          "null_count": 0,
+          "minimum_utc": "2016-10-07T09:31:54+00:00",
+          "maximum_utc": "2024-02-06T14:23:33+00:00"
+        },
+        "EFFECTIVE_DATETIME": {
+          "non_null_count": 872,
+          "null_count": 0,
+          "minimum_utc": "2016-10-05T14:52:15+00:00",
+          "maximum_utc": "2024-02-06T14:09:53+00:00"
+        },
+        "SYSTEM_DATETIME": {
+          "non_null_count": 872,
+          "null_count": 0,
+          "minimum_utc": "2016-10-07T23:47:15+00:00",
+          "maximum_utc": "2024-02-08T15:44:59+00:00"
+        }
+      },
+      "currency_note": "Retrieval date is not survey/current-condition date. Attribute date ranges describe their named source fields only; completeness and currency still require review.",
+      "metadata": "data/screening/raw/2026-11-27/huntsville/vectors/streams/metadata.json",
+      "metadata_sha256": "32bed0d7b68725bc8e0172b2b010924091d9d38e36823dcea5cb8c986de04af4",
+      "pages": [
+        {
+          "path": "data/screening/raw/2026-11-27/huntsville/vectors/streams/pages/3737-354416-150.geojson",
+          "sha256": "dea341ccdf0682f65b6e8180f4b85263d2fe7510ba01b0dc99e32097071620d4",
+          "features": 150
+        },
+        {
+          "path": "data/screening/raw/2026-11-27/huntsville/vectors/streams/pages/357637-675710-150.geojson",
+          "sha256": "92d1ae945311b2ee0f9ca3bace129fb782f1a9273144ac0176a5041d111f9501",
+          "features": 150
+        },
+        {
+          "path": "data/screening/raw/2026-11-27/huntsville/vectors/streams/pages/680023-971681-150.geojson",
+          "sha256": "75a95a29c87852e02b42c7f61f4b28d5e922ad908c34cd6fafb1ef62ac96aa7b",
+          "features": 150
+        },
+        {
+          "path": "data/screening/raw/2026-11-27/huntsville/vectors/streams/pages/976698-1366332-150.geojson",
+          "sha256": "60ca9bcd0a75da623fa70f7a8b59d3c7ad0207d0f7489355a868b8989459ce7e",
+          "features": 150
+        },
+        {
+          "path": "data/screening/raw/2026-11-27/huntsville/vectors/streams/pages/1367120-1688616-150.geojson",
+          "sha256": "2358d9a69dbfa8f1f058ea75b67c98c01405f28109bdbef25e78874f9fcbfe78",
+          "features": 150
+        },
+        {
+          "path": "data/screening/raw/2026-11-27/huntsville/vectors/streams/pages/1691407-2696407-122.geojson",
+          "sha256": "576c81b0a7491189604a00a23dbc177709187021f967cf15e3ff98cc0584a0d8",
+          "features": 122
+        }
+      ],
+      "transformation": "Publisher full-resolution WGS84 query; outFields=*; no maxAllowableOffset or geometryPrecision; no clipping, rounding or repairs. M measures not requested; Z requested.",
+      "geometry_types": {
+        "LineString": 872
+      },
+      "invalid_geometry_count": 0,
+      "null_geometry_count": 0,
+      "empty_geometry_count": 0,
+      "actual_geometry_bbox": [
+        -79.32804732192174,
+        45.269298771954325,
+        -79.13005325803996,
+        45.385853188070215
+      ]
+    },
+    "roads": {
+      "status": "ok",
+      "title": "All physical Ontario Road Network road elements in Huntsville",
+      "geojson": "data/screening/raw/2026-11-27/huntsville_footprint_comparison/roads.geojson",
+      "sha256": "bea84579b31d498eb99ea5f2f0c9195940ba0e91bcd82b27931e4cc10d7cdbf1",
+      "bytes": 932645,
+      "feature_count": 870,
+      "source_url": "https://open.canada.ca/data/en/dataset/c8719fa7-f09c-46fa-a928-f13dd3b613e5",
+      "publisher": "Geospatial Ontario",
+      "license": "Open Government Licence - Ontario",
+      "crs": "EPSG:4326",
+      "source_layer": "ORN_ROAD_NET_ELEMENT",
+      "source_data_path": "data/screening/raw/2026-11-25/additional/roads/native/Non_Sensitive.gdb",
+      "native_provenance": {
+        "source_url": "https://open.canada.ca/data/en/dataset/c8719fa7-f09c-46fa-a928-f13dd3b613e5",
+        "license": "Open Government Licence - Ontario",
+        "retrieved_utc": "2026-11-25T17:54:23+00:00",
+        "scope": "Complete native publisher Ontario archive; no regional clipping",
+        "limitations": [
+          "Road centerlines are not paved road boundaries or legal rights-of-way; core geometry has no width field.",
+          "Native related tables are retained, including classification, lane count and road surface. Lane counts must not be converted to assumed legal widths.",
+          "A centerline-intersection screening exclusion requires an explicit conservative study rule, not an access-distance score or asserted statutory setback.",
+          "Archive and live-service counts differ; retained complete versions may have different extraction times. Do not describe archive as an exact live-service snapshot."
+        ],
+        "id": "roads",
+        "path": "data/screening/raw/2026-11-25/additional/roads/native/Non_Sensitive.gdb",
+        "layer": "ORN_ROAD_NET_ELEMENT",
+        "feature_count": 585332,
+        "public": true,
+        "native_files_manifest": "data/screening/raw/2026-11-25/additional/roads/native_files.json",
+        "native_files_manifest_sha256": "7a5308e91f81506396cda342cf1cf213156f598b523f7483c91cd4a721d3b645",
+        "archive": "data/screening/raw/2026-11-25/additional/roads/ORNELEM.zip",
+        "archive_sha256": "5e3743c3ac9065bfc47561c2a6cc0f546ccd75d4c44959f2979fd8b98825e564"
+      },
+      "selection": "ROAD_ELEMENT_TYPE = 'ROAD ELEMENT'",
+      "query_bbox": [
+        -79.29576516182166,
+        45.271501353853346,
+        -79.13932488160305,
+        45.38185500443539
+      ],
+      "scope": "All physical road classes; study plus1kmhalo; full source geometries retained; ferry and virtual connections excluded.",
+      "geometry_processing": "No width, buffer, class threshold or property boundary assigned; original sourceXY centreline retained.",
+      "limitations": [
+        "Road centerlines are not paved road boundaries or legal rights-of-way; core geometry has no width field.",
+        "Native related tables are retained, including classification, lane count and road surface. Lane counts must not be converted to assumed legal widths.",
+        "A centerline-intersection screening exclusion requires an explicit conservative study rule, not an access-distance score or asserted statutory setback.",
+        "Archive and live-service counts differ; retained complete versions may have different extraction times. Do not describe archive as an exact live-service snapshot.",
+        "The requested any-road exclusion is implemented as an explicitly labelled20mroad-crossing-cell study proxy. It is not a measured road occupation width; adjacent land in the same cell is conservatively removed."
+      ]
+    }
+  },
+  "created_utc": "2026-11-27T21:54:55+00:00",
+  "coverage_note": "Whole-province sources or complete local source queries; old Wellington–Dufferin halo selections are not reused as Huntsville absence evidence.",
+  "parent_manifest": "data/screening/manifests/huntsville_vectors.json",
+  "parent_manifest_sha256": "85347b6c1b52dae73a9edce2b12a1add1748e2e1cb54ed207eab5b2811963d9b"
+}

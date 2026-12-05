@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "study_id": "huntsville-100km2",
+  "name": "Huntsville · 100 km²",
+  "node_prefix": "HV",
+  "crs": "EPSG:26917",
+  "bounds": [
+    634678.1519879013,
+    5015789.110317766,
+    644678.1519879013,
+    5025789.110317766
+  ],
+  "cell_size_m": 1000,
+  "sample_m": 20,
+  "centre": {
+    "longitude": -79.21761763722048,
+    "latitude": 45.32670184851322,
+    "easting_m": 639678.1519879013,
+    "northing_m": 5020789.110317766,
+    "source_url": "https://geolocator.api.geo.ca/?q=37%20Main%20Street%20East%2C%20Huntsville%2C%20Ontario&lang=en&keys=locate",
+    "official_address_reference": "https://www.huntsville.ca/contact-us/",
+    "label": "Downtown reference: Huntsville Town Hall address, 37 Main Street East",
+    "interpretation": "NRCan interpolated address point used as an approximate downtown anchor; not a municipal centroid, surveyed building centroid or legal boundary.",
+    "response": "data/screening/raw/2026-11-27/huntsville/centre/geolocator.json",
+    "response_sha256": "3b3e36d242d32659deeaa6a8ae6f1cf89514b931f9c6677b821866260b8f390c"
+  },
+  "vector_manifest": "data/screening/manifests/huntsville_vectors.json",
+  "preparation_manifest": "data/screening/prepared/huntsville/preparation.json",
+  "raster_manifest": "data/screening/manifests/huntsville_rasters.json",
+  "infrastructure": "data/screening/raw/2026-11-27/huntsville_infrastructure",
+  "area_km2": 100.0,
+  "grid_note": "10 km by 10 km square in NAD83 / UTM zone17N, centred exactly on the recorded address coordinate; 100 one-km parents and 250,000 twenty-metre cells.",
+  "crown_policy_audit": "data/screening/raw/2026-11-27/huntsville_infrastructure/Crown Policy Audit.json"
+}

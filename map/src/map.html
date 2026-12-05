@@ -19,9 +19,11 @@
     {{ this.html.render(**kwargs) }}
     <div class="map-top">
       <button type="button" id="ontario-view" class="map-button">Ontario view</button>
-      <label class="map-button region-label"><span class="sr-only">Zoom to a region</span><select id="region"><option value="">Zoom to a region</option><option value="southwest">Southwestern Ontario</option><option value="central">Central Ontario</option><option value="east">Eastern Ontario</option><option value="north">Northern Ontario</option></select></label>
+      <label class="map-button region-label"><span class="sr-only">Zoom to a region</span><select id="region"><option value="">Zoom to a region</option><option value="southwest">Southwestern Ontario</option><option value="central">Central Ontario</option><option value="east">Eastern Ontario</option><option value="north">Northern Ontario</option><option value="pilot_wd">Pilot: Wellington–Dufferin (OSM)</option><option value="pilot_huntsville">Pilot: Huntsville 100 km² (OSM)</option></select></label>
+      <label class="map-button siting-selector-label" hidden><span>Siting:</span><select id="siting-selector" aria-label="Ontario siting results"><option value="wind">Wind</option><option value="solar">Solar</option><option value="">Off</option></select></label>
       <button type="button" id="open-coordinate-search" class="map-button" aria-haspopup="dialog" aria-controls="coordinate-search">Go to coordinates</button>
       <button type="button" id="open-sources" class="map-button" aria-haspopup="dialog" aria-controls="sources">Sources</button>
+      <p id="siting-summary" class="siting-summary" role="status" hidden></p>
     </div>
     <details id="map-legend" class="map-legend" aria-label="Map legend" open hidden>
       <summary>Legend</summary>
@@ -84,6 +86,7 @@
     @@CONTEXT_LAYERS_JS@@
     @@LAYER_PANEL_JS@@
     @@COORDINATE_SEARCH_JS@@
+    @@SITING_RESULTS_JS@@
     @@MAP_JS@@
     @@BASEMAP_JS@@
   </script>

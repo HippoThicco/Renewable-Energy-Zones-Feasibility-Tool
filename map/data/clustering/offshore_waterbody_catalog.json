@@ -1,0 +1,584 @@
+{
+  "schema_version": "1.0",
+  "created_date": "2026-11-27",
+  "purpose": "Retain named-water context for a future offshore wind scenario; no offshore screening or present eligibility change.",
+  "active_offshore_scenario": false,
+  "public_sources_only": true,
+  "source": {
+    "publisher": "Geospatial Ontario",
+    "source_url": "https://open.canada.ca/data/en/dataset/423655e0-2bb8-4dc2-a1ec-6d7b25915d18",
+    "download_url": "https://ws.gisetl.lrc.gov.on.ca/fmedatadownload/Packages/fgdb/OHNWBDY.zip",
+    "license": "Open Government Licence - Ontario",
+    "retrieved_utc": "2026-11-25T17:51:23+00:00",
+    "coverage": "Complete native publisher Ontario archive; no regional clipping",
+    "total_native_features": 1407380,
+    "native_data_path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+    "layer": "OHN_WATERBODY",
+    "source_manifest_path": "data/screening/manifests/additional_sources.json",
+    "source_manifest_sha256": "683804f2cc2d944b8913d289e72a0bf9f52976c6d1a394dd2527beef1f927627",
+    "native_files_manifest_path": "data/screening/raw/2026-11-25/additional/water/native_files.json",
+    "native_files_manifest_sha256": "824ee0bbdbc8c68d1b0a5cc4586b0a020c59bb37aaf797568bdc21090b78fb4d",
+    "archive_path": "data/screening/raw/2026-11-25/additional/water/OHNWBDY.zip",
+    "archive_sha256": "1ac04c4eae5d37e937dd44e5eb96ab44bfbc942603253db91307904615e584e6"
+  },
+  "selection": {
+    "field": "OFFICIAL_NAME_LABEL",
+    "method": "Exact published names, validated against GEL_NAME_IDENT; no substring or proximity inference",
+    "record_count": 36
+  },
+  "areas": [
+    {
+      "id": "lake_ontario",
+      "display_name": "Lake Ontario",
+      "official_name_label": "Lake Ontario (lac Ontario)",
+      "gel_name_ident": "88f93aedba2911d892e2080020a0f4c9",
+      "native_record_count": 11,
+      "future_research_interest": true,
+      "offshore_feasibility": "not_assessed",
+      "ontario_jurisdiction": "not_delineated",
+      "assumed_capacity_mw": null,
+      "records": [
+        {
+          "ogf_id": "121756040",
+          "official_name_label": "Lake Ontario (lac Ontario)",
+          "gel_name_ident": "88f93aedba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 5 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "121756040"
+          }
+        },
+        {
+          "ogf_id": "122032953",
+          "official_name_label": "Lake Ontario (lac Ontario)",
+          "gel_name_ident": "88f93aedba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 10 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "122032953"
+          }
+        },
+        {
+          "ogf_id": "127167864",
+          "official_name_label": "Lake Ontario (lac Ontario)",
+          "gel_name_ident": "88f93aedba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 5 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "127167864"
+          }
+        },
+        {
+          "ogf_id": "127971451",
+          "official_name_label": "Lake Ontario (lac Ontario)",
+          "gel_name_ident": "88f93aedba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 5 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "127971451"
+          }
+        },
+        {
+          "ogf_id": "321509934",
+          "official_name_label": "Lake Ontario (lac Ontario)",
+          "gel_name_ident": "88f93aedba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 5 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "321509934"
+          }
+        },
+        {
+          "ogf_id": "321509936",
+          "official_name_label": "Lake Ontario (lac Ontario)",
+          "gel_name_ident": "88f93aedba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 5 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "321509936"
+          }
+        },
+        {
+          "ogf_id": "321509984",
+          "official_name_label": "Lake Ontario (lac Ontario)",
+          "gel_name_ident": "88f93aedba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 1000 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "321509984"
+          }
+        },
+        {
+          "ogf_id": "321994737",
+          "official_name_label": "Lake Ontario (lac Ontario)",
+          "gel_name_ident": "88f93aedba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 5 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "321994737"
+          }
+        },
+        {
+          "ogf_id": "1251187148",
+          "official_name_label": "Lake Ontario (lac Ontario)",
+          "gel_name_ident": "88f93aedba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 10 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "1251187148"
+          }
+        },
+        {
+          "ogf_id": "1251187272",
+          "official_name_label": "Lake Ontario (lac Ontario)",
+          "gel_name_ident": "88f93aedba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 10 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "1251187272"
+          }
+        },
+        {
+          "ogf_id": "1251187561",
+          "official_name_label": "Lake Ontario (lac Ontario)",
+          "gel_name_ident": "88f93aedba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 10 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "1251187561"
+          }
+        }
+      ]
+    },
+    {
+      "id": "lake_huron",
+      "display_name": "Lake Huron",
+      "official_name_label": "Lake Huron (lac Huron)",
+      "gel_name_ident": "db22b548ba2911d892e2080020a0f4c9",
+      "native_record_count": 10,
+      "future_research_interest": true,
+      "offshore_feasibility": "not_assessed",
+      "ontario_jurisdiction": "not_delineated",
+      "assumed_capacity_mw": null,
+      "records": [
+        {
+          "ogf_id": "67817948",
+          "official_name_label": "Lake Huron (lac Huron)",
+          "gel_name_ident": "db22b548ba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 10 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "67817948"
+          }
+        },
+        {
+          "ogf_id": "67817950",
+          "official_name_label": "Lake Huron (lac Huron)",
+          "gel_name_ident": "db22b548ba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 10 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "67817950"
+          }
+        },
+        {
+          "ogf_id": "67817952",
+          "official_name_label": "Lake Huron (lac Huron)",
+          "gel_name_ident": "db22b548ba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 10 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "67817952"
+          }
+        },
+        {
+          "ogf_id": "67817953",
+          "official_name_label": "Lake Huron (lac Huron)",
+          "gel_name_ident": "db22b548ba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 10 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "67817953"
+          }
+        },
+        {
+          "ogf_id": "67817954",
+          "official_name_label": "Lake Huron (lac Huron)",
+          "gel_name_ident": "db22b548ba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 10 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "67817954"
+          }
+        },
+        {
+          "ogf_id": "115638587",
+          "official_name_label": "Lake Huron (lac Huron)",
+          "gel_name_ident": "db22b548ba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 5 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "115638587"
+          }
+        },
+        {
+          "ogf_id": "125431870",
+          "official_name_label": "Lake Huron (lac Huron)",
+          "gel_name_ident": "db22b548ba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 10 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "125431870"
+          }
+        },
+        {
+          "ogf_id": "127707556",
+          "official_name_label": "Lake Huron (lac Huron)",
+          "gel_name_ident": "db22b548ba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 5 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "127707556"
+          }
+        },
+        {
+          "ogf_id": "149652174",
+          "official_name_label": "Lake Huron (lac Huron)",
+          "gel_name_ident": "db22b548ba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 5 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "149652174"
+          }
+        },
+        {
+          "ogf_id": "601358640",
+          "official_name_label": "Lake Huron (lac Huron)",
+          "gel_name_ident": "db22b548ba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 10 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "601358640"
+          }
+        }
+      ]
+    },
+    {
+      "id": "georgian_bay",
+      "display_name": "Georgian Bay",
+      "official_name_label": "Georgian Bay (baie Georgienne)",
+      "gel_name_ident": "b0ec20e3ba2911d892e2080020a0f4c9",
+      "native_record_count": 15,
+      "future_research_interest": true,
+      "offshore_feasibility": "not_assessed",
+      "ontario_jurisdiction": "not_delineated",
+      "assumed_capacity_mw": null,
+      "records": [
+        {
+          "ogf_id": "67696988",
+          "official_name_label": "Georgian Bay (baie Georgienne)",
+          "gel_name_ident": "b0ec20e3ba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 10 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "67696988"
+          }
+        },
+        {
+          "ogf_id": "67698307",
+          "official_name_label": "Georgian Bay (baie Georgienne)",
+          "gel_name_ident": "b0ec20e3ba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 10 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "67698307"
+          }
+        },
+        {
+          "ogf_id": "70347848",
+          "official_name_label": "Georgian Bay (baie Georgienne)",
+          "gel_name_ident": "b0ec20e3ba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 10 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "70347848"
+          }
+        },
+        {
+          "ogf_id": "70653420",
+          "official_name_label": "Georgian Bay (baie Georgienne)",
+          "gel_name_ident": "b0ec20e3ba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 10 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "70653420"
+          }
+        },
+        {
+          "ogf_id": "114724525",
+          "official_name_label": "Georgian Bay (baie Georgienne)",
+          "gel_name_ident": "b0ec20e3ba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 5 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "114724525"
+          }
+        },
+        {
+          "ogf_id": "114724545",
+          "official_name_label": "Georgian Bay (baie Georgienne)",
+          "gel_name_ident": "b0ec20e3ba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 5 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "114724545"
+          }
+        },
+        {
+          "ogf_id": "119940329",
+          "official_name_label": "Georgian Bay (baie Georgienne)",
+          "gel_name_ident": "b0ec20e3ba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 5 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "119940329"
+          }
+        },
+        {
+          "ogf_id": "120008504",
+          "official_name_label": "Georgian Bay (baie Georgienne)",
+          "gel_name_ident": "b0ec20e3ba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 5 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "120008504"
+          }
+        },
+        {
+          "ogf_id": "149652247",
+          "official_name_label": "Georgian Bay (baie Georgienne)",
+          "gel_name_ident": "b0ec20e3ba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 5 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "149652247"
+          }
+        },
+        {
+          "ogf_id": "320992536",
+          "official_name_label": "Georgian Bay (baie Georgienne)",
+          "gel_name_ident": "b0ec20e3ba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 10 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "320992536"
+          }
+        },
+        {
+          "ogf_id": "320992539",
+          "official_name_label": "Georgian Bay (baie Georgienne)",
+          "gel_name_ident": "b0ec20e3ba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 5 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "320992539"
+          }
+        },
+        {
+          "ogf_id": "321003839",
+          "official_name_label": "Georgian Bay (baie Georgienne)",
+          "gel_name_ident": "b0ec20e3ba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 5 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "321003839"
+          }
+        },
+        {
+          "ogf_id": "321003841",
+          "official_name_label": "Georgian Bay (baie Georgienne)",
+          "gel_name_ident": "b0ec20e3ba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 5 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "321003841"
+          }
+        },
+        {
+          "ogf_id": "321514560",
+          "official_name_label": "Georgian Bay (baie Georgienne)",
+          "gel_name_ident": "b0ec20e3ba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 5 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "321514560"
+          }
+        },
+        {
+          "ogf_id": "851705158",
+          "official_name_label": "Georgian Bay (baie Georgienne)",
+          "gel_name_ident": "b0ec20e3ba2911d892e2080020a0f4c9",
+          "waterbody_type": "Lake",
+          "permanency": "Permanent",
+          "location_accuracy": "Within 10 metres",
+          "source_geometry_reference": {
+            "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+            "layer": "OHN_WATERBODY",
+            "identifier_field": "OGF_ID",
+            "identifier_value": "851705158"
+          }
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Named waterbody records are hydrographic source features, not development areas, complete-lake guarantees, legal tenure or approved offshore sites.",
+    "Each named area is represented by multiple source records; preserve OGF_ID as text and source geometry references. No simplified replacement geometry is introduced.",
+    "The current provincial analytical boundary is a Statistics Canada cartographic product following coastlines; it omits sampled Great Lakes water points and must not be used as an offshore territorial limit.",
+    "The map display uses a different simplified Geospatial Ontario boundary that includes sampled Great Lakes points. Its offshore legal extent has not been verified.",
+    "Ontario jurisdiction and cross-border limits require a separately verified offshore boundary; no whole-lake jurisdiction is assumed here.",
+    "Bathymetry, bottom conditions, ice, navigation, environmental constraints, offshore wind characteristics, grid connection, tenure and approvals have not been assessed by this context catalogue.",
+    "Published location accuracy varies by source record, including one Lake Ontario record labelled Within 1000 metres.",
+    "This catalogue names the three requested study interests; it is not an exhaustive register of offshore opportunities or a feasibility classification."
+  ]
+}

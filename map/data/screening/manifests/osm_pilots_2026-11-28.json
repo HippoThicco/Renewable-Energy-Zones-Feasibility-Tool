@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "snapshot_date": "2026-11-28",
+  "public_sources_only": true,
+  "osm_license": "Open Database Licence (ODbL) 1.0 — © OpenStreetMap contributors",
+  "osm_license_url": "https://www.openstreetmap.org/copyright",
+  "statcan_license": "Statistics Canada Open Licence",
+  "statcan_license_url": "https://www.statcan.gc.ca/en/reference/licence",
+  "studies": {
+    "huntsville": {
+      "title": "Huntsville 100 km² study + >3.5 km halo",
+      "bbox_wgs84": [
+        -79.325,
+        45.25,
+        -79.11,
+        45.405
+      ],
+      "study_bounds_26917": [
+        634678.1519879013,
+        5015789.110317766,
+        644678.1519879013,
+        5025789.110317766
+      ],
+      "osm_xml": "data/screening/raw/2026-11-28/osm/huntsville.osm",
+      "query_file": "data/screening/raw/2026-11-28/osm/huntsville.overpass.ql",
+      "query_sha256": "18ec92229a57060abc4f0463faf33d6c1311b3c1ba1e222a2b1860b69266c4d7",
+      "endpoint": "https://overpass-api.de/api/interpreter",
+      "retrieved_utc": "2026-11-28T21:16:51+00:00",
+      "bytes": 15987048,
+      "sha256": "c31c0dba4c605eceec09e7c49fc5fc40f0dc2d112f8896d44edf13fa921324cc"
+    },
+    "wellington_dufferin": {
+      "title": "Wellington–Dufferin 3,960 km² study + >3.5 km halo",
+      "bbox_wgs84": [
+        -80.8,
+        43.665,
+        -79.95,
+        44.335
+      ],
+      "study_bounds_26917": [
+        520000.0,
+        4839000.0,
+        580000.0,
+        4905000.0
+      ],
+      "osm_xml": "data/screening/raw/2026-11-28/osm/wellington_dufferin.osm",
+      "query_file": "data/screening/raw/2026-11-28/osm/wellington_dufferin.overpass.ql",
+      "query_sha256": "ed4917267afcfdb252e4e04f2ae9787d7a1192ddc6d6543750a83c5da1020762",
+      "endpoint": "https://overpass-api.de/api/interpreter",
+      "retrieved_utc": "2026-11-28T21:17:51+00:00",
+      "bytes": 84007215,
+      "sha256": "cc300a4fc97df4c0b6537a0832a1a03521f2040e92ff669693783a995c12654c"
+    }
+  },
+  "statcan_population_centres_2021": {
+    "path": "data/screening/raw/2026-11-28/osm/statcan_population_centres_2021_ontario.geojson",
+    "endpoint": "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Digital_boundary_files/MapServer/7/query",
+    "retrieved_utc": "2026-11-28T21:16:11+00:00",
+    "feature_count": 298,
+    "bytes": 5511635,
+    "sha256": "3135348a829de9e9d87780c29aed24d1a97f5e8d08842186ba5796db78a71a19"
+  }
+}

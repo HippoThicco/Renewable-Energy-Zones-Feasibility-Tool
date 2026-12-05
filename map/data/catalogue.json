@@ -1,6 +1,14 @@
 {
-  "checked": "18 November 2026",
+  "checked": "29 November 2026",
   "groups": [
+    {
+      "title": "Southwestern Ontario REZ (OSM 50 m)",
+      "open": true
+    },
+    {
+      "title": "OSM pilots & REZ zones (Nov 28)",
+      "open": true
+    },
     {
       "title": "Municipalities & agriculture",
       "open": true
@@ -38,6 +46,634 @@
     ]
   },
   "layers": [
+    {
+      "id": "sw_ontario_boundary",
+      "title": "SW Ontario study regions (16 counties / 24 divisions)",
+      "type": "geojson",
+      "publisher": "Ontario REZ Screening Map (Nov 29 SW Ontario)",
+      "source": "https://www.openstreetmap.org/copyright",
+      "note": "37,974.1 km² Southwestern Ontario study domain across 105 lower-/single-tier municipalities (24 upper-/single-tier counties and separated cities west of GTA & Hamilton-Niagara, excluding Great Lakes water rows). Click any region for Solar and Wind viable area, indicative MW (~35 MW/km² Solar, ~4 MW/km² Wind; not approvals), and Sept 2025 WCO wind-host listing counts.",
+      "group": "Southwestern Ontario REZ (OSM 50 m)",
+      "pane": "locations",
+      "license": "Open Database Licence (ODbL) 1.0 / Open Government Licence",
+      "credit": "OpenStreetMap · StatCan · Geospatial Ontario · OMAFA · AAFC · NRCan",
+      "vintage": "29 November 2026",
+      "scale": "50 m analysis grid (EPSG:26917)",
+      "file": "data/snapshots/sw-ontario-study-boundary.geojson",
+      "default": true,
+      "style": {
+        "color": "#0f172a",
+        "weight": 2.0,
+        "dashArray": "5 3",
+        "fillColor": "#0ea5e9",
+        "fillOpacity": 0.04
+      },
+      "legendTitle": "SW Ontario Study Regions (105 munis)",
+      "legend": [
+        {
+          "shape": "polygon",
+          "label": "SW Ontario upper-/single-tier regions (24)",
+          "color": "#0ea5e9",
+          "fillOpacity": 0.12,
+          "strokeColor": "#0f172a"
+        }
+      ],
+      "fields": {
+        "name": "County / single-tier region",
+        "municipalities_count": "Lower-/single-tier municipalities",
+        "wco_unwilling_count": "WCO Sept 2025 unwilling-host munis",
+        "wco_profile": "Wind host record profile",
+        "land_area_km2": "Land area (km²)",
+        "solar_viable_km2": "Solar viable area (km², ≥5 ha)",
+        "solar_est_mw": "Solar indicative MW (~35 MW/km²)",
+        "wind_viable_km2": "Wind viable area (km², ≥25 ha)",
+        "wind_est_mw": "Wind indicative MW (~4 MW/km²)"
+      },
+      "check": "24 dissolved upper-/single-tier divisions covering 105 municipalities across 37,974.1 km²."
+    },
+    {
+      "id": "sw_ontario_solar_hdbscan",
+      "title": "SW Ontario Solar HDBSCAN REZ zones (50 m)",
+      "type": "geojson",
+      "publisher": "Ontario REZ Screening Map (Nov 29 SW Ontario)",
+      "source": "https://www.openstreetmap.org/copyright",
+      "note": "Patch-coherent blended Spatial + Feature HDBSCAN (α=0.35, min_cluster_size=50, min_samples=12) across 4,680 clean ≥5 ha Southwestern Ontario Solar patches (1,191.68 km² total; 593.91 km² across 13 dense regional corridors + 597.77 km² across 2,760 standalone outlier patches). Zero overlap with OSM urban landuse, StatCan/AAFC developed cover, buildings (+50 m), roads/rail, CLI 1-3, GGH Prime/Candidate Ag, forest, wetlands, or parks.",
+      "group": "Southwestern Ontario REZ (OSM 50 m)",
+      "pane": "locations",
+      "license": "Open Database Licence (ODbL) 1.0 / Open Government Licence",
+      "credit": "OpenStreetMap · StatCan · Geospatial Ontario · OMAFA · AAFC · NRCan",
+      "vintage": "29 November 2026",
+      "scale": "50 m grid → ≥5 ha patches",
+      "file": "data/snapshots/sw-ontario-solar-hdbscan.geojson",
+      "default": false,
+      "classField": "zone_type",
+      "style": {
+        "weight": 1.3,
+        "opacity": 0.9,
+        "fillOpacity": 0.62
+      },
+      "legendTitle": "SW Ontario Solar HDBSCAN REZs (≥5 ha)",
+      "legendNote": "Click any REZ for area, indicative MW (~35 MW/km²), mean GHI, slope, and grid distance.",
+      "legend": [
+        {
+          "shape": "polygon",
+          "value": "Clustered REZ",
+          "label": "Clustered Solar REZ",
+          "color": "#1b8a5a",
+          "strokeColor": "#0f5132",
+          "fillOpacity": 0.65
+        },
+        {
+          "shape": "polygon",
+          "value": "Standalone outlier",
+          "label": "Standalone outlier pool",
+          "color": "#64748b",
+          "strokeColor": "#334155",
+          "fillOpacity": 0.48,
+          "dashArray": "4 3"
+        }
+      ],
+      "fields": {
+        "name": "Zone",
+        "study": "Study area",
+        "zone_type": "HDBSCAN class",
+        "upper_tier_region": "Primary county / region",
+        "area_km2": "Viable area (km²)",
+        "area_ha": "Viable area (ha)",
+        "est_capacity_mw": "Indicative MW (~35 MW/km²)",
+        "n_components": "Contiguous patches",
+        "mean_solar_ghi": "Mean Solar GHI (kWh/m²/day)",
+        "mean_slope_deg": "Mean slope (°)",
+        "mean_grid_line_km": "Mean dist. to power line (km)",
+        "mean_grid_site_km": "Mean dist. to substation (km)"
+      },
+      "check": "14 features (13 Clustered Solar HDBSCAN REZs + 1 Standalone outlier pool); 0% developed/building/road overlap."
+    },
+    {
+      "id": "sw_ontario_wind_hdbscan",
+      "title": "SW Ontario Wind candidate pockets (50 m)",
+      "type": "geojson",
+      "publisher": "Ontario REZ Screening Map (Nov 29 SW Ontario)",
+      "source": "https://www.openstreetmap.org/copyright",
+      "note": "6 surviving ≥25 ha contiguous Wind pockets across Southwestern Ontario (1.705 km² / ~6.82 MW illustrative at ~4 MW/km²) after applying 550 m O. Reg. 359/09 building setbacks (5.2M combined ODB+LIO+OSM buildings), 66 Sept 2025 WCO unwilling-host exclusions, CLI 1-3 soils, forest/wetlands/parks, and road/rail clearances. Because the 6 pockets lie 50-250 km apart, HDBSCAN classifies them honestly as 6 standalone outlier pockets rather than forcing distant clusters.",
+      "group": "Southwestern Ontario REZ (OSM 50 m)",
+      "pane": "locations",
+      "license": "Open Database Licence (ODbL) 1.0 / Open Government Licence",
+      "credit": "OpenStreetMap · StatCan · Geospatial Ontario · OMAFA · GWA · WCO",
+      "vintage": "29 November 2026",
+      "scale": "50 m grid → ≥25 ha patches",
+      "file": "data/snapshots/sw-ontario-wind-hdbscan.geojson",
+      "default": false,
+      "style": {
+        "color": "#1d4ed8",
+        "weight": 2.0,
+        "opacity": 0.95,
+        "fillColor": "#3b82f6",
+        "fillOpacity": 0.68
+      },
+      "legendTitle": "SW Ontario Wind Candidate Pockets (≥25 ha)",
+      "legend": [
+        {
+          "shape": "polygon",
+          "label": "Viable Wind pocket (≥25 ha, 550 m bldg, willing)",
+          "color": "#3b82f6",
+          "strokeColor": "#1d4ed8",
+          "fillOpacity": 0.68
+        }
+      ],
+      "fields": {
+        "name": "Wind pocket",
+        "municipality": "Municipality",
+        "upper_tier_region": "Upper-/single-tier region",
+        "area_km2": "Viable area (km²)",
+        "area_ha": "Viable area (ha)",
+        "est_capacity_mw": "Indicative MW (~4 MW/km²)",
+        "mean_wind_mps": "Mean 100 m wind (m/s)",
+        "mean_slope_deg": "Mean slope (°)",
+        "mean_grid_line_km": "Mean dist. to power line (km)",
+        "mean_grid_site_km": "Mean dist. to substation (km)"
+      },
+      "check": "6 individual ≥25 ha Wind pockets across Leamington (2), Chatham-Kent, Melancthon, Brant, and Thames Centre (1.705 km² total)."
+    },
+    {
+      "id": "sw_ontario_wind_no550m_hdbscan",
+      "title": "SW Ontario Wind HDBSCAN REZs (no 550 m bldg setback)",
+      "type": "geojson",
+      "publisher": "Ontario REZ Screening Map (Nov 29 SW Ontario Sensitivity)",
+      "source": "https://www.openstreetmap.org/copyright",
+      "note": "Sensitivity scenario removing the blanket 550 m all-buildings setback for Wind while preserving 0 m physical ODB/LIO/OSM building footprints, WCO Sept 2025 unwilling municipalities (66/105), roads/rail ROWs, CLI 1-3 soils, and environmental exclusions. Yields 94.46 km² across 177 contiguous ≥25 ha patches clustered into 16 Wind HDBSCAN REZs + 35 standalone outlier patches (~377.8 MW illustrative at ~4 MW/km²). Site-level O. Reg. 359/09 non-participating noise receptor checks remain required.",
+      "group": "Southwestern Ontario REZ (OSM 50 m)",
+      "pane": "locations",
+      "license": "Open Database Licence (ODbL) 1.0 / Open Government Licence",
+      "credit": "OpenStreetMap · StatCan · Geospatial Ontario · OMAFA · GWA · WCO",
+      "vintage": "29 November 2026",
+      "scale": "50 m grid → ≥25 ha patches",
+      "file": "data/snapshots/sw-ontario-wind-no550m-hdbscan.geojson",
+      "default": false,
+      "classField": "zone_type",
+      "style": {
+        "weight": 1.4,
+        "opacity": 0.9,
+        "fillOpacity": 0.65
+      },
+      "legendTitle": "SW Ontario Wind REZs (No 550 m bldg setback)",
+      "legendNote": "Click any REZ for area, indicative MW (~4 MW/km²), mean 100 m wind speed, and grid distance.",
+      "legend": [
+        {
+          "shape": "polygon",
+          "value": "Clustered REZ",
+          "label": "Clustered Wind REZ",
+          "color": "#2563eb",
+          "strokeColor": "#1e3a8a",
+          "fillOpacity": 0.68
+        },
+        {
+          "shape": "polygon",
+          "value": "Standalone outlier",
+          "label": "Standalone outlier pool",
+          "color": "#64748b",
+          "strokeColor": "#334155",
+          "fillOpacity": 0.50,
+          "dashArray": "4 3"
+        }
+      ],
+      "fields": {
+        "name": "Zone",
+        "study": "Study scenario",
+        "zone_type": "HDBSCAN class",
+        "upper_tier_region": "Primary county / region",
+        "area_km2": "Viable area (km²)",
+        "area_ha": "Viable area (ha)",
+        "est_capacity_mw": "Indicative MW (~4 MW/km²)",
+        "n_components": "Contiguous patches",
+        "mean_wind_mps": "Mean 100 m wind (m/s)",
+        "mean_slope_deg": "Mean slope (°)",
+        "mean_grid_line_km": "Mean dist. to power line (km)",
+        "mean_grid_site_km": "Mean dist. to substation (km)"
+      },
+      "check": "17 features (16 Clustered Wind HDBSCAN REZs + 1 Standalone outlier pool); 94.46 km² total; 0% physical building/developed overlap."
+    },
+    {
+      "id": "sw_ontario_screen_solar",
+      "title": "SW Ontario screen: Solar (50 m OSM + Official)",
+      "type": "raster",
+      "publisher": "Ontario REZ Screening Map (Nov 29 SW Ontario)",
+      "source": "https://www.openstreetmap.org/copyright",
+      "note": "50 m Solar screening surface across all 37,974 km² of Southwestern Ontario combining Geofabrik OSM occupied landuse, StatCan 2021 Pop. Centres, AAFC 2025 developed cover, 50 m building clearance, 20-50 m road/rail ROWs, OMAFA CLI 1-3 soils, GGH Prime/Candidate Ag, forest, wetlands, and protected areas. Amber marks open slivers <5 ha filtered before clustering.",
+      "group": "Southwestern Ontario REZ (OSM 50 m)",
+      "pane": "siting",
+      "license": "Open Database Licence (ODbL) 1.0 / Open Government Licence",
+      "credit": "OpenStreetMap · StatCan · Geospatial Ontario · OMAFA · AAFC",
+      "vintage": "29 November 2026",
+      "scale": "50 m native screen (~186 m display)",
+      "file": "data/snapshots/sw-ontario-screen-solar.png",
+      "metadata": "data/provenance/sw-ontario-screen-solar.json",
+      "default": false,
+      "opacity": 0.72,
+      "minZoom": 6,
+      "legendTitle": "SW Ontario Solar Screen (≥5 ha)",
+      "legend": [
+        {"shape": "polygon", "label": "Excluded (OSM + buffers + CLI 1-3/env)", "color": "#c54d4c", "strokeColor": "#8b2f2e", "fillOpacity": 0.78},
+        {"shape": "polygon", "label": "Filtered sliver (<5 ha)", "color": "#e1a937", "strokeColor": "#9a711e", "fillOpacity": 0.78},
+        {"shape": "polygon", "label": "Viable REZ land (≥5 ha)", "color": "#1b8a5a", "strokeColor": "#0f5132", "fillOpacity": 0.90}
+      ],
+      "check": "1,191.68 km² viable across 4,680 patches ≥5 ha; 246.68 km² filtered as <5 ha slivers."
+    },
+    {
+      "id": "sw_ontario_screen_wind",
+      "title": "SW Ontario screen: Wind (50 m OSM + Official)",
+      "type": "raster",
+      "publisher": "Ontario REZ Screening Map (Nov 29 SW Ontario)",
+      "source": "https://www.openstreetmap.org/copyright",
+      "note": "50 m Wind screening surface across all 37,974 km² of Southwestern Ontario incorporating 66 Sept 2025 WCO unwilling-host municipalities, 550 m O. Reg. 359/09 building setbacks, OSM occupied land use, AAFC developed cover, road/rail ROWs, OMAFA CLI 1-3 soils, forest/wetlands/parks, and a 25 ha minimum contiguous patch filter.",
+      "group": "Southwestern Ontario REZ (OSM 50 m)",
+      "pane": "siting",
+      "license": "Open Database Licence (ODbL) 1.0 / Open Government Licence",
+      "credit": "OpenStreetMap · StatCan · Geospatial Ontario · OMAFA · WCO",
+      "vintage": "29 November 2026",
+      "scale": "50 m native screen (~186 m display)",
+      "file": "data/snapshots/sw-ontario-screen-wind.png",
+      "metadata": "data/provenance/sw-ontario-screen-wind.json",
+      "default": false,
+      "opacity": 0.72,
+      "minZoom": 6,
+      "legendTitle": "SW Ontario Wind Screen (≥25 ha)",
+      "legend": [
+        {"shape": "polygon", "label": "Excluded (550 m bldg + WCO + CLI 1-3)", "color": "#c54d4c", "strokeColor": "#8b2f2e", "fillOpacity": 0.78},
+        {"shape": "polygon", "label": "Filtered sliver (<25 ha)", "color": "#e1a937", "strokeColor": "#9a711e", "fillOpacity": 0.78},
+        {"shape": "polygon", "label": "Viable REZ land (≥25 ha)", "color": "#1b8a5a", "strokeColor": "#0f5132", "fillOpacity": 0.90}
+      ],
+      "check": "1.705 km² viable across 6 patches ≥25 ha; 7.41 km² filtered as <25 ha slivers."
+    },
+    {
+      "id": "sw_ontario_screen_wind_no550m",
+      "title": "SW Ontario screen: Wind (no 550 m bldg setback)",
+      "type": "raster",
+      "publisher": "Ontario REZ Screening Map (Nov 29 SW Ontario Sensitivity)",
+      "source": "https://www.openstreetmap.org/copyright",
+      "note": "50 m Wind sensitivity screening surface removing the blanket 550 m all-buildings setback while preserving 0 m physical ODB/LIO/OSM building footprints, 66 Sept 2025 WCO unwilling-host municipalities, OSM occupied land use, AAFC developed cover, road/rail ROWs, CLI 1-3 soils, forest/wetlands/parks, and the 25 ha minimum patch filter.",
+      "group": "Southwestern Ontario REZ (OSM 50 m)",
+      "pane": "siting",
+      "license": "Open Database Licence (ODbL) 1.0 / Open Government Licence",
+      "credit": "OpenStreetMap · StatCan · Geospatial Ontario · OMAFA · WCO",
+      "vintage": "29 November 2026",
+      "scale": "50 m native screen (~186 m display)",
+      "file": "data/snapshots/sw-ontario-screen-wind-no550m.png",
+      "metadata": "data/provenance/sw-ontario-screen-wind-no550m.json",
+      "default": false,
+      "opacity": 0.72,
+      "minZoom": 6,
+      "legendTitle": "SW Ontario Wind Screen · No 550 m Setback (≥25 ha)",
+      "legend": [
+        {"shape": "polygon", "label": "Excluded (0 m bldg + WCO + CLI 1-3)", "color": "#c54d4c", "strokeColor": "#8b2f2e", "fillOpacity": 0.78},
+        {"shape": "polygon", "label": "Filtered sliver (<25 ha)", "color": "#e1a937", "strokeColor": "#9a711e", "fillOpacity": 0.78},
+        {"shape": "polygon", "label": "Viable Wind land (≥25 ha)", "color": "#1b8a5a", "strokeColor": "#0f5132", "fillOpacity": 0.90}
+      ],
+      "check": "94.46 km² viable across 177 patches ≥25 ha; 138.43 km² filtered as <25 ha slivers."
+    },
+    {
+      "id": "sw_ontario_osm_hv_lines",
+      "title": "SW Ontario OSM transmission lines (voltages)",
+      "type": "geojson",
+      "publisher": "OpenStreetMap contributors",
+      "source": "https://www.openstreetmap.org/copyright",
+      "note": "1,224 OpenStreetMap transmission line geometries dissolved into 21 voltage-grouped corridors across Southwestern Ontario (500 kV, 230 kV, 115 kV, and lower/unspecified voltages), complementing Geospatial Ontario's unattributed Hydro Line layer.",
+      "group": "Southwestern Ontario REZ (OSM 50 m)",
+      "pane": "grid",
+      "license": "Open Database Licence (ODbL) 1.0",
+      "credit": "© OpenStreetMap contributors",
+      "vintage": "29 November 2026",
+      "scale": "Geofabrik Ontario PBF (60 m simplified)",
+      "file": "data/snapshots/sw-ontario-osm-hv-lines.geojson",
+      "default": false,
+      "classField": "voltage_band",
+      "minZoom": 7,
+      "style": {
+        "weight": 2.3,
+        "opacity": 0.9
+      },
+      "legendTitle": "SW Ontario OSM HV Lines · Voltage",
+      "legend": [
+        {"shape": "line", "value": "500 kV", "label": "500 kV line", "color": "#dc2626"},
+        {"shape": "line", "value": "230 kV", "label": "230 kV line", "color": "#d97706"},
+        {"shape": "line", "value": "115 kV", "label": "115 kV line", "color": "#0284c7"},
+        {"shape": "line", "value": "Other / unspecified", "label": "Other / unspecified voltage", "color": "#64748b"}
+      ],
+      "fields": {
+        "name": "Corridor",
+        "osm_voltage": "Recorded OSM voltage",
+        "voltage_band": "Voltage class",
+        "study": "Study area"
+      },
+      "check": "21 voltage-grouped OSM transmission line features extracted across Southwestern Ontario."
+    },
+    {
+      "id": "osm_pilot_windows",
+      "title": "OSM pilot study windows (WD & Huntsville)",
+      "type": "geojson",
+      "publisher": "Ontario REZ Screening Map (Nov 28 Pilot)",
+      "source": "https://www.openstreetmap.org/copyright",
+      "note": "Exact 3,960 km² Wellington–Dufferin and 100 km² Huntsville study boundaries used to prototype and verify OpenStreetMap hybrid exclusions, physical clearances, minimum patch filters, and Ward vs. HDBSCAN REZ clustering. Click either study window for summary statistics.",
+      "group": "OSM pilots & REZ zones (Nov 28)",
+      "pane": "locations",
+      "license": "Open Database Licence (ODbL) 1.0 / Open Government Licence",
+      "credit": "OpenStreetMap · StatCan · Geospatial Ontario · AAFC · NRCan",
+      "vintage": "28 November 2026",
+      "scale": "20 m analysis grid",
+      "file": "data/snapshots/osm-pilot-windows.geojson",
+      "default": true,
+      "style": {
+        "color": "#0f172a",
+        "weight": 2.2,
+        "dashArray": "6 4",
+        "fillColor": "#0ea5e9",
+        "fillOpacity": 0.04
+      },
+      "legendTitle": "OSM Pilot Study Windows",
+      "legend": [
+        {
+          "shape": "polygon",
+          "label": "Pilot study boundary (WD 3,960 km² · HV 100 km²)",
+          "color": "#0ea5e9",
+          "fillOpacity": 0.12,
+          "strokeColor": "#0f172a"
+        }
+      ],
+      "fields": {
+        "name": "Study window",
+        "area_km2": "Total area (km²)",
+        "solar_viable_km2": "Solar viable area (km²)",
+        "solar_est_mw": "Solar indicative MW (~35 MW/km²)",
+        "solar_patches": "Solar viable patches (≥5 ha)",
+        "solar_hdbscan_rezs": "Solar HDBSCAN REZs",
+        "wind_viable_km2": "Wind viable area (km²)",
+        "wind_est_mw": "Wind indicative MW (~4 MW/km²)",
+        "wind_patches": "Wind viable patches (≥25 ha)",
+        "rules_summary": "Applied rules"
+      },
+      "check": "2 study boundary polygons verified from Study Config.json and -osm-02 clustering runs."
+    },
+    {
+      "id": "osm_solar_hdbscan",
+      "title": "Solar HDBSCAN REZ zones (OSM pilots)",
+      "type": "geojson",
+      "publisher": "Ontario REZ Screening Map (Nov 28 Pilot)",
+      "source": "https://www.openstreetmap.org/copyright",
+      "note": "Patch-coherent blended Spatial + Feature HDBSCAN (α=0.35) zones built strictly from clean ≥5 ha Solar patches after OSM urban/landuse, AAFC developed, 50 m building, and 20–50 m road/rail clearances. Bridges across narrow country roads to group dense pockets while separating lone fields as standalone outliers.",
+      "group": "OSM pilots & REZ zones (Nov 28)",
+      "pane": "locations",
+      "license": "Open Database Licence (ODbL) 1.0 / Open Government Licence",
+      "credit": "OpenStreetMap · StatCan · Geospatial Ontario · AAFC · NRCan",
+      "vintage": "28 November 2026",
+      "scale": "20 m grid → ≥5 ha patches",
+      "file": "data/snapshots/osm-solar-hdbscan-pilots.geojson",
+      "classField": "zone_type",
+      "style": {
+        "weight": 1.4,
+        "opacity": 0.9,
+        "fillOpacity": 0.62
+      },
+      "legendTitle": "Solar HDBSCAN REZs (OSM pilots)",
+      "legendNote": "Click any zone for area, indicative MW (~35 MW/km²), mean GHI, slope, and grid distance.",
+      "legend": [
+        {
+          "shape": "polygon",
+          "value": "Clustered REZ",
+          "label": "Clustered Solar REZ",
+          "color": "#1b8a5a",
+          "strokeColor": "#0f5132",
+          "fillOpacity": 0.65
+        },
+        {
+          "shape": "polygon",
+          "value": "Standalone outlier",
+          "label": "Standalone outlier patch",
+          "color": "#64748b",
+          "strokeColor": "#334155",
+          "fillOpacity": 0.48,
+          "dashArray": "4 3"
+        }
+      ],
+      "fields": {
+        "name": "Zone",
+        "study": "Pilot window",
+        "zone_type": "HDBSCAN class",
+        "area_km2": "Viable area (km²)",
+        "area_ha": "Viable area (ha)",
+        "est_capacity_mw": "Indicative MW (~35 MW/km²)",
+        "n_components": "Contiguous patches",
+        "mean_solar_ghi": "Mean Solar GHI (kWh/m²/day)",
+        "mean_slope_deg": "Mean slope (°)",
+        "mean_grid_line_km": "Mean dist. to power line (km)",
+        "mean_grid_site_km": "Mean dist. to substation (km)"
+      },
+      "check": "17 features (13 WD REZs + 1 WD outlier pool; 2 HV REZs + 1 HV outlier pool); 0% urban/building/road overlap."
+    },
+    {
+      "id": "osm_solar_ward",
+      "title": "Solar Connected Ward groups (OSM pilots)",
+      "type": "geojson",
+      "publisher": "Ontario REZ Screening Map (Nov 28 Pilot)",
+      "source": "https://www.openstreetmap.org/copyright",
+      "note": "Stage-2 area-weighted Connected Spatial Ward feature sub-groups inside each geographic group and contiguous ≥5 ha patch across 5 balanced families (solar GHI, slope, cover, CLI soil, hydro distances). Never bridges excluded road/stream gaps.",
+      "group": "OSM pilots & REZ zones (Nov 28)",
+      "pane": "locations",
+      "license": "Open Database Licence (ODbL) 1.0 / Open Government Licence",
+      "credit": "OpenStreetMap · StatCan · Geospatial Ontario · AAFC · NRCan",
+      "vintage": "28 November 2026",
+      "scale": "20 m grid → connected patches",
+      "file": "data/snapshots/osm-solar-ward-pilots.geojson",
+      "classField": "palette_bin",
+      "style": {
+        "weight": 0.9,
+        "opacity": 0.85,
+        "fillOpacity": 0.62
+      },
+      "legendTitle": "Solar Connected Ward feature groups",
+      "legendNote": "Colours rotate across 6 palette bins to distinguish adjacent connected groups.",
+      "legend": [
+        {"shape": "polygon", "value": "Palette A", "label": "Group palette A", "color": "#2563eb", "strokeColor": "#1e3a8a", "fillOpacity": 0.62},
+        {"shape": "polygon", "value": "Palette B", "label": "Group palette B", "color": "#d97706", "strokeColor": "#92400e", "fillOpacity": 0.62},
+        {"shape": "polygon", "value": "Palette C", "label": "Group palette C", "color": "#7c3aed", "strokeColor": "#4c1d95", "fillOpacity": 0.62},
+        {"shape": "polygon", "value": "Palette D", "label": "Group palette D", "color": "#0d9488", "strokeColor": "#115e59", "fillOpacity": 0.62},
+        {"shape": "polygon", "value": "Palette E", "label": "Group palette E", "color": "#db2777", "strokeColor": "#831843", "fillOpacity": 0.62},
+        {"shape": "polygon", "value": "Palette F", "label": "Group palette F", "color": "#65a30d", "strokeColor": "#365314", "fillOpacity": 0.62}
+      ],
+      "fields": {
+        "name": "Ward group",
+        "study": "Pilot window",
+        "geographic_group_id": "Stage-1 Geographic group",
+        "area_km2": "Viable area (km²)",
+        "area_ha": "Viable area (ha)",
+        "est_capacity_mw": "Indicative MW (~35 MW/km²)",
+        "n_components": "Contiguous patches",
+        "mean_solar_ghi": "Mean Solar GHI (kWh/m²/day)",
+        "mean_slope_deg": "Mean slope (°)",
+        "mean_grid_line_km": "Mean dist. to power line (km)",
+        "mean_grid_site_km": "Mean dist. to substation (km)"
+      },
+      "check": "671 connected Ward groups across Wellington–Dufferin (658) and Huntsville (13)."
+    },
+    {
+      "id": "osm_wind_rez",
+      "title": "Wind REZ zones (OSM pilots, 550 m setback)",
+      "type": "geojson",
+      "publisher": "Ontario REZ Screening Map (Nov 28 Pilot)",
+      "source": "https://www.openstreetmap.org/copyright",
+      "note": "Viable ≥25 ha onshore Wind REZs remaining after WCO Sept 2025 unwilling-host exclusions, 550 m O. Reg. 359/09 building setbacks, OSM occupied land use, AAFC developed cover, road/rail ROWs, wetlands, forest, and CLI Class 1–3 soils. Only 3 patches (0.89 km² total) survive inside Wellington–Dufferin; 0 survive in Huntsville.",
+      "group": "OSM pilots & REZ zones (Nov 28)",
+      "pane": "locations",
+      "license": "Open Database Licence (ODbL) 1.0 / Open Government Licence",
+      "credit": "OpenStreetMap · StatCan · Geospatial Ontario · GWA · WCO",
+      "vintage": "28 November 2026",
+      "scale": "20 m grid → ≥25 ha patches",
+      "file": "data/snapshots/osm-wind-rez-pilots.geojson",
+      "style": {
+        "color": "#1d4ed8",
+        "weight": 1.8,
+        "opacity": 0.95,
+        "fillColor": "#3b82f6",
+        "fillOpacity": 0.68
+      },
+      "legendTitle": "Wind REZ zones (OSM pilots)",
+      "legend": [
+        {
+          "shape": "polygon",
+          "label": "Viable Wind REZ (≥25 ha, 550 m setback)",
+          "color": "#3b82f6",
+          "strokeColor": "#1d4ed8",
+          "fillOpacity": 0.68
+        }
+      ],
+      "fields": {
+        "name": "Wind REZ",
+        "study": "Pilot window",
+        "area_km2": "Viable area (km²)",
+        "area_ha": "Viable area (ha)",
+        "est_capacity_mw": "Indicative MW (~4 MW/km²)",
+        "n_components": "Contiguous patches",
+        "mean_wind_mps": "Mean 100 m wind (m/s)",
+        "mean_slope_deg": "Mean slope (°)",
+        "mean_grid_line_km": "Mean dist. to power line (km)",
+        "mean_grid_site_km": "Mean dist. to substation (km)"
+      },
+      "check": "3 surviving Wind REZ patches in Wellington–Dufferin (0.89 km² total)."
+    },
+    {
+      "id": "osm_screen_wd_solar",
+      "title": "OSM screen: Wellington–Dufferin Solar (20 m)",
+      "type": "raster",
+      "publisher": "Ontario REZ Screening Map (Nov 28 Pilot)",
+      "source": "https://www.openstreetmap.org/copyright",
+      "note": "20 m Solar screening surface for Wellington–Dufferin combining OSM occupied land use, StatCan 2021 Pop. Centres, AAFC 2025 developed cover, 50 m building clearance, 20–50 m road/rail ROWs, Prime Ag, CLI 1–3 soils, water, wetlands, and forest. Amber marks open slivers below 5 ha excluded before clustering.",
+      "group": "OSM pilots & REZ zones (Nov 28)",
+      "pane": "siting",
+      "license": "Open Database Licence (ODbL) 1.0 / Open Government Licence",
+      "credit": "OpenStreetMap · StatCan · Geospatial Ontario · AAFC",
+      "vintage": "28 November 2026",
+      "scale": "20 m native screen (~37 m display)",
+      "file": "data/snapshots/osm-screen-wd-solar.png",
+      "metadata": "data/provenance/osm-screen-wd-solar.json",
+      "opacity": 0.72,
+      "minZoom": 8,
+      "legendTitle": "WD Solar OSM Screen (≥5 ha)",
+      "legend": [
+        {"shape": "polygon", "label": "Excluded (OSM + buffers + rules)", "color": "#c54d4c", "strokeColor": "#8b2f2e", "fillOpacity": 0.78},
+        {"shape": "polygon", "label": "Filtered sliver (<5 ha)", "color": "#e1a937", "strokeColor": "#9a711e", "fillOpacity": 0.78},
+        {"shape": "polygon", "label": "Viable REZ land (≥5 ha)", "color": "#1b8a5a", "strokeColor": "#0f5132", "fillOpacity": 0.90}
+      ],
+      "check": "128.40 km² viable (500 patches ≥5 ha); 21.49 km² filtered as <5 ha slivers."
+    },
+    {
+      "id": "osm_screen_wd_wind",
+      "title": "OSM screen: Wellington–Dufferin Wind (20 m)",
+      "type": "raster",
+      "publisher": "Ontario REZ Screening Map (Nov 28 Pilot)",
+      "source": "https://www.openstreetmap.org/copyright",
+      "note": "20 m Wind screening surface for Wellington–Dufferin incorporating WCO Sept 2025 unwilling-host municipalities, 550 m O. Reg. 359/09 building setbacks, OSM occupied land use, AAFC developed cover, road/rail ROWs, and a 25 ha minimum patch filter.",
+      "group": "OSM pilots & REZ zones (Nov 28)",
+      "pane": "siting",
+      "license": "Open Database Licence (ODbL) 1.0 / Open Government Licence",
+      "credit": "OpenStreetMap · StatCan · Geospatial Ontario · WCO",
+      "vintage": "28 November 2026",
+      "scale": "20 m native screen (~37 m display)",
+      "file": "data/snapshots/osm-screen-wd-wind.png",
+      "metadata": "data/provenance/osm-screen-wd-wind.json",
+      "opacity": 0.72,
+      "minZoom": 8,
+      "legendTitle": "WD Wind OSM Screen (≥25 ha)",
+      "legend": [
+        {"shape": "polygon", "label": "Excluded (OSM + 550 m bldg + WCO)", "color": "#c54d4c", "strokeColor": "#8b2f2e", "fillOpacity": 0.78},
+        {"shape": "polygon", "label": "Filtered sliver (<25 ha)", "color": "#e1a937", "strokeColor": "#9a711e", "fillOpacity": 0.78},
+        {"shape": "polygon", "label": "Viable REZ land (≥25 ha)", "color": "#1b8a5a", "strokeColor": "#0f5132", "fillOpacity": 0.90}
+      ],
+      "check": "0.89 km² viable (3 patches ≥25 ha); 1.56 km² filtered as <25 ha slivers."
+    },
+    {
+      "id": "osm_screen_hv_solar",
+      "title": "OSM screen: Huntsville Solar (20 m)",
+      "type": "raster",
+      "publisher": "Ontario REZ Screening Map (Nov 28 Pilot)",
+      "source": "https://www.openstreetmap.org/copyright",
+      "note": "Exact 20 m Solar screening surface for the 100 km² Huntsville window, removing downtown Huntsville, subdivisions, parks, golf courses, roads, and 50 m building clearances that caused 83% urban false positives in Nov 27 tests.",
+      "group": "OSM pilots & REZ zones (Nov 28)",
+      "pane": "siting",
+      "license": "Open Database Licence (ODbL) 1.0 / Open Government Licence",
+      "credit": "OpenStreetMap · StatCan · Geospatial Ontario · AAFC",
+      "vintage": "28 November 2026",
+      "scale": "20 m native pixels",
+      "file": "data/snapshots/osm-screen-hv-solar.png",
+      "metadata": "data/provenance/osm-screen-hv-solar.json",
+      "opacity": 0.72,
+      "minZoom": 9,
+      "legendTitle": "Huntsville Solar OSM Screen (≥5 ha)",
+      "legend": [
+        {"shape": "polygon", "label": "Excluded (OSM + buffers + rules)", "color": "#c54d4c", "strokeColor": "#8b2f2e", "fillOpacity": 0.78},
+        {"shape": "polygon", "label": "Filtered sliver (<5 ha)", "color": "#e1a937", "strokeColor": "#9a711e", "fillOpacity": 0.78},
+        {"shape": "polygon", "label": "Viable REZ land (≥5 ha)", "color": "#1b8a5a", "strokeColor": "#0f5132", "fillOpacity": 0.90}
+      ],
+      "check": "1.58 km² viable (12 patches ≥5 ha); 0.69 km² filtered as <5 ha slivers; 0% urban overlap."
+    },
+    {
+      "id": "osm_occupied_landuse",
+      "title": "OSM occupied land use (pilots)",
+      "type": "geojson",
+      "publisher": "OpenStreetMap contributors",
+      "source": "https://www.openstreetmap.org/copyright",
+      "note": "OpenStreetMap residential, commercial, retail, industrial, institutional, quarry, cemetery, railway, park, golf course, and recreation polygons extracted for the Wellington–Dufferin and Huntsville pilot windows. Hover or click any polygon to inspect its OSM tag.",
+      "group": "OSM pilots & REZ zones (Nov 28)",
+      "pane": "screen",
+      "license": "Open Database Licence (ODbL) 1.0",
+      "credit": "© OpenStreetMap contributors",
+      "vintage": "Retrieved 28 November 2026",
+      "scale": "Overpass API vector extract (10 m simplified)",
+      "file": "data/snapshots/osm-occupied-landuse-pilots.geojson",
+      "minZoom": 10,
+      "fields": {
+        "name": "Feature",
+        "osm_category": "Category",
+        "osm_tag": "OSM tag",
+        "study": "Pilot window"
+      },
+      "context": {
+        "key": "osm_category",
+        "legendTitle": "OSM occupied land use",
+        "legendNote": "Extracted via Overpass API · © OpenStreetMap contributors (ODbL).",
+        "categories": {
+          "Residential": {"label": "Residential", "color": "#ef4444", "stroke": "#991b1b", "opacity": 0.48},
+          "Commercial & industrial": {"label": "Commercial & industrial", "color": "#8b5cf6", "stroke": "#5b21b6", "opacity": 0.48},
+          "Parks, golf & recreation": {"label": "Parks, golf & recreation", "color": "#10b981", "stroke": "#047857", "opacity": 0.44},
+          "Institutional, quarry & other": {"label": "Institutional, quarry & other", "color": "#f97316", "stroke": "#9a3412", "opacity": 0.46}
+        }
+      },
+      "legend": [
+        {"shape": "polygon", "label": "Residential", "color": "#ef4444", "strokeColor": "#991b1b", "fillOpacity": 0.48},
+        {"shape": "polygon", "label": "Commercial & industrial", "color": "#8b5cf6", "strokeColor": "#5b21b6", "fillOpacity": 0.48},
+        {"shape": "polygon", "label": "Parks, golf & recreation", "color": "#10b981", "strokeColor": "#047857", "fillOpacity": 0.44},
+        {"shape": "polygon", "label": "Institutional, quarry & other", "color": "#f97316", "strokeColor": "#9a3412", "fillOpacity": 0.46}
+      ],
+      "check": "3,229 OSM occupied polygons across Wellington–Dufferin and Huntsville."
+    },
     {
       "id": "municipal",
       "title": "Lower- & single-tier municipalities",
@@ -419,6 +1055,72 @@
       }
     },
     {
+      "id": "osm_power_lines",
+      "title": "OSM transmission lines with voltages (pilots)",
+      "type": "geojson",
+      "publisher": "OpenStreetMap contributors",
+      "source": "https://www.openstreetmap.org/copyright",
+      "note": "OpenStreetMap power lines and cables extracted across Wellington–Dufferin and Huntsville with crowd-sourced voltage tags (500 kV, 230 kV, 115 kV, and lower/unspecified voltages), complementing Geospatial Ontario's unattributed Hydro Line layer.",
+      "group": "Grid & generation",
+      "pane": "grid",
+      "license": "Open Database Licence (ODbL) 1.0",
+      "credit": "© OpenStreetMap contributors",
+      "vintage": "Retrieved 28 November 2026",
+      "file": "data/snapshots/osm-power-lines-pilots.geojson",
+      "classField": "voltage_band",
+      "minZoom": 9,
+      "style": {
+        "weight": 2.3,
+        "opacity": 0.9
+      },
+      "legendTitle": "OSM transmission lines · Voltage",
+      "legend": [
+        {"shape": "line", "value": "500 kV", "label": "500 kV line", "color": "#dc2626"},
+        {"shape": "line", "value": "230 kV", "label": "230 kV line", "color": "#d97706"},
+        {"shape": "line", "value": "115 kV", "label": "115 kV line", "color": "#0284c7"},
+        {"shape": "line", "value": "Other / unspecified", "label": "Other / unspecified voltage", "color": "#64748b"}
+      ],
+      "fields": {
+        "name": "Line",
+        "osm_voltage": "Recorded OSM voltage",
+        "voltage_band": "Voltage class",
+        "study": "Pilot window"
+      },
+      "check": "30 OSM power line features across Wellington–Dufferin (27) and Huntsville (3)."
+    },
+    {
+      "id": "osm_power_substations",
+      "title": "OSM substations & power sites (pilots)",
+      "type": "geojson",
+      "publisher": "OpenStreetMap contributors",
+      "source": "https://www.openstreetmap.org/copyright",
+      "note": "OpenStreetMap substation polygons and mapped substation nodes (25 m display buffer) across Wellington–Dufferin and Huntsville, identifying fenced electrical yard footprints.",
+      "group": "Grid & generation",
+      "pane": "grid",
+      "license": "Open Database Licence (ODbL) 1.0",
+      "credit": "© OpenStreetMap contributors",
+      "vintage": "Retrieved 28 November 2026",
+      "file": "data/snapshots/osm-power-substations-pilots.geojson",
+      "minZoom": 9,
+      "style": {
+        "color": "#581c87",
+        "weight": 1.6,
+        "opacity": 0.95,
+        "fillColor": "#a855f7",
+        "fillOpacity": 0.45
+      },
+      "legendTitle": "OSM substations & power sites",
+      "legend": [
+        {"shape": "polygon", "label": "OSM substation / power site", "color": "#a855f7", "strokeColor": "#581c87", "fillOpacity": 0.45}
+      ],
+      "fields": {
+        "name": "Site",
+        "area_ha": "Footprint area (ha)",
+        "study": "Pilot window"
+      },
+      "check": "22 OSM substation polygons/buffered sites across the two pilot windows."
+    },
+    {
       "id": "clean_generation",
       "title": "Clean power stations",
       "type": "geojson",
@@ -774,6 +1476,44 @@
       ]
     },
     {
+      "id": "statcan_pop_centres",
+      "title": "StatCan 2021 population centres (Ontario)",
+      "type": "geojson",
+      "publisher": "Statistics Canada",
+      "source": "https://www150.statcan.gc.ca/n1/pub/92-160-g/92-160-g2021002-eng.htm",
+      "note": "All 298 Statistics Canada 2021 Census Population Centres across Ontario, filling settlements omitted from Geospatial Ontario's older Built-up Area layer (such as Huntsville). Hover or click for population centre name and land area.",
+      "group": "Access & jurisdiction",
+      "pane": "screen",
+      "endpoint": "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Digital_boundary_files/MapServer/7",
+      "license": "Statistics Canada Open Licence",
+      "credit": "Statistics Canada (2021 Census)",
+      "vintage": "2021 Census",
+      "file": "data/snapshots/statcan-population-centres-2021-ontario.geojson",
+      "fields": {
+        "PCNAME": "Population centre",
+        "PCCLASS_LABEL": "Size class",
+        "PCUID": "StatCan PCUID",
+        "LANDAREA_KM2": "Land area (km²)"
+      },
+      "context": {
+        "key": "PCCLASS_LABEL",
+        "legendTitle": "StatCan 2021 Population Centres",
+        "legendNote": "All 298 Ontario settlements · Statistics Canada Open Licence.",
+        "categories": {
+          "Large urban (100,000+)": {"label": "Large urban (100,000+)", "color": "#b91c1c", "stroke": "#7f1d1d", "opacity": 0.42},
+          "Medium (30,000–99,999)": {"label": "Medium (30,000–99,999)", "color": "#d97706", "stroke": "#92400e", "opacity": 0.40},
+          "Small (1,000–29,999)": {"label": "Small (1,000–29,999)", "color": "#f59e0b", "stroke": "#b45309", "opacity": 0.36},
+          "default": {"label": "Other settlement", "color": "#9ca3af", "stroke": "#64748b", "opacity": 0.32}
+        }
+      },
+      "legend": [
+        {"shape": "polygon", "label": "Large urban (100,000+)", "color": "#b91c1c", "strokeColor": "#7f1d1d", "fillOpacity": 0.42},
+        {"shape": "polygon", "label": "Medium (30,000–99,999)", "color": "#d97706", "strokeColor": "#92400e", "fillOpacity": 0.40},
+        {"shape": "polygon", "label": "Small (1,000–29,999)", "color": "#f59e0b", "strokeColor": "#b45309", "fillOpacity": 0.36}
+      ],
+      "check": "298 Ontario Population Centres retrieved and simplified to 20 m topology tolerance."
+    },
+    {
       "id": "buildings",
       "title": "Mapped building footprints",
       "type": "arcgis",
@@ -943,6 +1683,26 @@
       "publisher": "IESO · Public system map",
       "source": "https://www.ieso.ca/-/media/Images/Maps/OES/index.html",
       "note": "Use the publisher’s own public viewer for nominal-voltage and regional planning context."
+    },
+    {
+      "id": "osm_odbl",
+      "title": "OpenStreetMap (ODbL) & StatCan 2021 Settlement Overlay",
+      "type": "reference",
+      "publisher": "OpenStreetMap contributors · Statistics Canada",
+      "source": "https://www.openstreetmap.org/copyright",
+      "note": "Piloted 28 November 2026 in Wellington–Dufferin (3,960 km²) and Huntsville (100 km²): combines OSM urban landuse/leisure/amenity polygons, OSM power lines/substations, StatCan 2021 Population Centres, AAFC 2025 Developed cover, ODB+LIO+OSM building setbacks (50 m solar / 550 m wind), road/rail ROWs (20–50 m), and minimum contiguous patch filters (≥5 ha solar / ≥25 ha wind).",
+      "vintage": "28 November 2026",
+      "license": "ODbL 1.0 · Statistics Canada Open Licence"
+    },
+    {
+      "id": "sw_ontario_osm_2026",
+      "title": "Southwestern Ontario 50 m Hybrid OSM + Official REZ Screening",
+      "type": "reference",
+      "publisher": "Ontario REZ Screening Map · OpenStreetMap · OMAFA · NRCan · StatCan",
+      "source": "https://www.openstreetmap.org/copyright",
+      "note": "Applied 29 November 2026 across all 37,974.1 km² of Southwestern Ontario (105 lower-/single-tier municipalities across 24 upper-/single-tier divisions): Geofabrik Ontario OSM PBF (94,916 occupied landuse, 772,388 OSM buildings, 264,602 roads/rail, 2,159 wind turbines, 1,224 power lines), 4.31M StatCan ODB v3 + 122k LIO buildings (50 m solar / 550 m O. Reg. 359/09 wind clearances), 53,553 OMAFA CLI soil polygons (excluding Class 1-3), NRCan MRDEM 30 m slope, AAFC 2025 cover, GGH prime ag (solar), and WCO Sept 2025 unwilling-host list (66/105 wind munis).",
+      "vintage": "29 November 2026",
+      "license": "ODbL 1.0 · Open Government Licence (Ontario & Canada)"
     }
   ],
   "focus": {

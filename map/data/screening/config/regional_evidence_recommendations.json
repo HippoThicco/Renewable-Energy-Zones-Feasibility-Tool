@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "version": "2026-11-25-regional-evidence-recommendations-v1",
+  "as_of_date": "2026-11-25",
+  "status": "recommendation_not_executed",
+  "purpose": "Separate preliminary regional mapped-conflict screening from project clearance without fabricating resolved evidence.",
+  "scope": {
+    "wind": "onshore utility-scale greenfield wind",
+    "solar": "new ground-mounted utility-scale greenfield solar",
+    "public_sources_only": true,
+    "scores_or_rankings": false,
+    "existing_strict_run_preserved": true,
+    "lt2_outcome_separate": true
+  },
+  "potential_definition": {
+    "label": "Potentially buildable — no mapped regional conflict",
+    "meaning": "Eligible for the next, more detailed screen: all declared required regional inventories were processed for this location, with no adopted exclusion, mapped review trigger, coverage gap or conflicting evidence.",
+    "not_claimed": ["project approval", "legal buildability", "all receptors found", "all habitats found", "available land or lease", "municipal support", "aviation clearance", "LT2 eligibility", "grid connection or resource adequacy"],
+    "due_diligence_visible_on_every_potential": true
+  },
+  "coverage_semantics": {
+    "regional_inventory_coverage": "Admitted source geographic scope, complete acquisition, successful processing and valid cell values; not complete real-world observation or project clearance.",
+    "missing_required_regional_coverage": "uncertain",
+    "failed_query_is_empty_inventory": false,
+    "no_data_is_potential": false,
+    "set_existing_legal_clearance_flags_true": false,
+    "required_provenance": ["publisher", "public_source_url", "licence", "retrieved_at", "source_version_or_observation_date_if_known", "accepted_geographic_scope", "query_completeness", "geometry_or_raster_validity", "known_omissions", "sha256"],
+    "catalogue_validated_date_is_observation_date": false
+  },
+  "regional_required_checks": [
+    {"id": "physical_inventory", "inputs": ["valid land cover", "water", "built-up", "mapped building footprints"], "missing": "uncertain", "note": "Retain narrow and minority physical features; a valid background raster does not make a missing declared vector extract complete."},
+    {"id": "ecology_inventory", "inputs": ["protected boundaries", "wetlands", "declared significant natural features/hazards"], "missing": "uncertain", "note": "Publisher-scoped inventory coverage only; unmapped habitat and significance remain project due diligence."},
+    {"id": "building_inventory", "inputs": ["declared building polygons and points", "declared institutional locations if adopted"], "missing": "uncertain", "note": "Do not claim use, occupation, participating status, permitted buildings or relevant vacant lots are complete."},
+    {"id": "infrastructure_inventory", "inputs": ["actual road elements", "declared railway/corridor/site data", "airport inventory"], "missing": "uncertain", "note": "Do not treat ferry/virtual lines as physical roads or point features as surveyed site polygons."},
+    {"id": "municipal_geometry", "inputs": ["independent Ontario boundary", "municipal boundaries", "adopted listed-wind matches"], "missing": "uncertain", "note": "Unorganized territory is legitimate Ontario land; absent municipal position is not support."}
+  ],
+  "agriculture": {
+    "general_regional": {
+      "known_designated_candidate_or_historic_polygon": "local_review",
+      "ordinary_crop_or_soil_class": "sensitivity_context",
+      "unverified_current_designation_outside_known_polygon": "due_diligence_not_global_regional_blocker",
+      "complete_current_provincewide_designation_layer_established": false,
+      "limitation": "Potential means no conflict in admitted regional evidence; current agricultural eligibility has not been resolved. Known contrary designation evidence must never be ignored."
+    },
+    "lt2_overlay": {
+      "current_designation_or_project_site_missing": "unknown",
+      "specialty": {"wind": "no_when_verified_applicable", "solar": "no_when_verified_applicable"},
+      "prime": {"wind": "AIA_conditions", "solar": "no_when_verified_applicable"},
+      "project_site_not_cell": true,
+      "published_baseline": "Final LT2(e-1), consolidated 2025-09-05, section2.1(d)",
+      "2026_10_09_w2_document": "draft_not_automatically_final_profile"
+    },
+    "revoked_rule": {"id": "O.Reg274/18", "revoked_by": "O.Reg378/21", "effective_date": "2021-07-01", "use_as_current_restriction": false},
+    "source_ids": ["AGRI", "SPECIALTY", "PPS", "GREENBELT", "LT2", "REVOKED"]
+  },
+  "municipal_user_study_rule": {
+    "basis": "explicit_user_adopted_study_exclusion",
+    "adoption": "User requests all red/unwilling municipalities be NO in the wind screen.",
+    "input": "Existing directly matched Wind Concerns Ontario listed-wind municipal records",
+    "source_publication_month": "2025-09",
+    "wind_match": "excluded",
+    "solar_inherits_wind_match": false,
+    "unlisted": "position_unestablished_due_diligence",
+    "claims_current_primary_resolution_verified": false,
+    "claims_legal_ban": false,
+    "retain": ["listing source URL", "publication month", "municipality match", "direct versus upper-tier scope", "study adoption", "unmatched or ambiguous names"]
+  },
+  "spatial_rule_recommendations": {
+    "built_up": {"outcome": "excluded", "basis": "greenfield_study_scope", "cell_policy": "Conservative any-overlap regional exclusion where explicitly adopted; not exact parcel occupation."},
+    "road_cell": {"outcome": "excluded_if_adopted", "basis": "conservative_physical_conflict_study_policy", "cell_size_m": 250, "filter_nonphysical_lines": ["ferry_connection", "virtual_road"], "legal_row_width_claim": false, "unmeasured_buffer_m": null},
+    "single_building": {"footprint": "physical_conflict", "mixed_cell": "local_review", "whole_cell_automatic_permanent_no": false},
+    "wind_building_proximity": {"distance_m": 550, "outcome": "local_review", "basis": "conservative_building_proxy_not_statutory_receptor_test", "technology": "wind", "outside_means_noise_compliant": false, "source_ids": ["REA", "NOISE_GUIDE"]},
+    "wind_aviation_proximity": {"distance_m": 6000, "outcome": "local_review", "basis": "optional_conservative_aerodrome_proximity_proxy", "geometry_limitation": "Airport point/footprint differs from TC runway-edge, type, height and elevation-based notification surfaces.", "legal_no_build_circle": false, "outside_means_aviation_cleared": false, "source_ids": ["TC_NOTIFICATION", "TC_ZONING", "NAV"]},
+    "solar_aviation": {"outcome": "local_review_for_mapped_airport_or_surface_intersection", "glare_review_radius_m": null, "arbitrary_wind_radius_inherited": false, "all_sites_followup": "Preliminary-design glare/navigation review as applicable; a nearby-aerodrome study radius, if adopted separately, cannot prove safety outside it.", "source_ids": ["TC_SOLAR", "NAV"]},
+    "wetland_protected_natural_feature": {"outcome": "local_review_unless_verified_legal_or_adopted_study_no", "universal_120m_no_build": false, "source_ids": ["REA", "NHA", "NHA_INTRO", "WETLANDS"]},
+    "generic_forest_cover": {"outcome": "sensitivity_context_unless_specific_mapped_feature_or_study_rule", "implies_significant_woodland": false, "due_diligence": "Natural heritage records/site investigation and applicable clearing/land-use permissions."},
+    "generic_crown_policy_area": {"outcome": "authority_context_unless_specific_restrictive_policy", "is_ownership_or_protected_boundary": false, "due_diligence": "Applicable land-use policy, actual tenure, permission and engagement; no consent inferred."}
+  },
+  "project_due_diligence_not_silently_resolved": [
+    {"id": "current_planning_and_agriculture", "checks": ["official-plan/zoning designation and amendments", "applicable provincial plans", "permission route and confirmation"], "applies": ["wind", "solar"]},
+    {"id": "municipal_support", "checks": ["current position and scope", "required project/procurement support"], "applies": ["wind", "solar"]},
+    {"id": "ecology_hazards", "checks": ["records and site investigation", "significant/candidate habitats", "wetland boundaries and classifications", "species", "flood/erosion", "applicable assessment and mitigation"], "applies": ["wind", "solar"]},
+    {"id": "noise_receptors", "checks": ["uses and permitted/vacant receptors", "participation", "turbine dimensions and sound power", "cumulative configuration and acoustic assessment"], "applies": ["wind"]},
+    {"id": "property_row_and_infrastructure", "checks": ["surveyed parcels and ROWs", "component footprint", "setbacks and agreements", "crossings and operational clearances"], "applies": ["wind", "solar"]},
+    {"id": "aviation", "checks": ["airport zoning surfaces and applicable heights", "NAV CANADA/radar effects", "obstacle notification and marking", "solar glare where applicable"], "applies": ["wind", "solar"]},
+    {"id": "land_rights_and_engagement", "checks": ["title and lease availability", "Crown/other authority policy", "consent and appropriate engagement"], "applies": ["wind", "solar"]}
+  ],
+  "sources": {
+    "REA": {"url": "https://www.ontario.ca/laws/regulation/090359", "sections": "1,33,37,53-55,57.4", "access": "current official indexed text; direct open403"},
+    "NOISE_GUIDE": {"url": "https://www.ontario.ca/document/technical-guide-renewable-energy-approvals-0/chapter-3-required-setback-wind-turbines", "sections": "2.1-2.4,3", "access": "official indexed text; direct open403"},
+    "AGRI": {"url": "https://www.ontario.ca/page/prime-agricultural-areas"},
+    "SPECIALTY": {"url": "https://www.ontario.ca/page/specialty-crop-areas"},
+    "PPS": {"url": "https://ero.ontario.ca/public/2025-08/Provincial%20Planning%20Statement%20-%20EN%20%281%29.pdf", "version": "2024", "sections": "4.3.2,4.3.5,definitions"},
+    "GREENBELT": {"url": "https://www.ontario.ca/document/greenbelt-plan/general-policies-protected-countryside", "sections": "4.2.1"},
+    "LT2": {"url": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-20250905-RFP-Consolidated-with-Addendum-1.pdf", "version": "2025-09-05", "sections": "2.1(d),Project Site definition"},
+    "REVOKED": {"url": "https://www.ontario.ca/laws/regulation/r21378"},
+    "NHA": {"url": "https://www.ontario.ca/document/natural-heritage-assessment-renewable-energy-projects-third-edition-2026/renewable-energy", "version": "third edition2026"},
+    "NHA_INTRO": {"url": "https://www.ontario.ca/document/natural-heritage-assessment-renewable-energy-projects-third-edition-2026/part-introduction", "version": "third edition2026"},
+    "WETLANDS": {"url": "https://data.ontario.ca/en/dataset/wetlands", "scope": "Ontario inventory with acknowledged unmapped wetlands"},
+    "PARKS": {"url": "https://data.ontario.ca/en/dataset/provincial-park-regulated"},
+    "RESERVES": {"url": "https://data.ontario.ca/en/dataset/conservation-reserve-land"},
+    "BUILDING_POLYGON": {"url": "https://data.ontario.ca/dataset/building-to-scale", "catalogue_date_range": "1977-01-01/2010-10-19", "limitation": "large structures; not all buildings"},
+    "BUILDING_POINT": {"url": "https://data.ontario.ca/dataset/building-as-symbol", "catalogue_date_range": "1977-01-01/2011-11-11", "limitation": "small structures generally omitted below50m2 except landmarks"},
+    "ODB": {"url": "https://www150.statcan.gc.ca/n1/pub/34-26-0001/342600012018001-eng.htm", "version": "3.0", "release_date": "2025-04-15", "limitation": "provider coverage and vintages vary; not complete receptor inventory"},
+    "HEALTHCARE": {"url": "https://www150.statcan.gc.ca/n1/pub/13-26-0001/132600012020001-eng.htm", "version": "2.0", "release_date": "2026-09-24", "limitation": "publisher says not exhaustive"},
+    "EDUCATION": {"url": "https://www150.statcan.gc.ca/n1/pub/37-26-0001/372600012022001-eng.htm", "version": "3.0", "release_date": "2024-12-13"},
+    "ORN": {"url": "https://data.ontario.ca/en/dataset/ontario-road-network-road-net-element", "geometry": "centreline", "update_frequency": "weekly"},
+    "ORN_COMPOSITE": {"url": "https://data.ontario.ca/dataset/ontario-road-network-orn-composite", "geometry": "roads,ferry connections,virtual roads", "update_frequency": "monthly"},
+    "AIRPORTS": {"url": "https://data.ontario.ca/en/dataset/official-airports", "scope": "Ontario airport inventory,not zoning surfaces"},
+    "TC_NOTIFICATION": {"url": "https://tc.canada.ca/en/aviation/reference-centre/advisory-circulars/advisory-circular-ac-no-601-007", "version": "issue01", "effective_date": "2024-02-27", "sections": "1.0,4.4-4.9"},
+    "TC_ZONING": {"url": "https://tc.canada.ca/en/aviation/operating-airports-aerodromes/airport-zoning-regulations"},
+    "TC_SOLAR": {"url": "https://tc.canada.ca/en/aviation/publications/aviation-land-use-vicinity-aerodromes-tp-1247", "sections": "PartVIII"},
+    "NAV": {"url": "https://www.navcanada.ca/en/aeronautical-information/land-use-program.aspx", "portal_since": "2025-08"}
+  },
+  "validation_requirements": [
+    "Show separate changed-rule, newly acquired-data and geographic-coverage contributions to status changes.",
+    "Retain old strict status/reasons; do not claim missing approvals were resolved by downloading inventory data.",
+    "Show all applicable regional triggers even when an exclusion controls the colour.",
+    "Verify municipality matching and wind-only adoption; no listing is not willingness.",
+    "Verify dense built-up cells and actual highway crossings cannot become potential through missing building data.",
+    "Check source no-data and outside-extract areas remain uncertain.",
+    "Report cell-resolution generalization and exact footprint limitations.",
+    "Keep LT2 unknowns separate from general regional potential."
+  ]
+}

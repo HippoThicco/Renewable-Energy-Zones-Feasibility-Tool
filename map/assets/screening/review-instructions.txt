@@ -1,0 +1,83 @@
+ONTARIO REZ — TEN-LOCATION REVIEW
+
+OPEN THIS FILE
+Double-click “Ten Location Review.html” in this folder. Use your ordinary
+browser (Safari, Chrome or Edge). Keep the assets and figures folders beside
+it. No Python installation or model rerun is needed.
+
+Satellite and street backgrounds need internet. The saved source figures,
+candidate boundaries, scores and notes interface are local.
+
+FIRST PASS: REVIEW ONE LOCATION AT A TIME
+
+1. Select “1. WIND-001” from the location list. The list contains five wind
+   and five solar examples spanning strong, middle and borderline scores.
+   These are examples for checking the model, not the ten best or approved
+   development sites.
+
+2. Inspect the green candidate boundary over Google Satellite. Zoom in and
+   look for buildings, water, woodland, roads and existing infrastructure.
+   Turn Candidate boundary off briefly if its fill obscures detail. Use
+   Fit location to return. The centre marker is only a review coordinate.
+   Optional wind trial points are illustrative, not an engineered layout.
+
+3. Open the saved source map below the live map. Compare the candidate with
+   the actual public layers used by the pilot. On that figure, orange means
+   above the trial score threshold; the outlined shape is the selected
+   candidate. Grey means excluded under the draft rules. Click the figure
+   to see it larger.
+
+4. Read “Understand why it qualified.” Check the component scores and flags.
+   For wind, prioritize nearby buildings and access between separated land
+   pieces. For solar, prioritize continuous usable land and current
+   agricultural designations. Nearby lines or stations do not prove capacity.
+
+5. Open “Public sources and the saved screening rules.” Use the relevant
+   county/municipal planning schedules and record the document date.
+   Imagery alone cannot confirm building occupancy, planning status, land
+   rights, habitat significance, community support or grid capability.
+   If a fact is unclear, record the question rather than guessing.
+
+6. Under “Record your review,” select a decision:
+   - Keep for further review: still worth investigating; gaps remain.
+   - Hold — information needed: a missing fact could change the result.
+   - Remove from this review shortlist: a documented conflict with an
+     agreed screening rule. Explain the evidence.
+   Add your main reason, issue location, source link/date and next check.
+   Put suggested changes to the matrix in the separate optional field.
+   These decisions do not delete polygons or change the existing map.
+
+7. Select Next location. Repeat for all ten, or stop and resume later.
+   A first pass can be brief; you do not need to resolve every uncertainty.
+
+8. Click Download review notes before closing. Keep the downloaded JSON file.
+   Notes also save in this browser when storage is available, but the
+   downloaded file is your reliable portable copy. Use Load saved notes to
+   resume on another browser/computer. You can provide the file back to
+   Codex to discuss findings and proposed matrix changes. Nothing is sent
+   automatically.
+
+OPTIONAL: USE YOUR EXISTING SCREENING MAP
+Click Copy coordinates, open the existing map using the sidebar link, and
+paste into “Go to coordinates.” Enable relevant layers there for context.
+The ten candidate outlines are shown in this separate review pack; they
+have not been added to your original map.
+
+REVIEW ORDER
+Wind: WIND-001, WIND-020, WIND-048, WIND-081, WIND-092.
+Solar: SOLAR-001, SOLAR-021, SOLAR-029, SOLAR-052, SOLAR-057.
+
+SCOPE
+Saved Wellington–Dufferin pilot, 25 November 2026. All candidates remain
+provisional. The existing map and pilot results are unchanged. The browser
+key and direct satellite setup match the existing map's basemap configuration.
+Keep the full project layout if you need the links to the original map,
+pilot report and Markdown methodology documents.
+
+VERIFICATION LIMIT
+Data/geometry/figure fingerprints and local file links were checked. Notes
+round-trip, navigation, export/import, long-text preservation and protection
+of incompatible/unreadable saved notes passed local application-logic tests.
+Static figures were visually inspected. The in-app browser security policy
+blocks file:// previews, so live browser rendering and actual browser-download
+behaviour were not verified here. No browser restriction was bypassed.

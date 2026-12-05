@@ -1,0 +1,77 @@
+{
+  "generated_utc": "2026-11-29T23:58:29+00:00",
+  "public_sources_only": true,
+  "geojson_snapshots": {
+    "sw_ontario_boundary": {
+      "path": "data/snapshots/sw-ontario-study-boundary.geojson",
+      "feature_count": 24,
+      "bytes": 370926,
+      "sha256": "7cf5743960b285a144f2d7e9d329011916bd5ee8aed0bcbe5e328e8301883957"
+    },
+    "sw_ontario_solar_hdbscan": {
+      "path": "data/snapshots/sw-ontario-solar-hdbscan.geojson",
+      "feature_count": 14,
+      "bytes": 1053056,
+      "sha256": "ef9cf8cbbaba52c196c0d642b49eb84fa68be11331eadb34d573677184b23f0a",
+      "simplify_tolerance_m": 75.0
+    },
+    "sw_ontario_wind_hdbscan": {
+      "path": "data/snapshots/sw-ontario-wind-hdbscan.geojson",
+      "feature_count": 6,
+      "bytes": 4782,
+      "sha256": "28da576e37809cdea75baa2180b2e2ceb19f9de97937cc2b4a2a198fbe53e60c",
+      "simplify_tolerance_m": 50.0,
+      "individual_wind_pockets": 6
+    },
+    "sw_ontario_wind_no550m_hdbscan": {
+      "path": "data/snapshots/sw-ontario-wind-no550m-hdbscan.geojson",
+      "feature_count": 17,
+      "bytes": 98932,
+      "sha256": "0966e3b125d0c1d059a63fc9120cbb2a002f7e0666e99361a18095c0bb2ad155",
+      "simplify_tolerance_m": 50.0
+    },
+    "sw_ontario_osm_hv_lines": {
+      "path": "data/snapshots/sw-ontario-osm-hv-lines.geojson",
+      "feature_count": 21,
+      "bytes": 99482,
+      "sha256": "c47b4b4f99b760c8dd32c3e1c74044916d2fd0b0bcc2840dfa112dc1123c1866",
+      "simplify_tolerance_m": 60.0,
+      "hv_only_filtered": false
+    }
+  },
+  "raster_snapshots": {
+    "sw_ontario_screen_solar": {
+      "png_path": "data/snapshots/sw-ontario-screen-solar.png",
+      "png_bytes": 106286,
+      "png_sha256": "c2b535b6e9d3626651aa6dafb252f8d87a8e375901171cb2f010ce903791bd9a",
+      "meta_path": "data/provenance/sw-ontario-screen-solar.json",
+      "meta_sha256": "9cee40a1246e2b828d06e411e20713dea6fc4d86dad940981c4c7ff176e4b05c",
+      "dimensions": [
+        1700,
+        2200
+      ]
+    },
+    "sw_ontario_screen_wind": {
+      "png_path": "data/snapshots/sw-ontario-screen-wind.png",
+      "png_bytes": 32328,
+      "png_sha256": "2beecd6619fd02e3a430127e1fdf7d821f8732f2052ff3c10278aec310e1af46",
+      "meta_path": "data/provenance/sw-ontario-screen-wind.json",
+      "meta_sha256": "61ba5f5756865e153e51fb706a5d420b69ff844292abc51b2aae8305882acd1f",
+      "dimensions": [
+        1700,
+        2200
+      ]
+    },
+    "sw_ontario_screen_wind_no550m": {
+      "png_path": "data/snapshots/sw-ontario-screen-wind-no550m.png",
+      "png_bytes": 47493,
+      "png_sha256": "473d0cfbdc4c3a49fc7521f3407e8d16f43cf5f534b2a76587e63d9b4b9f5ae6",
+      "meta_path": "data/provenance/sw-ontario-screen-wind-no550m.json",
+      "meta_sha256": "4b652be0746575d389f427964f901cd175455b6ca5df9baf5029befadc7a3a40",
+      "dimensions": [
+        1700,
+        2200
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "study_config": "data/screening/config/huntsville_footprints_2026-11-27.json",
+  "screening_run": "outputs/screening/2026-11-27-huntsville-100km2-02/run.json",
+  "clustering_run": "outputs/clustering/2026-11-27-huntsville-100km2-02/run.json",
+  "status": "separate_verified_footprint_comparison",
+  "prior_huntsville_run_preserved": true,
+  "published_ontario_map_updated": false,
+  "active_global_pointers_changed": false,
+  "huntsville_launcher": "Open Huntsville REZ Test.command / .bat now opens comparison02",
+  "completion_receipt": "outputs/screening/2026-11-27-huntsville-100km2-02/Completion Receipt.json"
+}

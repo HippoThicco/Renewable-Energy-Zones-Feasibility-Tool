@@ -1,0 +1,9 @@
+{
+  "study_config": "data/screening/config/huntsville_100km2.json",
+  "screening_run": "outputs/screening/2026-11-27-huntsville-100km2-01/run.json",
+  "clustering_run": "outputs/clustering/2026-11-27-huntsville-100km2-01/run.json",
+  "status": "separate_verified_test_with_recorded_source_limitations",
+  "published_map_updated": false,
+  "active_pointers_changed": false,
+  "completion_receipt": "outputs/screening/2026-11-27-huntsville-100km2-01/Completion Receipt.json"
+}

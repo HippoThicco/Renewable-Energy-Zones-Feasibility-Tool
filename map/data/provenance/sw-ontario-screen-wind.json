@@ -1,0 +1,27 @@
+{
+  "title": "Southwestern Ontario Wind OSM Screening (50 m)",
+  "source_raster": "outputs/screening/2026-11-29-sw-ontario-osm-01/wind_status.tif",
+  "source_raster_sha256": "a1dd449e57d8a1eff3517ce455cf472f7a042b43a11ff373ce81bba0ca9ca950",
+  "minimum_contiguous_patch_ha": 25.0,
+  "display_crs": "EPSG:3857",
+  "display_bounds_epsg4326": [
+    -83.29807828116377,
+    41.66642955769588,
+    -79.3398847834156,
+    45.37851480735673
+  ],
+  "display_bounds_epsg3857": [
+    -9272699.65831739,
+    5111142.438930664,
+    -8832075.57368682,
+    5681309.037707444
+  ],
+  "display_width": 1700,
+  "display_height": 2200,
+  "status_counts_display": {
+    "excluded": 1076048,
+    "sliver_below_min_ha": 194,
+    "viable_rez": 46
+  },
+  "output_sha256": "2beecd6619fd02e3a430127e1fdf7d821f8732f2052ff3c10278aec310e1af46"
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "reviewed_date": "2026-11-27",
+  "purpose": "Dataset context only; this file does not change active screening rules or clustering features",
+  "profiles": {
+    "onshore_wind": {"water_treatment": "exclude_water_portion", "basis": "current_land_based_study_scope", "adjustable_in_future_scenario": true},
+    "ground_mounted_solar": {"water_treatment": "exclude_water_portion", "basis": "current_land_based_study_scope", "adjustable_in_future_scenario": true},
+    "offshore_wind": {
+      "enabled": false,
+      "assessment_status": "not_assessed",
+      "retain_water_evidence": true,
+      "future_research_areas": ["Lake Ontario", "Georgian Bay", "Lake Huron"],
+      "activation_requires_new_model": true,
+      "meaning": "Water presence and a research-interest flag establish neither technical feasibility nor permission"
+    }
+  },
+  "future_inputs": {
+    "bathymetry_and_lakebed": "not_evaluated",
+    "water_jurisdiction_and_tenure": "not_delineated",
+    "shoreline_distance_and_landfalls": "not_evaluated",
+    "navigation_and_shipping": "not_evaluated",
+    "aquatic_habitats_and_protected_waters": "not_evaluated",
+    "ice_waves_and_extreme_conditions": "not_evaluated",
+    "offshore_resource_and_foundation_design": "not_evaluated",
+    "offshore_connections_and_cable_routes": "not_evaluated",
+    "current_policy_and_permissions": "requires_fresh_review_before_any_offshore_scenario"
+  },
+  "policy_observations": [
+    {
+      "id": "ieso_public_toronto_2025_offshore",
+      "publisher": "IESO — public regional-planning response",
+      "source_url": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/regional-planning/Toronto/Toronto-20250725-IESO-response-to-feedback.pdf",
+      "document_period": "July 2025",
+      "page": 4,
+      "reviewed_date": "2026-11-27",
+      "observation": "The published response excludes offshore wind from that planning assessment because of Ontario's provincial moratorium.",
+      "interpretation": "Dated policy evidence, not a site-specific legal determination or confirmation of future policy. Offshore remains disabled and not assessed."
+    }
+  ]
+}
