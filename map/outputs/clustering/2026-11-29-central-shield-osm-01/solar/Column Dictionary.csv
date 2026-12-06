@@ -1,0 +1,43 @@
+key,label,unit,description,source,role,type,clustering_family,missing_count
+cell_id,Cell Id,,Stable fragment identifier within 5 km parent tile,SW Ontario 50 m grid,identifier,text,,0
+node_id,Node Id,,Matching node label raster identifier,SW Ontario 50 m grid,identifier,text,,0
+parent_cell_id,Parent Cell Id,,5 km parent cell identifier,SW Ontario 50 m grid,identifier,text,,0
+row,Row,zero-based index,5 km parent row index,SW Ontario 50 m grid,identifier,numeric,,0
+col,Col,zero-based index,5 km parent column index,SW Ontario 50 m grid,identifier,numeric,,0
+fragment_index,Fragment Index,,4-connected fragment index inside 5 km tile,SW Ontario 50 m grid,identifier,numeric,,0
+pixel_count,Pixel Count,50 m samples,Retained status-3 50 m pixel count,SW Ontario 50 m grid,identifier,numeric,,0
+area_km2,Area Km2,km²,Retained fragment area,SW Ontario 50 m grid,identifier,numeric,,0
+fragment_area_km2,Fragment Area Km2,km²,Retained fragment area (alias),SW Ontario 50 m grid,identifier,numeric,,0
+parent_potential_fraction,Parent Potential Fraction,fraction 0–1,Viable share of land pixels in 5 km parent tile,SW Ontario 50 m grid,identifier,numeric,,0
+easting_m,Representative easting_m,"metres, EPSG:26917",Point on retained fragment surface,Derived fragment geometry,identifier,numeric,,0
+northing_m,Representative northing_m,"metres, EPSG:26917",Point on retained fragment surface,Derived fragment geometry,identifier,numeric,,0
+longitude,Representative longitude,decimal degrees,Point on retained fragment surface,Derived fragment geometry,identifier,numeric,,0
+latitude,Representative latitude,decimal degrees,Point on retained fragment surface,Derived fragment geometry,identifier,numeric,,0
+wind_mean_mps,Mean wind speed at 100 m,m/s,Global Wind Atlas 4.0 mean over retained 50 m pixels,https://globalwindatlas.info/en/download/gis-files,context,numeric,,0
+solar_ghi_kwh_m2_day,Annual daily solar GHI,kWh/m²/day,NRCan GHI mean over retained 50 m pixels,https://open.canada.ca/data/en/dataset/1ab9f334-1e24-468b-bdc5-c086b3c19c8a,clustering,numeric,resources,0
+slope_mean_deg,Mean terrain slope,degrees,NRCan MRDEM 30 m slope mean over retained 50 m pixels,https://open.canada.ca/data/en/dataset/18752265-bda3-498c-a4ba-9dfe68cb98da,clustering,numeric,terrain,0
+building_footprint_fraction,Building footprint overlap,fraction 0–1,Combined ODB+LIO+OSM building footprint pixel share (must be 0),Building inventories,context,numeric,,0
+lc_water_fraction,Land cover: water,fraction 0–1,AAFC 2025 share at retained 50 m pixels,https://open.canada.ca/data/en/dataset/89073037-d2fc-4a6d-9ce9-f0b1bcb48745,context,numeric,,0
+lc_developed_fraction,Land cover: developed,fraction 0–1,AAFC 2025 share at retained 50 m pixels,https://open.canada.ca/data/en/dataset/89073037-d2fc-4a6d-9ce9-f0b1bcb48745,context,numeric,,0
+lc_forest_fraction,Land cover: forest,fraction 0–1,AAFC 2025 share at retained 50 m pixels,https://open.canada.ca/data/en/dataset/89073037-d2fc-4a6d-9ce9-f0b1bcb48745,clustering,numeric,land_cover,0
+lc_wetland_fraction,Land cover: wetland,fraction 0–1,AAFC 2025 share at retained 50 m pixels,https://open.canada.ca/data/en/dataset/89073037-d2fc-4a6d-9ce9-f0b1bcb48745,context,numeric,,0
+lc_agriculture_fraction,Land cover: agriculture,fraction 0–1,AAFC 2025 share at retained 50 m pixels,https://open.canada.ca/data/en/dataset/89073037-d2fc-4a6d-9ce9-f0b1bcb48745,clustering,numeric,land_cover,0
+lc_shrub_grass_bare_fraction,Land cover: shrub grass bare,fraction 0–1,AAFC 2025 share at retained 50 m pixels,https://open.canada.ca/data/en/dataset/89073037-d2fc-4a6d-9ce9-f0b1bcb48745,clustering,numeric,land_cover,0
+lc_unknown_fraction,Land cover: unknown,fraction 0–1,AAFC 2025 share at retained 50 m pixels,https://open.canada.ca/data/en/dataset/89073037-d2fc-4a6d-9ce9-f0b1bcb48745,context,numeric,,0
+municipality,Municipality,,Municipality containing representative point,Geospatial Ontario,context,text,,0
+upper_tier_municipality,Upper-tier / single-tier region,,County or single-tier region,Geospatial Ontario,context,text,,0
+municipal_id,Municipal ID,,MUNID identifier,Geospatial Ontario,context,text,,0
+wind_host_record,Wind host record (Sept 2025 WCO),,WCO Sept 2025 listing status,https://www.windconcernsontario.ca/wp-content/uploads/2025/09/Unwilling-Hosts-September-2025.pdf,context,text,,0
+wind_unwilling_fraction,Unwilling wind host overlap,fraction 0–1,Share inside WCO listed municipality,https://www.windconcernsontario.ca/wp-content/uploads/2025/09/Unwilling-Hosts-September-2025.pdf,context,numeric,,0
+soil_cli1_dominant_polygon,Soil CLI1 dominant polygon,,Categorical CLI1 class of largest overlapping soil polygon,OMAFA Soil Survey,clustering,categorical,agriculture,0
+soil_components_dominant_polygon,Soil components,,Published CLI components,OMAFA Soil Survey,context,text,,0
+soil_mapping_fraction,Soil mapping coverage,fraction 0–1,Share covered by mapped soil survey,OMAFA Soil Survey,quality,numeric,,0
+nearest_hydro_lines_km,Distance to LIO power line,km,Planar distance to Geospatial Ontario transmission line,https://open.canada.ca/data/en/dataset/f8e9fedb-a014-402a-ae16-679fa2c4f92a,context,numeric,,0
+nearest_hydro_sites_km,Distance to LIO electrical station,km,Planar distance to Geospatial Ontario station,https://data.ontario.ca/en/dataset/utility-site,context,numeric,,0
+nearest_osm_power_line_km,Distance to OSM HV power line,km,Planar distance to OSM HV power line,https://www.openstreetmap.org/copyright,context,numeric,,0
+nearest_osm_substation_km,Distance to OSM substation,km,Planar distance to OSM substation/power plant,https://www.openstreetmap.org/copyright,context,numeric,,0
+nearest_grid_line_km,Nearest grid transmission line (LIO/OSM),km,Minimum planar distance to LIO or OSM transmission line,Combined LIO + OSM,clustering,numeric,grid_geography,0
+nearest_grid_site_km,Nearest electrical station (LIO/OSM),km,Minimum planar distance to LIO or OSM substation,Combined LIO + OSM,clustering,numeric,grid_geography,0
+screen_review_bits,Screening review bits,,Unioned public-data review flags across fragment pixels,outputs/screening/2026-11-29-central-shield-osm-01/Reason Catalog.json,context,text,,0
+screen_review_flag_keys,Screening review flag keys,,Unioned public-data review flags across fragment pixels,outputs/screening/2026-11-29-central-shield-osm-01/Reason Catalog.json,context,text,,0
+screen_review_flags,Screening review flags,,Unioned public-data review flags across fragment pixels,outputs/screening/2026-11-29-central-shield-osm-01/Reason Catalog.json,context,text,,0

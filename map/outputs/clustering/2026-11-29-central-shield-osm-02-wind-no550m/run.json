@@ -1,0 +1,47 @@
+{
+  "run_id": "2026-11-29-central-shield-osm-02-wind-no550m",
+  "created_toronto": "2026-11-29T19:41:26.446168-05:00",
+  "screening_run": "outputs/screening/2026-11-29-central-shield-osm-02-wind-no550m",
+  "viewer": "outputs/clustering/2026-11-29-central-shield-osm-02-wind-no550m/REZ Screened Clustering.html",
+  "viewer_mb": 6.92,
+  "figure": "outputs/clustering/2026-11-29-central-shield-osm-02-wind-no550m/Screened Clustering Comparison.png",
+  "scoring_enabled": false,
+  "ranking_enabled": false,
+  "models_included": [
+    "geographic",
+    "two_stage",
+    "hdbscan"
+  ],
+  "diagnostics": {
+    "wind": {
+      "geographic_group_count": 12,
+      "feature_group_count": 107,
+      "hdbscan_rez_count": 5,
+      "hdbscan_outlier_patches": 14,
+      "connected_component_count": 98,
+      "largest_patch_km2": 2.475,
+      "candidate_area_km2": 42.2825,
+      "est_total_capacity_mw": 169.13
+    },
+    "solar": {
+      "geographic_group_count": 12,
+      "feature_group_count": 1079,
+      "hdbscan_rez_count": 3,
+      "hdbscan_outlier_patches": 187,
+      "connected_component_count": 1060,
+      "largest_patch_km2": 2.4125,
+      "candidate_area_km2": 147.8775,
+      "est_total_capacity_mw": 5175.71
+    }
+  },
+  "regional_summary": {
+    "county_rows": 90,
+    "shared_corridor_pairs": 6
+  },
+  "map_protection": {
+    "unchanged": true,
+    "file_count": 125,
+    "baseline": "data/screening/manifests/active_map_baseline.json",
+    "html_sha256": "2f012ab1e45f9d5213754d610a035c1f5ae8a61770701c62a1b3f6f1fe7cd3ce"
+  }
+}

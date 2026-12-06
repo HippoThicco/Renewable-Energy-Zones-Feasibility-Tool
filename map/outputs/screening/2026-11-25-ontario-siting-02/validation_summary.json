@@ -1,0 +1,33 @@
+{
+  "verified_utc": "2026-11-25T18:42:44.251441+00:00",
+  "run_id": "2026-11-25-ontario-siting-02",
+  "python_tests_passed": 91,
+  "regional_frontend_checks_passed": 15,
+  "historical_frontend_checks_passed": 15,
+  "historical_review_notes_checks_passed": true,
+  "historical_unique_files_hash_identical": 61,
+  "historical_preservation_sha256": "7e10ebd8b2b63a5131ded9ca39aaced90555240c0b7fa5f8e3bae941f2d41762",
+  "map_protection": {
+    "unchanged": true,
+    "file_count": 98,
+    "baseline": "data/screening/manifests/active_map_baseline.json",
+    "html_sha256": "fe340881b418ea327b91572abb70d0855655d8cbe6b15ff858b3ac16f34b711d"
+  },
+  "map_static_validation_sha256": "0e2c4b1d4c8bbabc162e045680018018888a8e273314e28d3303fb45776c8aa9",
+  "independent_verification_sha256": "690e8aa01bb5c923387930f776f0b329ec6aa2ff4215d6d445e456eff5066d72",
+  "cell_counts": {
+    "wind": {
+      "1": 6436207,
+      "2": 8080812,
+      "3": 1329774
+    },
+    "solar": {
+      "1": 5784997,
+      "2": 8250530,
+      "3": 1811266
+    }
+  },
+  "browser_render_verified": false,
+  "browser_validation_limit": "Local file preview was blocked by the browser tool. No alternate preview route was used. Automated control/data checks and the saved overview were inspected.",
+  "map_sha256": "fe340881b418ea327b91572abb70d0855655d8cbe6b15ff858b3ac16f34b711d"
+}

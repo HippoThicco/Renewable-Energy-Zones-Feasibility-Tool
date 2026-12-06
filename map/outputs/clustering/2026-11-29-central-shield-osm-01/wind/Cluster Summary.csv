@@ -1,0 +1,33 @@
+stage,cluster_id,zone_label,geographic_group_id,node_count,n_components,area_km2,est_capacity_mw,representative_cell_id
+geographic,1,Geographic Group 1,1,1,1,0.4925,1.97,CS-R00-C01-F001
+geographic,2,Geographic Group 2,2,4,3,1.0225,4.09,CS-R08-C01-F001
+geographic,3,Geographic Group 3,3,3,2,0.7424999999999999,2.97,CS-R11-C44-F001
+geographic,4,Geographic Group 4,4,15,6,2.325,9.3,CS-R13-C08-F003
+geographic,5,Geographic Group 5,5,4,1,0.34750000000000003,1.39,CS-R21-C41-F002
+geographic,6,Geographic Group 6,6,3,2,0.6525000000000001,2.61,CS-R23-C04-F001
+geographic,7,Geographic Group 7,7,2,2,0.72,2.88,CS-R25-C38-F001
+geographic,8,Geographic Group 8,8,1,1,0.25,1.0,CS-R31-C20-F001
+two_stage,1,Ward Feature Group 1,1,1,1,0.4925,1.97,CS-R00-C01-F001
+two_stage,2,Ward Feature Group 2,2,1,1,0.305,1.22,CS-R08-C01-F001
+two_stage,3,Ward Feature Group 3,2,1,1,0.39,1.56,CS-R09-C01-F001
+two_stage,4,Ward Feature Group 4,2,2,1,0.3275,1.31,CS-R09-C04-F001
+two_stage,5,Ward Feature Group 5,3,2,1,0.38,1.52,CS-R11-C44-F001
+two_stage,6,Ward Feature Group 6,4,1,1,0.1725,0.69,CS-R12-C08-F001
+two_stage,7,Ward Feature Group 7,4,3,1,0.3925,1.57,CS-R13-C08-F001
+two_stage,8,Ward Feature Group 8,4,3,1,0.26,1.04,CS-R12-C09-F001
+two_stage,9,Ward Feature Group 9,3,1,1,0.3625,1.45,CS-R12-C42-F001
+two_stage,10,Ward Feature Group 10,4,2,1,0.6575,2.63,CS-R13-C08-F003
+two_stage,11,Ward Feature Group 11,4,3,1,0.3125,1.25,CS-R13-C09-F004
+two_stage,12,Ward Feature Group 12,4,1,1,0.2725,1.09,CS-R14-C09-F003
+two_stage,13,Ward Feature Group 13,4,2,1,0.2575,1.03,CS-R17-C07-F001
+two_stage,14,Ward Feature Group 14,5,2,1,0.1175,0.47,CS-R20-C41-F001
+two_stage,15,Ward Feature Group 15,5,2,1,0.23,0.92,CS-R21-C41-F002
+two_stage,16,Ward Feature Group 16,6,1,1,0.38,1.52,CS-R23-C04-F001
+two_stage,17,Ward Feature Group 17,6,2,1,0.2725,1.09,CS-R23-C05-F001
+two_stage,18,Ward Feature Group 18,7,1,1,0.3725,1.49,CS-R25-C38-F001
+two_stage,19,Ward Feature Group 19,7,1,1,0.3475,1.39,CS-R26-C38-F001
+two_stage,20,Ward Feature Group 20,8,1,1,0.25,1.0,CS-R31-C20-F001
+hdbscan,1,HDBSCAN REZ 1,,18,8,2.9775,11.91,CS-R13-C08-F003
+hdbscan,2,HDBSCAN REZ 2,,9,5,1.8099999999999998,7.24,CS-R26-C38-F001
+hdbscan,3,HDBSCAN REZ 3,,4,3,1.0225,4.09,CS-R08-C01-F001
+hdbscan,0,Standalone / Outlier Patches (Unclustered),,2,2,0.7424999999999999,2.97,CS-R00-C01-F001

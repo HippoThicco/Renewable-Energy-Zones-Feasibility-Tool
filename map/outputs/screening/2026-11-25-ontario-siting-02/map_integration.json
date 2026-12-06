@@ -1,0 +1,12 @@
+{
+  "integrated_utc": "2026-11-25T18:29:11+00:00",
+  "run_id": "2026-11-25-ontario-siting-02",
+  "map": "outputs/Ontario REZ Screening Map.html",
+  "map_sha256": "fe340881b418ea327b91572abb70d0855655d8cbe6b15ff858b3ac16f34b711d",
+  "previous_map": "outputs/screening/2026-11-25-ontario-siting-02/previous_map.html",
+  "previous_map_sha256": "b5b136064c771a1803164e3db18d5394ccb56cde69b32c37cad3aeafb4c44348",
+  "protection_baseline": "data/screening/manifests/active_map_baseline.json",
+  "protected_files": 98,
+  "public_sources_only": true,
+  "browser_render_verified": false
+}

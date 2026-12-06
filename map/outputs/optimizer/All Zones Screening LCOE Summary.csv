@@ -1,0 +1,44 @@
+zone_id,zone_name,region,technology,scenario,area_km2,installed_mw,net_gwh,net_cf_pct,loss_pct,grid_distance_km,voltage_kv,lcoe_cad_mwh,mwh_per_1k
+sw_solar_rez_7,SW Ontario · REZ 7 — City Of London +4 (36.19 km²),SW Ontario,Solar,Baseline,36.19,200.0,291.34,16.63,2.36,4.3,230 kV,108.43,9.22
+sw_solar_rez_12,SW Ontario · REZ 12 — Elgin +2 (14.64 km²),SW Ontario,Solar,Baseline,14.64,250.0,363.64,16.6,2.36,4.94,230 kV,109.25,9.15
+sw_solar_rez_8,SW Ontario · REZ 8 — Huron +2 (26.32 km²),SW Ontario,Solar,Baseline,26.32,250.0,357.11,16.31,2.36,6.21,230 kV,109.57,9.13
+sw_solar_rez_13,SW Ontario · REZ 13 — Bruce +1 (9.85 km²),SW Ontario,Solar,Baseline,9.85,250.0,353.24,16.13,2.36,5.84,230 kV,111.44,8.97
+sw_solar_rez_5,SW Ontario · REZ 5 — Huron (45.01 km²),SW Ontario,Solar,Baseline,45.01,250.0,356.65,16.29,2.36,4.24,230 kV,111.78,8.95
+cs_solar_rez_1,Central Shield · REZ 1 — Hastings +2 (57.20 km²),Central Shield,Solar,Baseline,57.2,250.0,352.05,16.08,2.36,5.21,230 kV,111.99,8.93
+sw_solar_rez_2,SW Ontario · REZ 2 — Grey (84.54 km²),SW Ontario,Solar,Baseline,84.54,200.0,282.02,16.1,2.36,1.22,230 kV,112.39,8.9
+cs_solar_rez_3,Central Shield · REZ 3 — Simcoe +1 (15.07 km²),Central Shield,Solar,Baseline,15.07,250.0,352.72,16.11,2.36,5.01,230 kV,112.7,8.87
+sw_solar_rez_6,SW Ontario · REZ 6 — Bruce +1 (43.64 km²),SW Ontario,Solar,Baseline,43.64,200.0,284.73,16.25,2.36,4.44,230 kV,112.93,8.86
+sw_solar_rez_3,SW Ontario · REZ 3 — Bruce (68.41 km²),SW Ontario,Solar,Baseline,68.41,250.0,355.77,16.25,2.36,2.02,230 kV,112.95,8.85
+sw_solar_rez_10,SW Ontario · REZ 10 — Bruce +1 (19.78 km²),SW Ontario,Solar,Baseline,19.78,250.0,353.52,16.14,2.36,5.53,230 kV,113.29,8.83
+sw_solar_rez_4,SW Ontario · REZ 4 — Grey (45.11 km²),SW Ontario,Solar,Baseline,45.11,250.0,351.7,16.06,2.36,4.2,230 kV,113.39,8.82
+sw_solar_rez_1,SW Ontario · REZ 1 — Bruce +1 (157.99 km²),SW Ontario,Solar,Baseline,157.99,250.0,355.12,16.22,2.36,7.78,230 kV,114.12,8.76
+sw_solar_rez_9,SW Ontario · REZ 9 — Grey (23.87 km²),SW Ontario,Solar,Baseline,23.87,200.0,281.16,16.05,2.36,3.68,230 kV,114.41,8.74
+cs_solar_rez_2,Central Shield · REZ 2 — City Of North Bay +23 (47.67 km²),Central Shield,Solar,Baseline,47.67,200.0,278.36,15.89,2.36,5.33,230 kV,115.23,8.68
+sw_solar_rez_11,SW Ontario · REZ 11 — Grey (18.56 km²),SW Ontario,Solar,Baseline,18.56,200.0,283.52,16.18,2.36,11.11,230 kV,117.04,8.54
+sw_wind_no550m_all,SW Ontario (No-550m) · All 177 Wind Patches (94.46 km²),SW Ontario,Wind,No-550m Sensitivity,94.46,200.0,729.03,41.61,8.0,8.68,230 kV,74.77,13.37
+sw_wind_no550m_rez_4,SW Ontario (No-550m Sensitivity) · REZ 4 — Essex (7.29 km²),SW Ontario,Wind,No-550m Sensitivity,7.29,55.0,204.22,42.39,7.54,6.76,115 kV,74.85,13.36
+sw_wind_no550m_rez_1,SW Ontario (No-550m Sensitivity) · REZ 1 — Dufferin (15.67 km²),SW Ontario,Wind,No-550m Sensitivity,15.67,55.0,207.36,43.04,7.54,7.27,115 kV,75.43,13.26
+sw_wind_no550m_rez_5,SW Ontario (No-550m Sensitivity) · REZ 5 — Dufferin (4.88 km²),SW Ontario,Wind,No-550m Sensitivity,4.88,45.0,168.24,42.68,7.31,11.78,115 kV,78.79,12.69
+sw_wind_no550m_rez_2,SW Ontario (No-550m Sensitivity) · REZ 2 — City Of London +3 (11.19 km²),SW Ontario,Wind,No-550m Sensitivity,11.19,45.0,160.83,40.8,7.31,6.92,115 kV,80.08,12.49
+sw_wind_no550m_rez_3,SW Ontario (No-550m Sensitivity) · REZ 3 — Waterloo (7.35 km²),SW Ontario,Wind,No-550m Sensitivity,7.35,50.0,171.69,39.2,7.43,5.78,115 kV,82.12,12.18
+sw_wind_no550m_rez_11,SW Ontario (No-550m Sensitivity) · REZ 11 — Waterloo (3.01 km²),SW Ontario,Wind,No-550m Sensitivity,3.01,30.0,102.91,39.16,6.74,2.59,115 kV,83.09,12.03
+sw_wind_no550m_rez_12,SW Ontario (No-550m Sensitivity) · REZ 12 — Municipality Of Chatham-Kent (2.85 km²),SW Ontario,Wind,No-550m Sensitivity,2.85,60.0,208.73,39.71,7.62,13.98,115 kV,83.21,12.02
+sw_wind_strict_all,SW Ontario (Strict 550m) · 6 Standalone Wind Pockets (1.71 km²),SW Ontario,Wind,Strict 550m,1.71,30.0,108.06,41.12,6.74,10.23,115 kV,85.29,11.72
+sw_wind_no550m_rez_14,SW Ontario (No-550m Sensitivity) · REZ 14 — Waterloo (2.52 km²),SW Ontario,Wind,No-550m Sensitivity,2.52,35.0,123.71,40.35,6.97,11.53,115 kV,87.57,11.42
+sw_wind_no550m_rez_6,SW Ontario (No-550m Sensitivity) · REZ 6 — City Of Guelph +1 (4.67 km²),SW Ontario,Wind,No-550m Sensitivity,4.67,40.0,128.11,36.56,7.16,3.7,115 kV,88.93,11.24
+sw_wind_no550m_rez_9,SW Ontario (No-550m Sensitivity) · REZ 9 — Waterloo (3.40 km²),SW Ontario,Wind,No-550m Sensitivity,3.4,45.0,139.94,35.5,7.31,6.28,115 kV,91.57,10.92
+sw_wind_no550m_rez_16,SW Ontario (No-550m Sensitivity) · REZ 16 — Waterloo (1.80 km²),SW Ontario,Wind,No-550m Sensitivity,1.8,20.0,68.67,39.2,6.12,5.24,115 kV,91.71,10.9
+sw_wind_no550m_rez_7,SW Ontario (No-550m Sensitivity) · REZ 7 — Wellington (3.77 km²),SW Ontario,Wind,No-550m Sensitivity,3.77,50.0,156.02,35.62,7.43,8.27,115 kV,92.71,10.79
+sw_wind_no550m_rez_10,SW Ontario (No-550m Sensitivity) · REZ 10 — Waterloo (3.34 km²),SW Ontario,Wind,No-550m Sensitivity,3.34,35.0,105.32,34.35,6.97,3.92,115 kV,95.47,10.47
+sw_wind_no550m_rez_13,SW Ontario (No-550m Sensitivity) · REZ 13 — Brant (2.55 km²),SW Ontario,Wind,No-550m Sensitivity,2.55,30.0,91.79,34.93,6.74,4.01,115 kV,95.82,10.44
+cs_wind_no550m_rez_1,Central Shield (No-550m Sensitivity) · REZ 1 — Simcoe +2 (11.68 km²),Central Shield,Wind,No-550m Sensitivity,11.68,30.0,90.65,34.49,6.74,4.09,115 kV,96.81,10.33
+sw_wind_no550m_rez_15,SW Ontario (No-550m Sensitivity) · REZ 15 — Wellington (2.48 km²),SW Ontario,Wind,No-550m Sensitivity,2.48,20.0,64.49,36.81,6.12,6.46,115 kV,98.95,10.11
+cs_wind_no550m_all,Central Shield (No-550m) · All Wind Patches (42.28 km²),Central Shield,Wind,No-550m Sensitivity,42.28,80.0,220.81,31.51,7.83,3.97,230 kV,102.8,9.73
+sw_wind_no550m_rez_8,SW Ontario (No-550m Sensitivity) · REZ 8 — Dufferin (3.48 km²),SW Ontario,Wind,No-550m Sensitivity,3.48,30.0,83.21,31.66,6.74,11.24,115 kV,114.83,8.71
+cs_wind_no550m_rez_2,Central Shield (No-550m Sensitivity) · REZ 2 — Municipality Of Whitestone +5 (7.23 km²),Central Shield,Wind,No-550m Sensitivity,7.23,60.0,143.88,27.37,7.62,8.58,115 kV,117.98,8.48
+cs_wind_no550m_rez_3,Central Shield (No-550m Sensitivity) · REZ 3 — Renfrew (7.04 km²),Central Shield,Wind,No-550m Sensitivity,7.04,45.0,103.52,26.26,7.31,3.22,115 kV,120.75,8.28
+cs_wind_strict_rez_1,Central Shield (Strict 550m) · REZ 1 — Township Of Ryerson +2 (2.98 km²),Central Shield,Wind,Strict 550m,2.98,45.0,107.88,27.37,7.31,14.15,115 kV,125.29,7.98
+cs_wind_no550m_rez_4,Central Shield (No-550m Sensitivity) · REZ 4 — Hastings +1 (6.70 km²),Central Shield,Wind,No-550m Sensitivity,6.7,20.0,52.3,29.85,6.12,14.18,115 kV,137.15,7.29
+cs_wind_no550m_rez_5,Central Shield (No-550m Sensitivity) · REZ 5 — Renfrew (1.93 km²),Central Shield,Wind,No-550m Sensitivity,1.93,25.0,52.72,24.07,6.46,11.09,115 kV,153.93,6.5
+cs_wind_strict_rez_2,Central Shield (Strict 550m) · REZ 2 — Hastings +1 (1.81 km²),Central Shield,Wind,Strict 550m,1.81,15.0,32.58,24.79,5.71,11.57,115 kV,170.67,5.86
+cs_wind_strict_rez_3,Central Shield (Strict 550m) · REZ 3 — Unorganized Territory (1.02 km²),Central Shield,Wind,Strict 550m,1.02,5.0,11.94,27.27,0.0,17.86,115 kV,295.98,3.38

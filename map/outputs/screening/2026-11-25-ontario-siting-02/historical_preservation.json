@@ -1,0 +1,566 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "verified_utc": "2026-11-25T18:42:23.667023+00:00",
+  "scope": "Read-only SHA-256 preservation check of the historical scored pilot, ten-location review pack, and Ontario siting run01 analysis/display artifacts after run02 publication. No analytical or display audit was rerun.",
+  "groups": {
+    "scored_pilot": {
+      "unique_files_checked": 20,
+      "matched": 20
+    },
+    "ten_location_review": {
+      "unique_files_checked": 26,
+      "matched": 26
+    },
+    "run01_analysis": {
+      "unique_files_checked": 8,
+      "matched": 8
+    },
+    "run01_display": {
+      "unique_files_checked": 3,
+      "matched": 3
+    },
+    "saved_receipts_and_previous_map": {
+      "unique_files_checked": 4,
+      "matched": 4
+    },
+    "cross_reference_checks": {
+      "unique_files_checked": 28,
+      "matched": 28
+    }
+  },
+  "unique_files_checked": 61,
+  "unique_files_matched": 61,
+  "failures": [],
+  "schema_checks": {
+    "pilot_checksums": "20 filename-to-SHA256 records",
+    "review_pack_files": "26 filename-to-SHA256 records",
+    "run01_analysis_files": "6 raster hashes plus applied matrix and run receipt",
+    "run01_display_files": "3 display artifact hashes plus receipt cross-check",
+    "historical_analysis_and_display_artifacts": 57
+  },
+  "notes": [
+    "Historical shared-map publication hashes are not compared with the newly published main map, whose replacement is intentional. The retained run01 previous-map snapshot is checked separately.",
+    "Saved local manifests supply expected hashes; this audit confirms file preservation, not a fresh classification, browser-rendering or source-validity assessment."
+  ],
+  "files": [
+    {
+      "path": "outputs/screening/2026-11-25-pilot-01/Pilot Screening Report.html",
+      "expected_sha256": "8afed905ffa5070f1ac201625e6e96d56c37d65af64b58f8f2c0cd157f5aa2d0",
+      "matches": true,
+      "baseline_sources": [
+        "pilot/checksums.json",
+        "review/review_data.json:source_files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-pilot-01/pilot-screening.png",
+      "expected_sha256": "9fe8d94937081b255dadf3ffd70b538849f34e750bc52372583c4b07b0190803",
+      "matches": true,
+      "baseline_sources": [
+        "pilot/checksums.json",
+        "review/review_data.json:source_files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-pilot-01/rules.json",
+      "expected_sha256": "7f06fa9aa58565b4aa7974172d60c1c01537cf49287f0cf49e2e89ed1c7ddb42",
+      "matches": true,
+      "baseline_sources": [
+        "pilot/checksums.json",
+        "review/review_data.json:source_files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-pilot-01/run.json",
+      "expected_sha256": "e7c16e9aa616d908d05b0efec54a4d8bf3c43ef7d0032a6324bc1a37ec9f78ed",
+      "matches": true,
+      "baseline_sources": [
+        "pilot/checksums.json",
+        "review/review_pack_build.json:source_run_sha256",
+        "review/review_data.json:source_run.sha256",
+        "review/review_data.json:source_files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-pilot-01/sensitivity.csv",
+      "expected_sha256": "95d41b04f1c7c1df08b17a076eb71f4664f4ddbbc86c3d187c63de39e7a349b1",
+      "matches": true,
+      "baseline_sources": [
+        "pilot/checksums.json",
+        "review/review_data.json:source_files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-pilot-01/solar_candidates.csv",
+      "expected_sha256": "14d08bf67c8f8b462c68ee06a29f6917f3142f47cd9a24e2a74e53109e3cc750",
+      "matches": true,
+      "baseline_sources": [
+        "pilot/checksums.json",
+        "review/review_data.json:source_files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-pilot-01/solar_candidates.geojson",
+      "expected_sha256": "5e2c7217f62afd33220500781c2907c9d800c99ff2ea2839ac9fbea4c3ce29e8",
+      "matches": true,
+      "baseline_sources": [
+        "pilot/checksums.json",
+        "review/review_data.json:source_files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-pilot-01/solar_score.tif",
+      "expected_sha256": "ae4772108e8939a278b7dc0808217b0fc4e286bcfae49ce5bca2be6955d52435",
+      "matches": true,
+      "baseline_sources": [
+        "pilot/checksums.json",
+        "review/review_data.json:source_files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-pilot-01/solar_status.tif",
+      "expected_sha256": "ff78036dec74fcb8d257fbb6e0c9f1de21294c8e68a2f3c6754b41c57ac13bf5",
+      "matches": true,
+      "baseline_sources": [
+        "pilot/checksums.json",
+        "review/review_data.json:source_files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-pilot-01/source_manifest_rasters.json",
+      "expected_sha256": "28ed724f8f530a18baa28217f5f8f8c3948c290c21aecf7d7287ea762465881c",
+      "matches": true,
+      "baseline_sources": [
+        "pilot/checksums.json",
+        "review/review_data.json:source_files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-pilot-01/source_manifest_references.json",
+      "expected_sha256": "55c19c864484554c8f7166f2a877fb06922b02d302e0e20fac44f2d16fe1b25b",
+      "matches": true,
+      "baseline_sources": [
+        "pilot/checksums.json",
+        "review/review_data.json:source_files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-pilot-01/source_manifest_vectors.json",
+      "expected_sha256": "6bec2fe9c95818fe913a0a89f1f4f53ec0d0c9cf172b76bbccec658b21a12d79",
+      "matches": true,
+      "baseline_sources": [
+        "pilot/checksums.json",
+        "review/review_data.json:source_files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-pilot-01/source_preparation.json",
+      "expected_sha256": "eca9d2eb24007ce014a9ca5e2727bdf9462e314889b44df1039998c3fe70c52f",
+      "matches": true,
+      "baseline_sources": [
+        "pilot/checksums.json",
+        "review/review_data.json:source_files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-pilot-01/threshold-sensitivity.png",
+      "expected_sha256": "e8211f813733aca3f790ee75325e8b20a33f2e2991ead03bf486d8cb3443c2b7",
+      "matches": true,
+      "baseline_sources": [
+        "pilot/checksums.json",
+        "review/review_data.json:source_files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-pilot-01/wind_candidates.csv",
+      "expected_sha256": "fd6d4dd1c819382360e31018a971c2ddd544a1afff99a82e073647c3f890bb77",
+      "matches": true,
+      "baseline_sources": [
+        "pilot/checksums.json",
+        "review/review_data.json:source_files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-pilot-01/wind_candidates.geojson",
+      "expected_sha256": "c0e2abd33bf9094325c8049346e156fc35035119be7c7f9438c2e0e849237d25",
+      "matches": true,
+      "baseline_sources": [
+        "pilot/checksums.json",
+        "review/review_data.json:source_files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-pilot-01/wind_score.tif",
+      "expected_sha256": "6c8a0575bdba8202c73cd1919532b9d36aba4e8114899d9ae192e4dac42fc8dc",
+      "matches": true,
+      "baseline_sources": [
+        "pilot/checksums.json",
+        "review/review_data.json:source_files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-pilot-01/wind_status.tif",
+      "expected_sha256": "f7b3c512f30c3235a066ef7a16bcbaf9cae307873200386992d2e0b6e7e77978",
+      "matches": true,
+      "baseline_sources": [
+        "pilot/checksums.json",
+        "review/review_data.json:source_files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-pilot-01/wind_trial_positions.geojson",
+      "expected_sha256": "d2f1130e09a62a7dfa4bbda38bbac9f98c16d1480f06757747edcfba33771505",
+      "matches": true,
+      "baseline_sources": [
+        "pilot/checksums.json",
+        "review/review_data.json:source_files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-pilot-01/independent_verification.json",
+      "expected_sha256": "23656a1e7cfb3668b9868104965800251767b6f06003e1d4ad21924111197630",
+      "matches": true,
+      "baseline_sources": [
+        "pilot/checksums.json",
+        "review/review_data.json:source_files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ten-location-review/START HERE.txt",
+      "expected_sha256": "15c5bda77f3a93061e80628a83e5ed24227f454f8e8e79123841cd26b6a03d64",
+      "matches": true,
+      "baseline_sources": [
+        "review/review_pack_build.json:files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ten-location-review/Ten Location Review.html",
+      "expected_sha256": "1d7cd8a25f53de54ea326645d9f5501d60a07ccd5112dfc6bbe2e2198267832e",
+      "matches": true,
+      "baseline_sources": [
+        "review/review_pack_build.json:files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ten-location-review/assets/google-maps-logo.png",
+      "expected_sha256": "5164f7887666f68dcb3d6c26b757a118f4440a4b0974a5245d56709281750049",
+      "matches": true,
+      "baseline_sources": [
+        "review/review_pack_build.json:files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ten-location-review/assets/images/Folder guide.txt",
+      "expected_sha256": "00993f856e02cfe49d61a1e18cd49605687ff9bff495f17d3271c8ab33696666",
+      "matches": true,
+      "baseline_sources": [
+        "review/review_pack_build.json:files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ten-location-review/assets/images/layers-2x.png",
+      "expected_sha256": "066daca850d8ffbef007af00b06eac0015728dee279c51f3cb6c716df7c42edf",
+      "matches": true,
+      "baseline_sources": [
+        "review/review_pack_build.json:files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ten-location-review/assets/images/layers.png",
+      "expected_sha256": "1dbbe9d028e292f36fcba8f8b3a28d5e8932754fc2215b9ac69e4cdecf5107c6",
+      "matches": true,
+      "baseline_sources": [
+        "review/review_pack_build.json:files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ten-location-review/assets/images/marker-icon-2x.png",
+      "expected_sha256": "00179c4c1ee830d3a108412ae0d294f55776cfeb085c60129a39aa6fc4ae2528",
+      "matches": true,
+      "baseline_sources": [
+        "review/review_pack_build.json:files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ten-location-review/assets/images/marker-icon.png",
+      "expected_sha256": "574c3a5cca85f4114085b6841596d62f00d7c892c7b03f28cbfa301deb1dc437",
+      "matches": true,
+      "baseline_sources": [
+        "review/review_pack_build.json:files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ten-location-review/assets/images/marker-shadow.png",
+      "expected_sha256": "264f5c640339f042dd729062cfc04c17f8ea0f29882b538e3848ed8f10edb4da",
+      "matches": true,
+      "baseline_sources": [
+        "review/review_pack_build.json:files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ten-location-review/assets/leaflet-LICENSE.txt",
+      "expected_sha256": "a00accd250a64f475bdbe45b996dad38872ef1c03e7bf7a6cfa703e8ee756c04",
+      "matches": true,
+      "baseline_sources": [
+        "review/review_pack_build.json:files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ten-location-review/assets/leaflet.css",
+      "expected_sha256": "381884a3637e973b7bb4ba2235768870f6c29f21e6cfaf9bbdaaa07155e5139e",
+      "matches": true,
+      "baseline_sources": [
+        "review/review_pack_build.json:files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ten-location-review/assets/leaflet.js",
+      "expected_sha256": "34edd5e958eb754a467356cdbc26643e6dcdb7bc7a59adc7564ad0a0a4351976",
+      "matches": true,
+      "baseline_sources": [
+        "review/review_pack_build.json:files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ten-location-review/assets/review-pack.css",
+      "expected_sha256": "4c0289d5286582a57bf7462f93ea425efd0a2a46641ababa65ac63a242fdf3ab",
+      "matches": true,
+      "baseline_sources": [
+        "review/review_pack_build.json:files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ten-location-review/assets/review-pack.js",
+      "expected_sha256": "5db22754d38b25ecb359d23f3688c4dd9a7eaad7221c75b636089117cf17d913",
+      "matches": true,
+      "baseline_sources": [
+        "review/review_pack_build.json:files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ten-location-review/figures/SOLAR-001.png",
+      "expected_sha256": "5c6baa9c0f6f941d9e7ad7176e7f8c5d290c1226062849e4764a05c046284e1e",
+      "matches": true,
+      "baseline_sources": [
+        "review/review_pack_build.json:files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ten-location-review/figures/SOLAR-021.png",
+      "expected_sha256": "0f9a77936b801f941a1630414fd91ec747811b0d741dd18e37c878a6136a1b98",
+      "matches": true,
+      "baseline_sources": [
+        "review/review_pack_build.json:files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ten-location-review/figures/SOLAR-029.png",
+      "expected_sha256": "c3531a9dc9b927a6acab66300a5676831f70463c6ef4501499bb6eb7753fe963",
+      "matches": true,
+      "baseline_sources": [
+        "review/review_pack_build.json:files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ten-location-review/figures/SOLAR-052.png",
+      "expected_sha256": "e5e952f2c2943712c72f4c2c42078388e0b8ad52f7a46123e28dfb2a5dbe0fb1",
+      "matches": true,
+      "baseline_sources": [
+        "review/review_pack_build.json:files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ten-location-review/figures/SOLAR-057.png",
+      "expected_sha256": "a57a8b281da546d279ea8bb9f07948f65de8890b13e4258f9fe384cfa8e0105e",
+      "matches": true,
+      "baseline_sources": [
+        "review/review_pack_build.json:files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ten-location-review/figures/WIND-001.png",
+      "expected_sha256": "cb6984ba4bb5ae99e52b67f2a76ead1d2d0508fc5d2332dd17d107726336cb13",
+      "matches": true,
+      "baseline_sources": [
+        "review/review_pack_build.json:files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ten-location-review/figures/WIND-020.png",
+      "expected_sha256": "d4e26e908b5130a03f2ce216b1b92de5bc68e30daed5135902f5c1e4fa9ff4c5",
+      "matches": true,
+      "baseline_sources": [
+        "review/review_pack_build.json:files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ten-location-review/figures/WIND-048.png",
+      "expected_sha256": "39ea3b90188f2f0ae3838e2404fb44b5479b137176f7323829a9ff64657f878c",
+      "matches": true,
+      "baseline_sources": [
+        "review/review_pack_build.json:files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ten-location-review/figures/WIND-081.png",
+      "expected_sha256": "260d834e3add79461d8c7a9486ee9b40c3b0a3ac0d522dcf0c652983f9fd3f74",
+      "matches": true,
+      "baseline_sources": [
+        "review/review_pack_build.json:files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ten-location-review/figures/WIND-092.png",
+      "expected_sha256": "d184f7e9e564a294d61b1813ac2ef39d18df510178c281349a0ec3f0880a361b",
+      "matches": true,
+      "baseline_sources": [
+        "review/review_pack_build.json:files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ten-location-review/figures/review-overview.png",
+      "expected_sha256": "b686fb9cc8b0f0c03bbc40d98e08a6076b1db3b052fbd136a8ea6af4759dffc7",
+      "matches": true,
+      "baseline_sources": [
+        "review/review_pack_build.json:files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ten-location-review/review_data.json",
+      "expected_sha256": "047ad90eab5297454463146c79d6bc1f348c5fce2583ba6781675aa18a896505",
+      "matches": true,
+      "baseline_sources": [
+        "review/review_pack_build.json:files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ontario-siting-01/wind_status.tif",
+      "expected_sha256": "02623a77a2e19c148ae0da20e904a9beab46514e7f90354eb17b69e35654babe",
+      "matches": true,
+      "baseline_sources": [
+        "run01/run.json:files",
+        "run01/independent_verification.json:input_hash_manifest"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ontario-siting-01/wind_reasons.tif",
+      "expected_sha256": "b5edfcec99358a454761e94217b513f14c98af5861e60b9c711cd636c39f658d",
+      "matches": true,
+      "baseline_sources": [
+        "run01/run.json:files",
+        "run01/independent_verification.json:input_hash_manifest"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ontario-siting-01/wind_profiles.tif",
+      "expected_sha256": "b85c6965f26e11f402a7886b0d380dc07b5f9da793166b30320a8a4a8886156e",
+      "matches": true,
+      "baseline_sources": [
+        "run01/run.json:files",
+        "run01/independent_verification.json:input_hash_manifest"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ontario-siting-01/solar_status.tif",
+      "expected_sha256": "b60c2e76fa2adc281dca7d69f07201f2ad5035bf0a5d8dc204fd9a0fcc305245",
+      "matches": true,
+      "baseline_sources": [
+        "run01/run.json:files",
+        "run01/independent_verification.json:input_hash_manifest"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ontario-siting-01/solar_reasons.tif",
+      "expected_sha256": "dd7e84a10001c3a05704dad1c5ca943c1b1bf9ca393be32e640b024a6fcc6648",
+      "matches": true,
+      "baseline_sources": [
+        "run01/run.json:files",
+        "run01/independent_verification.json:input_hash_manifest"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ontario-siting-01/solar_profiles.tif",
+      "expected_sha256": "237c82088a2134d8d0a20fffa61cc7e55fb7c66da6e3150233935c2d6dd9b0d4",
+      "matches": true,
+      "baseline_sources": [
+        "run01/run.json:files",
+        "run01/independent_verification.json:input_hash_manifest"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ontario-siting-01/matrix_applied.json",
+      "expected_sha256": "22138af53fce503d85a88d544eee41633c74e0255e729956c6d69b85e459604e",
+      "matches": true,
+      "baseline_sources": [
+        "run01/run.json:matrix_sha256",
+        "run01/independent_verification.json:input_hash_manifest"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ontario-siting-01/run.json",
+      "expected_sha256": "bb7aa28c51ce351c699d2b2601c28a7f97db7ffff55fd7aa049f797b9e2fded8",
+      "matches": true,
+      "baseline_sources": [
+        "run01/display_export.json:run_sha256",
+        "run01/independent_verification.json:input_hash_manifest"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ontario-siting-01/map_bundle.json",
+      "expected_sha256": "9406ef1f3fc6fff2e5e334ce1877ab0ea6ce78de9072bce27bc4e84759f98bc8",
+      "matches": true,
+      "baseline_sources": [
+        "run01/display_export.json:files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ontario-siting-01/Ontario Siting Overview.png",
+      "expected_sha256": "0056cfd28e6ae7761189a309b6b6fa0c1daf38adda7d1de1e30df1a92ccf6257",
+      "matches": true,
+      "baseline_sources": [
+        "run01/display_export.json:files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ontario-siting-01/Ontario Siting Results.html",
+      "expected_sha256": "000ef84a745a78ecf1763d9082e6d0be84508d5b333c6383349275cc817235f9",
+      "matches": true,
+      "baseline_sources": [
+        "run01/display_export.json:files"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-pilot-01/checksums.json",
+      "expected_sha256": "302d8d05790679dd4ea3ce57fcd6380d37bb5dc58d94e91e245cdeeb9b3c1753",
+      "matches": true,
+      "baseline_sources": [
+        "review/review_data.json:source_run.checksums_sha256"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ontario-siting-01/independent_verification.json",
+      "expected_sha256": "dafe99f51e63ec9aab44868193ad48e8eb052b6e3d85672f0855c0f078043fdb",
+      "matches": true,
+      "baseline_sources": [
+        "run01/validation_summary.json:independent_verification_sha256"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ontario-siting-01/display_export.json",
+      "expected_sha256": "577821860aa3f79d089ac986258682c23a7de1c70533d874d479c6802265730e",
+      "matches": true,
+      "baseline_sources": [
+        "run01/independent_verification.json:display_checks.display_receipt"
+      ]
+    },
+    {
+      "path": "outputs/screening/2026-11-25-ontario-siting-01/previous_map.html",
+      "expected_sha256": "b53832f53d54025959da043c559a008184f6357c4f3cc0ea6248cd48465a5a34",
+      "matches": true,
+      "baseline_sources": [
+        "run01/map_integration.json:previous_map_sha256"
+      ]
+    }
+  ]
+}

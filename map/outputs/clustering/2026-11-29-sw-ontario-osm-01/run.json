@@ -1,0 +1,47 @@
+{
+  "run_id": "2026-11-29-sw-ontario-osm-01",
+  "created_toronto": "2026-11-29T18:40:21.848085-05:00",
+  "screening_run": "outputs/screening/2026-11-29-sw-ontario-osm-01",
+  "viewer": "outputs/clustering/2026-11-29-sw-ontario-osm-01/REZ Screened Clustering.html",
+  "viewer_mb": 21.43,
+  "figure": "outputs/clustering/2026-11-29-sw-ontario-osm-01/Screened Clustering Comparison.png",
+  "scoring_enabled": false,
+  "ranking_enabled": false,
+  "models_included": [
+    "geographic",
+    "two_stage",
+    "hdbscan"
+  ],
+  "diagnostics": {
+    "wind": {
+      "geographic_group_count": 2,
+      "feature_group_count": 6,
+      "hdbscan_rez_count": 0,
+      "hdbscan_outlier_patches": 6,
+      "connected_component_count": 6,
+      "largest_patch_km2": 0.3225,
+      "candidate_area_km2": 1.705,
+      "est_total_capacity_mw": 6.82
+    },
+    "solar": {
+      "geographic_group_count": 12,
+      "feature_group_count": 4787,
+      "hdbscan_rez_count": 13,
+      "hdbscan_outlier_patches": 2760,
+      "connected_component_count": 4680,
+      "largest_patch_km2": 8.9175,
+      "candidate_area_km2": 1191.6825,
+      "est_total_capacity_mw": 41708.89
+    }
+  },
+  "regional_summary": {
+    "county_rows": 89,
+    "shared_corridor_pairs": 3
+  },
+  "map_protection": {
+    "unchanged": true,
+    "file_count": 113,
+    "baseline": "data/screening/manifests/active_map_baseline.json",
+    "html_sha256": "c82020034dbc4687972ad1f6116af1cec50f5a3ba9d14db153c1b5ea9818d3cb"
+  }
+}

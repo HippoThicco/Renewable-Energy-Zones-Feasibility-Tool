@@ -1,0 +1,4 @@
+wind_zone,wind_municipality,solar_hdbscan_rez,separation_km,wind_area_km2,wind_est_mw,solar_area_km2,solar_est_mw,wind_nearest_grid_site_km,solar_nearest_grid_site_km
+Standalone Wind Patch 6 (MUNICIPALITY OF THAMES CENTRE),MUNICIPALITY OF THAMES CENTRE,HDBSCAN REZ 12,0.41,0.26,1.0,14.64,512.3,2.99,4.62
+Standalone Wind Patch 3 (TOWNSHIP OF MELANCTHON),TOWNSHIP OF MELANCTHON,HDBSCAN REZ 11,13.32,0.28,1.1,18.56,649.7,11.48,12.82
+Standalone Wind Patch 6 (MUNICIPALITY OF THAMES CENTRE),MUNICIPALITY OF THAMES CENTRE,HDBSCAN REZ 7,14.33,0.26,1.0,36.19,1266.7,2.99,12.38

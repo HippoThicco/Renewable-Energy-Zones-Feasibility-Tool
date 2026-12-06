@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "study_id": "central-shield-osm-50m-v1",
+  "name": "Parry Sound – Pembroke – North Bay – Orillia · OSM + Clearances (50 m)",
+  "node_prefix": "CS",
+  "crs": "EPSG:26917",
+  "bounds": [
+    575000.0,
+    4940000.0,
+    805000.0,
+    5135000.0
+  ],
+  "cell_size_m": 5000,
+  "sample_m": 50,
+  "sw_manifest": "data/screening/manifests/central_shield_2026-11-29.json",
+  "osm_rules": {
+    "osm_landuse_excluded": true,
+    "aafc_developed_excluded": true,
+    "statcan_pop_centres_excluded": true,
+    "airport_buffer_m": 0,
+    "solar_building_clearance_m": 50.0,
+    "wind_building_setback_m": 550.0,
+    "highway_railway_row_m": 50.0,
+    "local_road_row_m": 20.0,
+    "min_patch_solar_ha": 5.0,
+    "min_patch_wind_ha": 25.0
+  },
+  "municipalities_count": 80,
+  "land_area_km2": 42098.57
+}

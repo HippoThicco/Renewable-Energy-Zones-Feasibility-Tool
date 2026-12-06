@@ -1,0 +1,152 @@
+{
+  "data/screening/manifests/sw_ontario_2026-11-29.json": {
+    "sha256": "43442cd9585674000686d5dcf4af9e69c693aa1d137ba03bfd39257d39a64cf6",
+    "bytes": 5897,
+    "role": "SW Ontario acquisition manifest"
+  },
+  "data/screening/manifests/provincial_sources.json": {
+    "sha256": "5513645572f298976f5da6f177d89fdb97f8a93eb6761f87f6ed8f65196bcdc1",
+    "bytes": 202262,
+    "role": "Provincial sources"
+  },
+  "data/screening/manifests/additional_sources.json": {
+    "sha256": "683804f2cc2d944b8913d289e72a0bf9f52976c6d1a394dd2527beef1f927627",
+    "bytes": 107068,
+    "role": "Additional native archives"
+  },
+  "data/screening/manifests/rasters.json": {
+    "sha256": "28ed724f8f530a18baa28217f5f8f8c3948c290c21aecf7d7287ea762465881c",
+    "bytes": 15113,
+    "role": "Raster sources"
+  },
+  "data/screening/prepared/sw_ontario/sw_ontario_boundary.gpkg": {
+    "sha256": "1567d3309b80db87dcd3e70a18b1333b995b16bd6d30b8f3eb6e3ca58296d91f",
+    "bytes": 14737408,
+    "role": "SW Ontario boundary (105 munis)"
+  },
+  "data/screening/prepared/sw_ontario/osm_sw_ontario.gpkg": {
+    "sha256": "e7a733bd4432cd5e687fcd88b0f1baa9dbec2c6320ff8041067868d43d1c8bb5",
+    "bytes": 416665600,
+    "role": "OSM SW Ontario extract"
+  },
+  "data/screening/prepared/sw_ontario/ggh_agricultural_land_base_sw.gpkg": {
+    "sha256": "36f39bccee0beefb6ea38bd5304671ca9eb7e491fe62c651c20ca8c21a697cde",
+    "bytes": 25694208,
+    "role": "GGH agricultural land base (SW)"
+  },
+  "data/screening/prepared/sw_ontario/orn_major_highways_sw.gpkg": {
+    "sha256": "76c15b8051822bd46f79215895e87af07043de31ea7058536139081dc7b224c2",
+    "bytes": 1490944,
+    "role": "ORN major highways (SW)"
+  },
+  "data/screening/prepared/sw_ontario/canvec_stations_sw.gpkg": {
+    "sha256": "50d672461536d4e0a65e8d7e29b0b66c85d48bdafa9dff2cd9a309bc4a81431c",
+    "bytes": 147456,
+    "role": "CanVec stations (SW)"
+  },
+  "data/screening/raw/2026-11-29/sw_ontario/soil_cli_sw_ontario.gpkg": {
+    "sha256": "1d8174ab2dd1bef374d790db9aec2e28aa396442ffff5d8c76af518e6a7ebac0",
+    "bytes": 187965440,
+    "role": "OMAFA CLI soil capability (SW)"
+  },
+  "data/screening/raw/2026-11-29/sw_ontario/natural_heritage_sw_ontario.gpkg": {
+    "sha256": "ff85b38ce639044e97d7b657df70c470168588ca21fbfc982d72dc83828c1c35",
+    "bytes": 37408768,
+    "role": "LIO Natural Heritage System (SW)"
+  },
+  "data/screening/raw/2026-11-29/sw_ontario/mrdem30-slope-sw-ontario.tif": {
+    "sha256": "8b9023c648f32a36e19693c570961414a964b65342691c6fa5a657880d3b72b9",
+    "bytes": 533546755,
+    "role": "NRCan MRDEM 30 m derived slope (SW)"
+  },
+  "data/screening/raw/2026-11-28/osm/statcan_population_centres_2021_ontario.geojson": {
+    "sha256": "3135348a829de9e9d87780c29aed24d1a97f5e8d08842186ba5796db78a71a19",
+    "bytes": 5511635,
+    "role": "StatCan 2021 Pop Centres"
+  },
+  "data/screening/raw/2026-11-25/provincial/built_up/built_up.geojson": {
+    "sha256": "c3e22718714512e1eb84c1a2feeaa3967a0aeec91cf15e84fd638453b17db779",
+    "bytes": 116792294,
+    "role": "LIO Built-up areas"
+  },
+  "data/screening/raw/2026-11-25/rasters/aci_2025_on_v1-original.tif": {
+    "sha256": "edbb998142520b0c413a6f39ebfb54927c0ea9c1d70d70a8dab93b2cdc4132d5",
+    "bytes": 131778272,
+    "role": "AAFC 2025 Crop & Land Cover"
+  },
+  "data/screening/raw/2026-11-25/rasters/aafc-crop-classifications.csv": {
+    "sha256": "0f84b45ddf5a5088e73e7262bcaa23bf08213c9e30db8a6cc371eaefbfad14a6",
+    "bytes": 3440,
+    "role": "AAFC lookup"
+  },
+  "data/screening/raw/2026-11-25/vectors/ansi/ansi.geojson": {
+    "sha256": "90e75bd814d48d35cf2223452835bbae96832cb8b7137693ad60e7db6f31b224",
+    "bytes": 35996553,
+    "role": "Areas of natural & scientific interest"
+  },
+  "data/screening/raw/2026-11-25/vectors/specialty_crops/specialty_crops.geojson": {
+    "sha256": "c4d45c39cd89c226a9498c126476f2a50232e2f45550bca19f61149da3beffa8",
+    "bytes": 544401,
+    "role": "Greenbelt specialty crop areas"
+  },
+  "data/screening/raw/2026-11-25/vectors/reserve/reserve.geojson": {
+    "sha256": "773deeeabc9adda31df55ff36bec1ac18bf4b7176baffd9830e2c13114bade8a",
+    "bytes": 25175285,
+    "role": "First Nation reserve boundaries"
+  },
+  "data/public_sources/wco-september-2025.json": {
+    "sha256": "7782b5db1d1eb91ea3246c10fbdb786d4a92eb23adcc0880654933dd5c3d95ec",
+    "bytes": 48448,
+    "role": "Sept 2025 WCO unwilling host list"
+  },
+  "data/screening/raw/2026-11-25/provincial/buildings/buildings.geojson": {
+    "sha256": "82f5dc7b7b20235f4d3d44544e05db3773b024ef4210159d5e8a9eb679668aaa",
+    "bytes": 142635708,
+    "role": "LIO mapped building footprints"
+  },
+  "data/screening/raw/2026-11-25/additional_buildings/statcan_odb_v3/part_1/ODB_v3_ON_1.gpkg": {
+    "sha256": "52f6209bff6a97cdd085507d5065111dd0d1b66ef669582489b15ec55672a203",
+    "bytes": 932716544,
+    "role": "StatCan ODB v3 (ODB_v3_ON_1)"
+  },
+  "data/screening/raw/2026-11-25/additional_buildings/statcan_odb_v3/part_2/ODB_v3_ON_2.gpkg": {
+    "sha256": "a5143a7d6a577d7c434de61791728ce2f39e0d98abc60a6be7a7c4337c4d17aa",
+    "bytes": 964411392,
+    "role": "StatCan ODB v3 (ODB_v3_ON_2)"
+  },
+  "data/screening/raw/2026-11-25/additional_buildings/statcan_odb_v3/part_3/ODB_v3_ON_3.gpkg": {
+    "sha256": "ba5d7760c0cb0fb7f1f6504153c701372ed5295c940d8a6be730e2f69288d4ea",
+    "bytes": 747864064,
+    "role": "StatCan ODB v3 (ODB_v3_ON_3)"
+  },
+  "data/screening/raw/2026-11-25/vectors/airports/airports.geojson": {
+    "sha256": "e5b21e60930033ee70bdd3491b6a760bb7b11ed09f1352c650f3676235b32682",
+    "bytes": 1111693,
+    "role": "Airports & aerodromes"
+  },
+  "data/screening/raw/2026-11-25/vectors/wind_turbines/wind_turbines.geojson": {
+    "sha256": "16eeb6aab1ff37498db52cca115f7be02196e093b8d0c4bc355ceb599a9bad94",
+    "bytes": 1500837,
+    "role": "Wind turbines"
+  },
+  "data/screening/raw/2026-11-25/vectors/hydro_sites/hydro_sites.geojson": {
+    "sha256": "4038e401ef95315f4b7c256ae8e0d20cbcc28bfe3b527e8d1fb8f225908dc92f",
+    "bytes": 346373,
+    "role": "Electrical stations"
+  },
+  "data/screening/raw/2026-11-25/vectors/hydro_lines/hydro_lines.geojson": {
+    "sha256": "a0a9fe32fdc8b56d2882baa9cad66ed81962ee70fefb1756205fae2d8e5c6222",
+    "bytes": 6386053,
+    "role": "Power lines"
+  },
+  "data/screening/manifests/additional_crown.json": {
+    "sha256": "66b20f0bdfb8e7bf44377ccdaa8ab94ef3a0ea525ef78cb752afbb6fe2385463",
+    "bytes": 102394,
+    "role": "CLUPA Crown land"
+  },
+  "data/screening/raw/2026-11-25/additional_crown/clupa_primary/clupa_primary.geojson": {
+    "sha256": "7fba4baca587197fb396a2198e05059cab7d6b80163fbc8e7ea9c18e603bd434",
+    "bytes": 423024701,
+    "role": "CLUPA primary areas"
+  }
+}

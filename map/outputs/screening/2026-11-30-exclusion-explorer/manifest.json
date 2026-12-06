@@ -1,0 +1,68 @@
+{
+  "generated_utc": "2026-12-01T18:17:00+00:00",
+  "html_path": "outputs/screening/2026-11-30-exclusion-explorer/Exclusion Sensitivity Explorer.html",
+  "html_mb": 7.82,
+  "default_region": "ontario_all",
+  "regions": {
+    "ontario_all": {
+      "id": "ontario_all",
+      "width": 2200,
+      "height": 2171,
+      "pixels": 4776200,
+      "ground_res_m": 856.9,
+      "png_bytes": 859958,
+      "png_mb": 0.86,
+      "domain_area_3857_km2": 984914.84,
+      "domain_area_native_km2": 986005.25,
+      "area_diff_pct": -0.111,
+      "municipalities_count": 414,
+      "unwilling_munis_count": 148,
+      "power_lines_count": 2019,
+      "substations_count": 395,
+      "layers_count": 14,
+      "modes_count": 4
+    },
+    "central_shield": {
+      "id": "central_shield",
+      "width": 1800,
+      "height": 1545,
+      "pixels": 2781000,
+      "ground_res_m": 130.8,
+      "png_bytes": 1451378,
+      "png_mb": 1.45,
+      "domain_area_3857_km2": 42088.58,
+      "domain_area_utm50m_km2": 42098.57,
+      "area_diff_pct": -0.024,
+      "municipalities_count": 80,
+      "unwilling_munis_count": 28,
+      "power_lines_count": 234,
+      "substations_count": 61,
+      "layers_count": 13,
+      "modes_count": 4
+    },
+    "sw_ontario": {
+      "id": "sw_ontario",
+      "width": 1391,
+      "height": 1800,
+      "pixels": 2503800,
+      "ground_res_m": 229.7,
+      "png_bytes": 688576,
+      "png_mb": 0.69,
+      "domain_area_3857_km2": 38129.64,
+      "domain_area_utm50m_km2": 38085.59,
+      "area_diff_pct": 0.116,
+      "municipalities_count": 105,
+      "unwilling_munis_count": 66,
+      "power_lines_count": 1224,
+      "substations_count": 473,
+      "layers_count": 13,
+      "modes_count": 4
+    }
+  },
+  "map_protection": {
+    "unchanged": true,
+    "file_count": 125,
+    "baseline": "data/screening/manifests/active_map_baseline.json",
+    "html_sha256": "2f012ab1e45f9d5213754d610a035c1f5ae8a61770701c62a1b3f6f1fe7cd3ce"
+  }
+}

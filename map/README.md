@@ -1,6 +1,6 @@
 # Ontario REZ Screening Map
 
-> **First-time setup after cloning:** the CARTO key, large raw/prepared screening datasets (`data/screening/raw/`, `data/screening/prepared/`), local run pointers (`current_siting_run.json`, `current_screened_run.json`), and generated `outputs/` (including built HTML maps that embed the CARTO key) are not stored in git. Copy `assets/carto_basemaps.example.json` to `assets/carto_basemaps.json` and add the team's CARTO browser key (or set `REZ_CARTO_KEY`), then run **Build REZ Screening Map** (`python3 build_map.py`) to generate `outputs/Ontario REZ Screening Map.html`.
+> **First-time setup after cloning:** active viewers, CSVs, and capstone report artifacts under `outputs/` are tracked directly in git (with CARTO browser keys stripped so CARTO public tiles and OpenStreetMap work out of the box). Your private `assets/carto_basemaps.json`, archived pilot runs (`outputs/archive/`), large raw/prepared screening datasets (`data/screening/raw/`, `data/screening/prepared/`), and local run pointers (`current_siting_run.json`, `current_screened_run.json`) remain excluded from git. Copy `assets/carto_basemaps.example.json` to `assets/carto_basemaps.json` (or set `REZ_CARTO_KEY`) only if you want to rebuild maps locally with a CARTO browser key.
 
 Public-data geospatial screening, interactive exclusion exploration, and Renewable Energy Zone (REZ) clustering toolkit for onshore wind and ground-mounted utility-scale solar across Ontario.
 

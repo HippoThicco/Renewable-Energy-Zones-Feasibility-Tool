@@ -1,0 +1,212 @@
+{
+  "unwilling_municipality": {
+    "channel": "exclusion",
+    "pixels": 5894216,
+    "area_km2": 14735.54,
+    "note": "28 WCO directly listed municipalities in CS box"
+  },
+  "dense_built_up": {
+    "channel": "exclusion",
+    "pixels": 153229,
+    "area_km2": 383.0725,
+    "note": "LIO built_up (605) + StatCan 2021 Pop Centres (20)"
+  },
+  "osm_occupied_landuse": {
+    "channel": "exclusion",
+    "pixels": 4002453,
+    "area_km2": 10006.1325,
+    "note": "OSM occupied landuse polygons (9,558)"
+  },
+  "aafc_developed": {
+    "channel": "exclusion",
+    "pixels": 385845,
+    "area_km2": 964.6125,
+    "note": "AAFC 2025 Urban/Developed & Greenhouses (codes 34, 35)"
+  },
+  "building_clearance_solar_50m": {
+    "channel": "exclusion",
+    "pixels": 629049,
+    "area_km2": 1572.6225,
+    "note": "597,096 ODB+LIO+OSM footprints + 50 m clearance"
+  },
+  "building_setback_wind_550m": {
+    "channel": "exclusion",
+    "pixels": 4384929,
+    "area_km2": 10962.3225,
+    "note": "597,096 ODB+LIO+OSM footprints + 550 m O. Reg. 359/09 proxy"
+  },
+  "highway_railway_corridor_50m": {
+    "channel": "exclusion",
+    "pixels": 97625,
+    "area_km2": 244.0625,
+    "note": "ORN major highways (2,248) + OSM major highways/rail (3,700) buffered 50 m"
+  },
+  "local_road_corridor_20m": {
+    "channel": "exclusion",
+    "pixels": 1073684,
+    "area_km2": 2684.21,
+    "note": "ORN road elements (48,861) + OSM local roads (51,087) buffered 20 m"
+  },
+  "airport_footprint": {
+    "channel": "exclusion",
+    "pixels": 9034,
+    "area_km2": 22.585,
+    "note": "LIO airports (52) + OSM aeroways (118 poly / 124 lines)"
+  },
+  "energy_grid_footprint": {
+    "channel": "exclusion",
+    "pixels": 89686,
+    "area_km2": 224.215,
+    "note": "CanVec/OSM substations, existing wind turbines (100 m), onshore HV ROW (30 m)"
+  },
+  "water": {
+    "channel": "exclusion",
+    "pixels": 3142552,
+    "area_km2": 7856.38,
+    "note": "OHN waterbodies (73,667) + OSM water (45,315) + AAFC water (20)"
+  },
+  "wetlands": {
+    "channel": "exclusion",
+    "pixels": 3524112,
+    "area_km2": 8810.28,
+    "note": "OHN wetlands (150,902) + OSM wetlands (28,432) + AAFC wetlands (80, 85)"
+  },
+  "forest_woodland": {
+    "channel": "exclusion",
+    "pixels": 14888966,
+    "area_km2": 37222.415,
+    "note": "AAFC woodland (200-230) unioned with OSM wood polygons (14,708)"
+  },
+  "protected": {
+    "channel": "exclusion",
+    "pixels": 4178828,
+    "area_km2": 10447.07,
+    "note": "CPCAD protected + Ontario Provincial Parks (incl. Algonquin) + Conservation Reserves"
+  },
+  "ansi": {
+    "channel": "exclusion",
+    "pixels": 322884,
+    "area_km2": 807.21,
+    "note": "Areas of natural & scientific interest (182)"
+  },
+  "natural_heritage": {
+    "channel": "exclusion",
+    "pixels": 1738037,
+    "area_km2": 4345.0925,
+    "note": "LIO Natural Heritage System (3)"
+  },
+  "specialty_crops": {
+    "channel": "exclusion",
+    "pixels": 0,
+    "area_km2": 0.0,
+    "note": "GGH + LIO Specialty Crop Area (0 GGH polygons)"
+  },
+  "prime_agricultural_area": {
+    "channel": "exclusion",
+    "pixels": 149073,
+    "area_km2": 372.6825,
+    "note": "GGH Prime Agricultural Area (203 polygons)"
+  },
+  "candidate_agricultural_area": {
+    "channel": "exclusion",
+    "pixels": 72045,
+    "area_km2": 180.1125,
+    "note": "GGH Candidate Area (188 polygons)"
+  },
+  "soil_classes_1_3": {
+    "channel": "exclusion",
+    "pixels": 476541,
+    "area_km2": 1191.3525,
+    "note": "CLI Classes 1-3 (1,532 polygons)"
+  },
+  "reserve": {
+    "channel": "exclusion",
+    "pixels": 77078,
+    "area_km2": 192.695,
+    "note": "First Nation reserve boundaries (9)"
+  },
+  "crown_prohibition_wind": {
+    "channel": "exclusion",
+    "pixels": 0,
+    "area_km2": 0.0,
+    "note": "Verified Crown land policy prohibition for wind"
+  },
+  "crown_prohibition_solar": {
+    "channel": "exclusion",
+    "pixels": 0,
+    "area_km2": 0.0,
+    "note": "Verified Crown land policy prohibition for solar"
+  },
+  "streams": {
+    "channel": "review",
+    "pixels": 856019,
+    "area_km2": 2140.0475,
+    "note": "OSM rivers/streams/canals (69,978)"
+  },
+  "soil_missing": {
+    "channel": "review",
+    "pixels": 6914301,
+    "area_km2": 17285.7525,
+    "note": "Missing or unclassified CLI soil rating: site review"
+  },
+  "soil_organic": {
+    "channel": "review",
+    "pixels": 719069,
+    "area_km2": 1797.6725,
+    "note": "Organic soil component retained as context"
+  },
+  "soil_mixed": {
+    "channel": "review",
+    "pixels": 143052,
+    "area_km2": 357.63,
+    "note": "Mixed CLI Classes 1–3 and 4–7 polygon: site soil survey needed"
+  },
+  "landcover_missing": {
+    "channel": "review",
+    "pixels": 252,
+    "area_km2": 0.63,
+    "note": "Missing/unclassified land cover pixel: site review"
+  },
+  "crown_policy_unresolved": {
+    "channel": "review",
+    "pixels": 15995051,
+    "area_km2": 39987.6275,
+    "note": "CLUPA primary policy areas intersecting CS (189)"
+  },
+  "aviation_review": {
+    "channel": "review",
+    "pixels": 16839427,
+    "area_km2": 42098.5675,
+    "note": "NAV CANADA / Transport Canada obstacle & glare review required"
+  },
+  "slope_review": {
+    "channel": "review",
+    "pixels": 16839427,
+    "area_km2": 42098.5675,
+    "note": "Terrain slope engineering review required"
+  },
+  "open_cover": {
+    "channel": "review",
+    "pixels": 200335,
+    "area_km2": 500.8375,
+    "note": "Grassland, shrubland, or bare cover: habitat/occupancy review"
+  },
+  "agriculture_review": {
+    "channel": "review",
+    "pixels": 15155657,
+    "area_km2": 37889.1425,
+    "note": "GGH Prime/Candidate Ag or outside GGH boundary (municipal OP ag check required)"
+  },
+  "building_footprint_0m": {
+    "channel": "exclusion",
+    "pixels": 275186,
+    "area_km2": 687.965,
+    "note": "Combined ODB+LIO+OSM footprints (0 m physical footprint; 550 m setback removed)"
+  },
+  "wind_receptor_550m_review": {
+    "channel": "review",
+    "pixels": 4384929,
+    "area_km2": 10962.3225,
+    "note": "Land within 550 m of a mapped building; O. Reg. 359/09 non-participating noise receptor check required at site level"
+  }
+}

@@ -1,0 +1,221 @@
+stage,cluster_id,zone_label,geographic_group_id,node_count,n_components,area_km2,est_capacity_mw,representative_cell_id
+geographic,1,Geographic Group 1,1,1,1,0.42,1.68,SW-R17-C37-F001
+geographic,2,Geographic Group 2,2,47,27,19.9975,79.99,SW-R26-C50-F006
+geographic,3,Geographic Group 3,3,16,7,4.2875,17.15,SW-R27-C46-F002
+geographic,4,Geographic Group 4,4,56,37,17.1875,68.75,SW-R42-C40-F002
+geographic,5,Geographic Group 5,5,40,24,12.6175,50.47,SW-R42-C48-F003
+geographic,6,Geographic Group 6,6,41,26,12.780000000000001,51.12,SW-R45-C45-F002
+geographic,7,Geographic Group 7,7,15,7,2.7125,10.85,SW-R49-C33-F001
+geographic,8,Geographic Group 8,8,19,12,4.505,18.02,SW-R49-C49-F002
+geographic,9,Geographic Group 9,9,30,19,9.3525,37.41,SW-R53-C37-F003
+geographic,10,Geographic Group 10,10,16,8,2.8225000000000002,11.29,SW-R65-C19-F001
+geographic,11,Geographic Group 11,11,1,1,0.49,1.96,SW-R65-C12-F001
+geographic,12,Geographic Group 12,12,17,8,7.2875,29.15,SW-R74-C11-F003
+two_stage,1,Ward Feature Group 1,1,1,1,0.42,1.68,SW-R17-C37-F001
+two_stage,2,Ward Feature Group 2,2,2,1,0.585,2.34,SW-R24-C50-F002
+two_stage,3,Ward Feature Group 3,2,2,1,1.1949999999999998,4.78,SW-R24-C50-F004
+two_stage,4,Ward Feature Group 4,2,3,1,0.675,2.7,SW-R25-C49-F001
+two_stage,5,Ward Feature Group 5,2,1,1,0.3025,1.21,SW-R24-C50-F001
+two_stage,6,Ward Feature Group 6,2,1,1,0.505,2.02,SW-R24-C50-F003
+two_stage,7,Ward Feature Group 7,2,1,1,0.495,1.98,SW-R24-C50-F005
+two_stage,8,Ward Feature Group 8,2,1,1,0.1025,0.41,SW-R24-C50-F006
+two_stage,9,Ward Feature Group 9,2,1,1,1.5075,6.03,SW-R24-C51-F001
+two_stage,10,Ward Feature Group 10,2,1,1,0.6675,2.67,SW-R24-C51-F002
+two_stage,11,Ward Feature Group 11,2,3,1,0.18000000000000002,0.72,SW-R25-C50-F001
+two_stage,12,Ward Feature Group 12,2,1,1,0.4,1.6,SW-R25-C49-F004
+two_stage,13,Ward Feature Group 13,2,1,1,0.37,1.48,SW-R25-C49-F005
+two_stage,14,Ward Feature Group 14,2,1,1,0.5875,2.35,SW-R26-C48-F001
+two_stage,15,Ward Feature Group 15,2,1,1,0.25,1.0,SW-R26-C49-F001
+two_stage,16,Ward Feature Group 16,2,3,1,0.69,2.76,SW-R27-C49-F001
+two_stage,17,Ward Feature Group 17,2,2,1,0.5225,2.09,SW-R26-C50-F001
+two_stage,18,Ward Feature Group 18,2,3,1,0.8300000000000001,3.32,SW-R26-C51-F003
+two_stage,19,Ward Feature Group 19,2,1,1,2.3475,9.39,SW-R26-C50-F003
+two_stage,20,Ward Feature Group 20,2,3,1,1.8024999999999998,7.21,SW-R26-C50-F004
+two_stage,21,Ward Feature Group 21,2,1,1,0.4375,1.75,SW-R26-C50-F006
+two_stage,22,Ward Feature Group 22,2,1,1,1.0075,4.03,SW-R26-C51-F002
+two_stage,23,Ward Feature Group 23,3,3,1,0.6624999999999999,2.65,SW-R27-C45-F001
+two_stage,24,Ward Feature Group 24,3,1,1,0.15,0.6,SW-R27-C45-F002
+two_stage,25,Ward Feature Group 25,3,1,1,1.145,4.58,SW-R27-C46-F001
+two_stage,26,Ward Feature Group 26,3,1,1,0.525,2.1,SW-R27-C46-F002
+two_stage,27,Ward Feature Group 27,3,1,1,0.475,1.9,SW-R27-C46-F003
+two_stage,28,Ward Feature Group 28,3,2,1,0.3,1.2,SW-R27-C46-F006
+two_stage,29,Ward Feature Group 29,3,2,1,0.325,1.3,SW-R27-C46-F007
+two_stage,30,Ward Feature Group 30,3,4,1,0.3225,1.29,SW-R28-C46-F001
+two_stage,31,Ward Feature Group 31,2,1,1,1.6875,6.75,SW-R27-C49-F002
+two_stage,32,Ward Feature Group 32,2,1,1,0.4525,1.81,SW-R27-C49-F003
+two_stage,33,Ward Feature Group 33,2,1,1,0.1275,0.51,SW-R27-C50-F001
+two_stage,34,Ward Feature Group 34,2,1,1,0.3275,1.31,SW-R27-C50-F003
+two_stage,35,Ward Feature Group 35,2,1,1,0.34,1.36,SW-R27-C50-F004
+two_stage,36,Ward Feature Group 36,2,1,1,0.1075,0.43,SW-R27-C50-F005
+two_stage,37,Ward Feature Group 37,2,1,1,0.39,1.56,SW-R27-C51-F001
+two_stage,38,Ward Feature Group 38,2,1,1,0.5,2.0,SW-R27-C51-F002
+two_stage,39,Ward Feature Group 39,2,4,1,0.34,1.36,SW-R28-C50-F001
+two_stage,40,Ward Feature Group 40,3,1,1,0.3825,1.53,SW-R28-C45-F003
+two_stage,41,Ward Feature Group 41,2,1,1,0.265,1.06,SW-R28-C50-F002
+two_stage,42,Ward Feature Group 42,4,2,1,0.2625,1.05,SW-R38-C42-F001
+two_stage,43,Ward Feature Group 43,4,2,1,0.305,1.22,SW-R38-C39-F001
+two_stage,44,Ward Feature Group 44,4,2,1,0.5175000000000001,2.07,SW-R38-C40-F002
+two_stage,45,Ward Feature Group 45,5,1,1,0.305,1.22,SW-R39-C49-F001
+two_stage,46,Ward Feature Group 46,5,1,1,0.48,1.92,SW-R39-C49-F002
+two_stage,47,Ward Feature Group 47,5,2,1,0.57,2.28,SW-R39-C50-F001
+two_stage,48,Ward Feature Group 48,5,2,1,0.755,3.02,SW-R39-C49-F004
+two_stage,49,Ward Feature Group 49,5,3,1,0.365,1.46,SW-R39-C49-F005
+two_stage,50,Ward Feature Group 50,4,1,1,0.2725,1.09,SW-R40-C38-F001
+two_stage,51,Ward Feature Group 51,4,2,1,0.5625,2.25,SW-R40-C40-F001
+two_stage,52,Ward Feature Group 52,4,1,1,0.36,1.44,SW-R40-C40-F002
+two_stage,53,Ward Feature Group 53,4,1,1,0.25,1.0,SW-R40-C40-F003
+two_stage,54,Ward Feature Group 54,4,2,1,0.305,1.22,SW-R40-C40-F004
+two_stage,55,Ward Feature Group 55,4,1,1,0.78,3.12,SW-R40-C41-F002
+two_stage,56,Ward Feature Group 56,4,1,1,0.265,1.06,SW-R40-C43-F001
+two_stage,57,Ward Feature Group 57,4,3,1,0.3675,1.47,SW-R40-C43-F002
+two_stage,58,Ward Feature Group 58,5,2,1,0.4,1.6,SW-R41-C49-F001
+two_stage,59,Ward Feature Group 59,4,1,1,0.29,1.16,SW-R41-C39-F001
+two_stage,60,Ward Feature Group 60,4,1,1,0.565,2.26,SW-R41-C40-F002
+two_stage,61,Ward Feature Group 61,4,2,1,0.2975,1.19,SW-R41-C40-F003
+two_stage,62,Ward Feature Group 62,4,1,1,0.32,1.28,SW-R41-C40-F004
+two_stage,63,Ward Feature Group 63,4,1,1,0.4675,1.87,SW-R41-C40-F005
+two_stage,64,Ward Feature Group 64,4,1,1,0.425,1.7,SW-R41-C43-F002
+two_stage,65,Ward Feature Group 65,6,1,1,0.265,1.06,SW-R41-C44-F001
+two_stage,66,Ward Feature Group 66,6,1,1,0.3175,1.27,SW-R41-C45-F001
+two_stage,67,Ward Feature Group 67,5,2,1,0.46,1.84,SW-R41-C47-F001
+two_stage,68,Ward Feature Group 68,5,1,1,0.255,1.02,SW-R41-C49-F002
+two_stage,69,Ward Feature Group 69,5,1,1,0.4225,1.69,SW-R41-C49-F003
+two_stage,70,Ward Feature Group 70,5,1,1,0.5925,2.37,SW-R41-C50-F001
+two_stage,71,Ward Feature Group 71,5,1,1,0.3075,1.23,SW-R41-C50-F002
+two_stage,72,Ward Feature Group 72,4,1,1,0.5275,2.11,SW-R42-C39-F001
+two_stage,73,Ward Feature Group 73,4,1,1,0.27,1.08,SW-R42-C40-F001
+two_stage,74,Ward Feature Group 74,4,1,1,0.7975,3.19,SW-R42-C40-F002
+two_stage,75,Ward Feature Group 75,4,2,1,0.635,2.54,SW-R42-C41-F001
+two_stage,76,Ward Feature Group 76,4,3,1,1.0075,4.03,SW-R42-C41-F003
+two_stage,77,Ward Feature Group 77,4,3,1,0.585,2.34,SW-R42-C40-F006
+two_stage,78,Ward Feature Group 78,4,1,1,0.315,1.26,SW-R42-C41-F002
+two_stage,79,Ward Feature Group 79,4,2,1,0.4325,1.73,SW-R42-C42-F001
+two_stage,80,Ward Feature Group 80,6,1,1,0.265,1.06,SW-R42-C46-F001
+two_stage,81,Ward Feature Group 81,6,3,1,1.1625,4.65,SW-R42-C46-F002
+two_stage,82,Ward Feature Group 82,6,1,1,0.2575,1.03,SW-R42-C46-F003
+two_stage,83,Ward Feature Group 83,6,1,1,0.275,1.1,SW-R42-C46-F004
+two_stage,84,Ward Feature Group 84,6,2,1,0.585,2.34,SW-R42-C46-F005
+two_stage,85,Ward Feature Group 85,6,1,1,0.2725,1.09,SW-R42-C47-F002
+two_stage,86,Ward Feature Group 86,5,1,1,0.3,1.2,SW-R42-C48-F001
+two_stage,87,Ward Feature Group 87,5,3,1,1.8299999999999998,7.32,SW-R42-C48-F002
+two_stage,88,Ward Feature Group 88,5,2,1,1.095,4.38,SW-R42-C48-F003
+two_stage,89,Ward Feature Group 89,5,1,1,0.695,2.78,SW-R42-C49-F001
+two_stage,90,Ward Feature Group 90,5,1,1,0.0675,0.27,SW-R42-C49-F004
+two_stage,91,Ward Feature Group 91,5,3,1,0.35750000000000004,1.43,SW-R42-C49-F006
+two_stage,92,Ward Feature Group 92,5,1,1,0.37,1.48,SW-R42-C50-F001
+two_stage,93,Ward Feature Group 93,5,2,1,0.325,1.3,SW-R42-C50-F002
+two_stage,94,Ward Feature Group 94,5,3,1,1.0075,4.03,SW-R43-C50-F002
+two_stage,95,Ward Feature Group 95,4,2,1,0.2975,1.19,SW-R43-C40-F002
+two_stage,96,Ward Feature Group 96,4,2,1,0.9325,3.73,SW-R43-C41-F002
+two_stage,97,Ward Feature Group 97,5,2,1,0.3275,1.31,SW-R43-C48-F001
+two_stage,98,Ward Feature Group 98,5,1,1,0.255,1.02,SW-R43-C48-F002
+two_stage,99,Ward Feature Group 99,5,1,1,0.3875,1.55,SW-R43-C49-F002
+two_stage,100,Ward Feature Group 100,5,1,1,0.4375,1.75,SW-R43-C49-F004
+two_stage,101,Ward Feature Group 101,5,1,1,0.25,1.0,SW-R43-C50-F005
+two_stage,102,Ward Feature Group 102,4,1,1,0.4175,1.67,SW-R44-C41-F001
+two_stage,103,Ward Feature Group 103,4,1,1,0.8175,3.27,SW-R44-C41-F002
+two_stage,104,Ward Feature Group 104,4,1,1,0.4225,1.69,SW-R44-C41-F003
+two_stage,105,Ward Feature Group 105,4,1,1,0.4175,1.67,SW-R44-C41-F004
+two_stage,106,Ward Feature Group 106,4,2,1,0.305,1.22,SW-R44-C42-F001
+two_stage,107,Ward Feature Group 107,4,1,1,0.25,1.0,SW-R44-C42-F002
+two_stage,108,Ward Feature Group 108,4,1,1,0.4375,1.75,SW-R44-C42-F003
+two_stage,109,Ward Feature Group 109,4,3,1,0.27,1.08,SW-R45-C42-F001
+two_stage,110,Ward Feature Group 110,6,3,1,0.2875,1.15,SW-R44-C44-F001
+two_stage,111,Ward Feature Group 111,6,2,1,0.5,2.0,SW-R44-C44-F002
+two_stage,112,Ward Feature Group 112,6,1,1,0.05,0.2,SW-R44-C45-F001
+two_stage,113,Ward Feature Group 113,6,1,1,0.3625,1.45,SW-R44-C48-F001
+two_stage,114,Ward Feature Group 114,6,1,1,0.4225,1.69,SW-R44-C48-F002
+two_stage,115,Ward Feature Group 115,6,1,1,0.59,2.36,SW-R44-C48-F003
+two_stage,116,Ward Feature Group 116,6,1,1,0.4075,1.63,SW-R44-C48-F004
+two_stage,117,Ward Feature Group 117,6,1,1,0.7375,2.95,SW-R44-C48-F005
+two_stage,118,Ward Feature Group 118,6,3,1,0.8225,3.29,SW-R44-C48-F006
+two_stage,119,Ward Feature Group 119,4,1,1,0.515,2.06,SW-R45-C42-F002
+two_stage,120,Ward Feature Group 120,4,1,1,0.9225,3.69,SW-R45-C42-F003
+two_stage,121,Ward Feature Group 121,6,2,1,0.2775,1.11,SW-R45-C45-F002
+two_stage,122,Ward Feature Group 122,6,2,1,0.40750000000000003,1.63,SW-R45-C45-F005
+two_stage,123,Ward Feature Group 123,6,3,1,0.20500000000000002,0.82,SW-R46-C45-F001
+two_stage,124,Ward Feature Group 124,6,2,1,0.49,1.96,SW-R45-C46-F001
+two_stage,125,Ward Feature Group 125,6,1,1,0.4775,1.91,SW-R45-C45-F004
+two_stage,126,Ward Feature Group 126,6,1,1,0.81,3.24,SW-R45-C47-F001
+two_stage,127,Ward Feature Group 127,6,1,1,1.1725,4.69,SW-R45-C47-F002
+two_stage,128,Ward Feature Group 128,6,1,1,0.3475,1.39,SW-R46-C44-F002
+two_stage,129,Ward Feature Group 129,6,1,1,0.255,1.02,SW-R46-C44-F003
+two_stage,130,Ward Feature Group 130,6,1,1,0.285,1.14,SW-R46-C46-F001
+two_stage,131,Ward Feature Group 131,6,1,1,0.4725,1.89,SW-R46-C46-F002
+two_stage,132,Ward Feature Group 132,7,2,1,0.315,1.26,SW-R47-C29-F001
+two_stage,133,Ward Feature Group 133,7,1,1,0.5325,2.13,SW-R47-C33-F001
+two_stage,134,Ward Feature Group 134,8,1,1,0.3325,1.33,SW-R47-C48-F001
+two_stage,135,Ward Feature Group 135,7,2,1,0.2625,1.05,SW-R48-C29-F001
+two_stage,136,Ward Feature Group 136,7,1,1,0.585,2.34,SW-R48-C32-F001
+two_stage,137,Ward Feature Group 137,7,2,1,0.36500000000000005,1.46,SW-R49-C32-F001
+two_stage,138,Ward Feature Group 138,7,3,1,0.28500000000000003,1.14,SW-R49-C34-F001
+two_stage,139,Ward Feature Group 139,9,1,1,0.445,1.78,SW-R49-C38-F001
+two_stage,140,Ward Feature Group 140,8,2,1,0.3225,1.29,SW-R50-C48-F001
+two_stage,141,Ward Feature Group 141,8,1,1,0.415,1.66,SW-R49-C49-F001
+two_stage,142,Ward Feature Group 142,8,2,1,0.5075000000000001,2.03,SW-R49-C49-F002
+two_stage,143,Ward Feature Group 143,8,2,1,0.305,1.22,SW-R50-C52-F001
+two_stage,144,Ward Feature Group 144,7,2,1,0.11,0.44,SW-R50-C34-F001
+two_stage,145,Ward Feature Group 145,8,2,1,0.38,1.52,SW-R50-C45-F001
+two_stage,146,Ward Feature Group 146,8,2,1,0.655,2.62,SW-R50-C48-F002
+two_stage,147,Ward Feature Group 147,8,1,1,0.2725,1.09,SW-R50-C47-F002
+two_stage,148,Ward Feature Group 148,8,2,1,0.3325,1.33,SW-R50-C51-F001
+two_stage,149,Ward Feature Group 149,8,1,1,0.285,1.14,SW-R50-C52-F003
+two_stage,150,Ward Feature Group 150,7,2,1,0.2575,1.03,SW-R52-C32-F001
+two_stage,151,Ward Feature Group 151,9,1,1,0.4275,1.71,SW-R51-C35-F001
+two_stage,152,Ward Feature Group 152,8,2,1,0.3275,1.31,SW-R51-C45-F001
+two_stage,153,Ward Feature Group 153,8,1,1,0.37,1.48,SW-R51-C48-F001
+two_stage,154,Ward Feature Group 154,9,1,1,0.275,1.1,SW-R52-C35-F001
+two_stage,155,Ward Feature Group 155,9,2,1,0.275,1.1,SW-R53-C36-F001
+two_stage,156,Ward Feature Group 156,9,2,1,0.5225,2.09,SW-R53-C37-F002
+two_stage,157,Ward Feature Group 157,9,2,1,0.165,0.66,SW-R53-C37-F001
+two_stage,158,Ward Feature Group 158,9,1,1,0.58,2.32,SW-R53-C36-F002
+two_stage,159,Ward Feature Group 159,9,1,1,0.265,1.06,SW-R53-C36-F003
+two_stage,160,Ward Feature Group 160,9,2,1,1.07,4.28,SW-R53-C37-F004
+two_stage,161,Ward Feature Group 161,9,1,1,0.2875,1.15,SW-R53-C36-F005
+two_stage,162,Ward Feature Group 162,9,1,1,0.37,1.48,SW-R53-C36-F006
+two_stage,163,Ward Feature Group 163,9,2,1,0.6799999999999999,2.72,SW-R53-C37-F005
+two_stage,164,Ward Feature Group 164,9,2,1,0.3075,1.23,SW-R53-C36-F008
+two_stage,165,Ward Feature Group 165,9,2,1,0.7975,3.19,SW-R54-C36-F001
+two_stage,166,Ward Feature Group 166,9,1,1,0.8025,3.21,SW-R53-C37-F003
+two_stage,167,Ward Feature Group 167,9,2,1,0.3725,1.49,SW-R54-C34-F001
+two_stage,168,Ward Feature Group 168,9,1,1,0.3575,1.43,SW-R54-C36-F003
+two_stage,169,Ward Feature Group 169,9,1,1,0.285,1.14,SW-R54-C36-F004
+two_stage,170,Ward Feature Group 170,9,1,1,0.455,1.82,SW-R54-C37-F001
+two_stage,171,Ward Feature Group 171,9,1,1,0.27,1.08,SW-R58-C38-F001
+two_stage,172,Ward Feature Group 172,9,2,1,0.3425,1.37,SW-R58-C40-F001
+two_stage,173,Ward Feature Group 173,10,2,1,0.4175,1.67,SW-R60-C19-F001
+two_stage,174,Ward Feature Group 174,10,3,1,0.425,1.7,SW-R61-C22-F001
+two_stage,175,Ward Feature Group 175,10,2,1,0.2675,1.07,SW-R61-C21-F003
+two_stage,176,Ward Feature Group 176,10,2,1,0.25,1.0,SW-R62-C23-F001
+two_stage,177,Ward Feature Group 177,10,2,1,0.255,1.02,SW-R65-C22-F001
+two_stage,178,Ward Feature Group 178,11,1,1,0.49,1.96,SW-R65-C12-F001
+two_stage,179,Ward Feature Group 179,10,2,1,0.265,1.06,SW-R65-C18-F001
+two_stage,180,Ward Feature Group 180,10,1,1,0.4775,1.91,SW-R65-C23-F001
+two_stage,181,Ward Feature Group 181,10,2,1,0.46499999999999997,1.86,SW-R68-C20-F001
+two_stage,182,Ward Feature Group 182,12,1,1,0.5025,2.01,SW-R73-C11-F001
+two_stage,183,Ward Feature Group 183,12,2,1,0.275,1.1,SW-R74-C11-F003
+two_stage,184,Ward Feature Group 184,12,2,1,1.5574999999999999,6.23,SW-R74-C11-F004
+two_stage,185,Ward Feature Group 185,12,1,1,1.3525,5.41,SW-R74-C10-F003
+two_stage,186,Ward Feature Group 186,12,1,1,0.165,0.66,SW-R74-C10-F004
+two_stage,187,Ward Feature Group 187,12,4,1,1.4,5.6,SW-R75-C10-F001
+two_stage,188,Ward Feature Group 188,12,1,1,0.0225,0.09,SW-R74-C10-F008
+two_stage,189,Ward Feature Group 189,12,1,1,0.6125,2.45,SW-R74-C11-F001
+two_stage,190,Ward Feature Group 190,12,1,1,0.7025,2.81,SW-R74-C11-F002
+two_stage,191,Ward Feature Group 191,12,3,1,0.6975,2.79,SW-R75-C11-F001
+hdbscan,1,HDBSCAN REZ 1,,40,20,15.6675,62.67,SW-R26-C50-F006
+hdbscan,2,HDBSCAN REZ 2,,40,23,11.190000000000001,44.76,SW-R53-C37-F001
+hdbscan,3,HDBSCAN REZ 3,,24,14,7.3475,29.39,SW-R42-C40-F002
+hdbscan,4,HDBSCAN REZ 4,,17,8,7.2875,29.15,SW-R74-C11-F003
+hdbscan,5,HDBSCAN REZ 5,,17,8,4.875,19.5,SW-R27-C46-F003
+hdbscan,6,HDBSCAN REZ 6,,10,6,4.665,18.66,SW-R42-C48-F002
+hdbscan,7,HDBSCAN REZ 7,,15,9,3.775,15.1,SW-R43-C50-F003
+hdbscan,8,HDBSCAN REZ 8,,5,5,3.4775,13.91,SW-R24-C51-F002
+hdbscan,9,HDBSCAN REZ 9,,11,8,3.4000000000000004,13.6,SW-R42-C47-F002
+hdbscan,10,HDBSCAN REZ 10,,8,6,3.3425,13.37,SW-R44-C48-F003
+hdbscan,11,HDBSCAN REZ 11,,6,5,3.0075,12.03,SW-R44-C41-F002
+hdbscan,12,HDBSCAN REZ 12,,15,8,2.8475,11.39,SW-R65-C18-F001
+hdbscan,13,HDBSCAN REZ 13,,10,7,2.5475000000000003,10.19,SW-R50-C49-F001
+hdbscan,14,HDBSCAN REZ 14,,7,5,2.525,10.1,SW-R40-C40-F001
+hdbscan,15,HDBSCAN REZ 15,,9,5,2.4749999999999996,9.9,SW-R39-C49-F004
+hdbscan,16,HDBSCAN REZ 16,,10,5,1.8024999999999998,7.21,SW-R44-C44-F002
+hdbscan,0,Standalone / Outlier Patches (Unclustered),,55,35,14.227500000000001,56.91,SW-R46-C46-F002

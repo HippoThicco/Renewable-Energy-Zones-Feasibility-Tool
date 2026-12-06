@@ -1,0 +1,966 @@
+{
+  "schema_version": 1,
+  "algorithm": "native_spatial_blocks_v3_250m_2026-11-25",
+  "layers": {
+    "water": {
+      "algorithm": "native_spatial_blocks_v3_250m_2026-11-25",
+      "grid_sha256": "0ee56ce760ec4efcb6e379592ded170b7a1ca6d18c6be1ccc7adb181ee39b0b2",
+      "source_inputs": [
+        {
+          "source_url": "https://open.canada.ca/data/en/dataset/423655e0-2bb8-4dc2-a1ec-6d7b25915d18",
+          "license": "Open Government Licence - Ontario",
+          "retrieved_utc": "2026-11-25T17:51:23+00:00",
+          "scope": "Complete native publisher Ontario archive; no regional clipping",
+          "limitations": [
+            "Complete source hydrography is not a surveyed shoreline or proof of every water feature.",
+            "Preserve WATERBODY_TYPE, PERMANENCY and accuracy attributes; no arbitrary shoreline setback is inferred."
+          ],
+          "id": "water",
+          "path": "data/screening/raw/2026-11-25/additional/water/native/Non_Sensitive.gdb",
+          "layer": "OHN_WATERBODY",
+          "feature_count": 1407380,
+          "public": true,
+          "native_files_manifest": "data/screening/raw/2026-11-25/additional/water/native_files.json",
+          "native_files_manifest_sha256": "824ee0bbdbc8c68d1b0a5cc4586b0a020c59bb37aaf797568bdc21090b78fb4d",
+          "archive": "data/screening/raw/2026-11-25/additional/water/OHNWBDY.zip",
+          "archive_sha256": "1ac04c4eae5d37e937dd44e5eb96ab44bfbc942603253db91307904615e584e6"
+        }
+      ],
+      "buffer_m": 0,
+      "interior": false,
+      "status": "ok",
+      "path": "data/screening/prepared/ontario_siting/regional_v3_vectors/water.tif",
+      "sha256": "3d572ba8761d759fbff7262cf90ed62cddf4fc9f5666b61fda031e8d9d5ac4f4",
+      "bands": {
+        "touched": 1
+      },
+      "prepared_utc": "2026-11-25T18:05:13+00:00",
+      "runtime_seconds": 155.251,
+      "tile_size": 256,
+      "projection_crs": "EPSG:10820",
+      "coverage": {
+        "all_ontario_grid_tiles_processed": true,
+        "available_native_sources_complete": true,
+        "real_world_feature_completeness": false,
+        "legal_clearance": false
+      },
+      "source_processing": {
+        "water": {
+          "spatial_queries": 304,
+          "feature_observations_including_tile_repeats": 1758157,
+          "largest_query_features": 31028,
+          "empty_geometry_observations": 0,
+          "source_invalid_geometry_observations_repaired_in_copy": 0,
+          "projected_invalid_geometry_observations_repaired_in_copy": 0
+        }
+      },
+      "outside_ontario_tiles_skipped": 372,
+      "touched_cells": 4525056,
+      "ontario_tiles_processed": 304,
+      "limitations": [
+        "250 m cells are regional screening units; a touched cell is not a feature footprint or parcel boundary.",
+        "Available publisher inventories may omit real-world features. Source-complete acquisition is not survey completeness."
+      ]
+    },
+    "wetlands": {
+      "algorithm": "native_spatial_blocks_v3_250m_2026-11-25",
+      "grid_sha256": "0ee56ce760ec4efcb6e379592ded170b7a1ca6d18c6be1ccc7adb181ee39b0b2",
+      "source_inputs": [
+        {
+          "source_url": "https://data.ontario.ca/en/dataset/wetlands",
+          "license": "Open Government Licence - Ontario",
+          "retrieved_utc": "2026-11-25T17:54:25+00:00",
+          "scope": "Complete native publisher Ontario archive; no regional clipping",
+          "limitations": [
+            "Publisher explicitly states not all wetlands are identified and mapped; no feature is not field-verified absence.",
+            "Evaluated/unevaluated, significance, coastal, type and protection attributes are retained; not every wetland is a legal no-go."
+          ],
+          "id": "wetlands",
+          "path": "data/screening/raw/2026-11-25/additional/wetlands/native/Non_Sensitive.gdb",
+          "layer": "WETLAND",
+          "feature_count": 3633332,
+          "public": true,
+          "native_files_manifest": "data/screening/raw/2026-11-25/additional/wetlands/native_files.json",
+          "native_files_manifest_sha256": "2288cc318282f0548f32877f54fcf039c0fc971eb114751cbba32cc8fde1a887",
+          "archive": "data/screening/raw/2026-11-25/additional/wetlands/WETLAND.zip",
+          "archive_sha256": "8af8c481816ad27ea2a86b96120bb1a596a8532cc25ae62ab147bb44bb844e33"
+        }
+      ],
+      "buffer_m": 0,
+      "interior": false,
+      "status": "ok",
+      "path": "data/screening/prepared/ontario_siting/regional_v3_vectors/wetlands.tif",
+      "sha256": "528fbe39ede8d55a3606fdfe5cb5cbbf3cbfc1aca724a8d4b797f76489c440d7",
+      "bands": {
+        "touched": 1
+      },
+      "prepared_utc": "2026-11-25T18:17:35+00:00",
+      "runtime_seconds": 742.774,
+      "tile_size": 256,
+      "projection_crs": "EPSG:10820",
+      "coverage": {
+        "all_ontario_grid_tiles_processed": true,
+        "available_native_sources_complete": true,
+        "real_world_feature_completeness": false,
+        "legal_clearance": false
+      },
+      "source_processing": {
+        "wetlands": {
+          "spatial_queries": 304,
+          "feature_observations_including_tile_repeats": 4558327,
+          "largest_query_features": 48146,
+          "empty_geometry_observations": 0,
+          "source_invalid_geometry_observations_repaired_in_copy": 37,
+          "projected_invalid_geometry_observations_repaired_in_copy": 0
+        }
+      },
+      "outside_ontario_tiles_skipped": 372,
+      "touched_cells": 10616046,
+      "ontario_tiles_processed": 304,
+      "limitations": [
+        "250 m cells are regional screening units; a touched cell is not a feature footprint or parcel boundary.",
+        "Available publisher inventories may omit real-world features. Source-complete acquisition is not survey completeness."
+      ]
+    },
+    "protected": {
+      "algorithm": "native_spatial_blocks_v3_250m_2026-11-25",
+      "grid_sha256": "0ee56ce760ec4efcb6e379592ded170b7a1ca6d18c6be1ccc7adb181ee39b0b2",
+      "source_inputs": [
+        {
+          "source_url": "https://open.canada.ca/data/en/dataset/6c343726-1e92-451a-876a-76e17d398a1c",
+          "license": "Open Government Licence - Canada",
+          "retrieved_utc": "2026-11-25T17:51:44+00:00",
+          "scope": "All Ontario LOC=9 source records; original full native-CRS responses retained",
+          "limitations": [
+            "CPCAD December2025 reporting snapshot; current designation and exceptions still require applicable-rule review.",
+            "PA/OECM, interim, delisted and management distinctions are retained. Membership alone is not a universal construction prohibition.",
+            "Ontario attribute selection LOC=9 retains all matching native geometry and attributes; no spatial simplification or clipping."
+          ],
+          "id": "protected",
+          "path": "data/screening/raw/2026-11-25/additional/protected/protected_ontario.gpkg",
+          "layer": "protected",
+          "feature_count": 2872,
+          "public": true,
+          "sha256": "779f0477821f70e1cd19326ec430afdbc601ff659d3562517069f28ade28f842"
+        },
+        {
+          "source_url": "https://open.canada.ca/data/en/dataset/f04ea1cf-0821-4d65-8613-8dabfd1e94de",
+          "license": "Open Government Licence - Ontario",
+          "retrieved_utc": "2026-11-25T17:51:45+00:00",
+          "scope": "Complete native publisher Ontario archive; no regional clipping",
+          "limitations": [
+            "Retain all regulated park classes and attributes. Applicable prohibitions and exceptions require separate component-specific interpretation."
+          ],
+          "id": "provincial_parks",
+          "path": "data/screening/raw/2026-11-25/additional/provincial_parks/native/Non_Sensitive.gdb",
+          "layer": "PROV_PARK_REGULATED",
+          "feature_count": 347,
+          "public": true,
+          "native_files_manifest": "data/screening/raw/2026-11-25/additional/provincial_parks/native_files.json",
+          "native_files_manifest_sha256": "fbe2d5e2bd5a18cb263e3e8cf77ea4fb18103a146ff181b7d56023897deccaf9",
+          "archive": "data/screening/raw/2026-11-25/additional/provincial_parks/PROVPREG.zip",
+          "archive_sha256": "12cdef5c2d2d4b018be07248d1987ee8c67f4bc27b463fb49d170dda27b2d62e"
+        },
+        {
+          "source_url": "https://open.canada.ca/data/en/dataset/5fb7cb08-f91e-4cb5-bd71-4cfd84db91e1",
+          "license": "Open Government Licence - Ontario",
+          "retrieved_utc": "2026-11-25T17:53:54+00:00",
+          "scope": "Complete native publisher Ontario archive; no regional clipping",
+          "limitations": [
+            "Regulated conservation reserve geometry; proposed components, applicable legislation and exceptions require separate interpretation."
+          ],
+          "id": "conservation_reserves",
+          "path": "data/screening/raw/2026-11-25/additional/conservation_reserves/native/Non_Sensitive.gdb",
+          "layer": "CONSERVATION_RESERVE",
+          "feature_count": 306,
+          "public": true,
+          "native_files_manifest": "data/screening/raw/2026-11-25/additional/conservation_reserves/native_files.json",
+          "native_files_manifest_sha256": "4be33f3884633656bf3ecf93e7bd59c16e257c963f75a716602e04acf9c8a078",
+          "archive": "data/screening/raw/2026-11-25/additional/conservation_reserves/CONRVREG.zip",
+          "archive_sha256": "191e084aeffa12db1705a3cbc70a7a716aca25a1619263a1da2be6d2892104eb"
+        }
+      ],
+      "buffer_m": 0,
+      "interior": false,
+      "status": "ok",
+      "path": "data/screening/prepared/ontario_siting/regional_v3_vectors/protected.tif",
+      "sha256": "7aeeb5e21aae9ece2a59327649eec13e2bc02d14438b03c57aa13dbd0c9c2fb9",
+      "bands": {
+        "touched": 1
+      },
+      "prepared_utc": "2026-11-25T18:18:14+00:00",
+      "runtime_seconds": 38.28,
+      "tile_size": 256,
+      "projection_crs": "EPSG:10820",
+      "coverage": {
+        "all_ontario_grid_tiles_processed": true,
+        "available_native_sources_complete": true,
+        "real_world_feature_completeness": false,
+        "legal_clearance": false
+      },
+      "source_processing": {
+        "protected": {
+          "outside_source_extent_tiles": 3,
+          "spatial_queries": 301,
+          "feature_observations_including_tile_repeats": 3507,
+          "largest_query_features": 253,
+          "empty_geometry_observations": 0,
+          "source_invalid_geometry_observations_repaired_in_copy": 0,
+          "projected_invalid_geometry_observations_repaired_in_copy": 0
+        },
+        "provincial_parks": {
+          "outside_source_extent_tiles": 3,
+          "spatial_queries": 301,
+          "feature_observations_including_tile_repeats": 705,
+          "largest_query_features": 14,
+          "empty_geometry_observations": 0,
+          "source_invalid_geometry_observations_repaired_in_copy": 0,
+          "projected_invalid_geometry_observations_repaired_in_copy": 0
+        },
+        "conservation_reserves": {
+          "outside_source_extent_tiles": 109,
+          "spatial_queries": 195,
+          "feature_observations_including_tile_repeats": 521,
+          "largest_query_features": 23,
+          "empty_geometry_observations": 0,
+          "source_invalid_geometry_observations_repaired_in_copy": 0,
+          "projected_invalid_geometry_observations_repaired_in_copy": 0
+        }
+      },
+      "outside_ontario_tiles_skipped": 372,
+      "touched_cells": 1980184,
+      "ontario_tiles_processed": 304,
+      "limitations": [
+        "250 m cells are regional screening units; a touched cell is not a feature footprint or parcel boundary.",
+        "Available publisher inventories may omit real-world features. Source-complete acquisition is not survey completeness.",
+        "Union records mapped conservation context. CPCAD categories, interim statuses and exceptions require legal review; union is not a universal prohibition."
+      ]
+    },
+    "roads": {
+      "algorithm": "native_spatial_blocks_v3_250m_2026-11-25",
+      "grid_sha256": "0ee56ce760ec4efcb6e379592ded170b7a1ca6d18c6be1ccc7adb181ee39b0b2",
+      "source_inputs": [
+        {
+          "source_url": "https://open.canada.ca/data/en/dataset/c8719fa7-f09c-46fa-a928-f13dd3b613e5",
+          "license": "Open Government Licence - Ontario",
+          "retrieved_utc": "2026-11-25T17:54:23+00:00",
+          "scope": "Complete native publisher Ontario archive; no regional clipping",
+          "limitations": [
+            "Road centerlines are not paved road boundaries or legal rights-of-way; core geometry has no width field.",
+            "Native related tables are retained, including classification, lane count and road surface. Lane counts must not be converted to assumed legal widths.",
+            "A centerline-intersection screening exclusion requires an explicit conservative study rule, not an access-distance score or asserted statutory setback.",
+            "Archive and live-service counts differ; retained complete versions may have different extraction times. Do not describe archive as an exact live-service snapshot."
+          ],
+          "id": "roads",
+          "path": "data/screening/raw/2026-11-25/additional/roads/native/Non_Sensitive.gdb",
+          "layer": "ORN_ROAD_NET_ELEMENT",
+          "feature_count": 585332,
+          "public": true,
+          "native_files_manifest": "data/screening/raw/2026-11-25/additional/roads/native_files.json",
+          "native_files_manifest_sha256": "7a5308e91f81506396cda342cf1cf213156f598b523f7483c91cd4a721d3b645",
+          "archive": "data/screening/raw/2026-11-25/additional/roads/ORNELEM.zip",
+          "archive_sha256": "5e3743c3ac9065bfc47561c2a6cc0f546ccd75d4c44959f2979fd8b98825e564",
+          "filter": "ROAD_ELEMENT_TYPE = 'ROAD ELEMENT'",
+          "attribute_value_counts": {
+            "ROAD ELEMENT": 582227,
+            "VIRTUAL ROAD": 3078,
+            "FERRY CONNECTION": 27
+          },
+          "selected_features": 582227
+        }
+      ],
+      "buffer_m": 0,
+      "interior": false,
+      "status": "ok",
+      "path": "data/screening/prepared/ontario_siting/regional_v3_vectors/roads_physical_v2.tif",
+      "sha256": "23c44d79686304c9ce40ab520d07cff1068e235495aef942285ffeed8dbbd821",
+      "bands": {
+        "touched": 1
+      },
+      "prepared_utc": "2026-11-25T18:19:45+00:00",
+      "runtime_seconds": 7.775,
+      "tile_size": 256,
+      "projection_crs": "EPSG:10820",
+      "coverage": {
+        "all_ontario_grid_tiles_processed": true,
+        "available_native_sources_complete": true,
+        "real_world_feature_completeness": false,
+        "legal_clearance": false
+      },
+      "source_processing": {
+        "roads": {
+          "outside_source_extent_tiles": 3,
+          "nonempty_query_pages": 238,
+          "feature_observations_including_tile_repeats": 829703,
+          "largest_query_page_features": 50000,
+          "empty_geometry_observations": 0,
+          "source_invalid_geometry_observations_repaired_in_copy": 0,
+          "projected_invalid_geometry_observations_repaired_in_copy": 0
+        }
+      },
+      "outside_ontario_tiles_skipped": 372,
+      "touched_cells": 1003763,
+      "ontario_tiles_processed": 304,
+      "limitations": [
+        "250 m cells are regional screening units; a touched cell is not a feature footprint or parcel boundary.",
+        "Available publisher inventories may omit real-world features. Source-complete acquisition is not survey completeness.",
+        "Only ROAD ELEMENT records retained; ferry connections and virtual roads excluded. No road width or legal right-of-way inferred."
+      ]
+    },
+    "airports_wind_review6000": {
+      "algorithm": "native_spatial_blocks_v3_250m_2026-11-25",
+      "grid_sha256": "0ee56ce760ec4efcb6e379592ded170b7a1ca6d18c6be1ccc7adb181ee39b0b2",
+      "source_inputs": [
+        {
+          "source_url": "https://data.ontario.ca/en/dataset/official-airports",
+          "license": "Open Government Licence – Ontario",
+          "retrieved_utc": "2026-11-25T16:00:03+00:00",
+          "scope": "Ontario source layer / Ontario attribute selection",
+          "limitations": [
+            "Airport geometry is not an obstacle limitation surface, radar consultation zone or verified operational footprint.",
+            "Raw geometry defects are retained; the preparation step must account for repairs or unusable records."
+          ],
+          "id": "airports",
+          "path": "data/screening/raw/2026-11-25/vectors/airports/airports.geojson",
+          "layer": null,
+          "feature_count": 403,
+          "public": true,
+          "sha256": "e5b21e60930033ee70bdd3491b6a760bb7b11ed09f1352c650f3676235b32682",
+          "prepared_index": "data/screening/prepared/ontario_siting/regional_v3_vectors/indexes/airports.gpkg",
+          "prepared_index_sha256": "34663eea50d930dbab08c536286b13efba04905a34fe689be15dc3f6ad9b9bfb"
+        }
+      ],
+      "buffer_m": 6000,
+      "interior": false,
+      "status": "ok",
+      "path": "data/screening/prepared/ontario_siting/regional_v3_vectors/airports_wind_review6000.tif",
+      "sha256": "7ed957881a7c5d5019900c1575dbc6fa2d4fa2eea043f6cc0abf1cf116291ae4",
+      "bands": {
+        "touched": 1
+      },
+      "prepared_utc": "2026-11-25T18:18:19+00:00",
+      "runtime_seconds": 1.379,
+      "tile_size": 256,
+      "projection_crs": "EPSG:10820",
+      "coverage": {
+        "all_ontario_grid_tiles_processed": true,
+        "available_native_sources_complete": true,
+        "real_world_feature_completeness": false,
+        "legal_clearance": false
+      },
+      "source_processing": {
+        "airports": {
+          "outside_source_extent_tiles": 3,
+          "spatial_queries": 301,
+          "feature_observations_including_tile_repeats": 751,
+          "largest_query_features": 33,
+          "empty_geometry_observations": 0,
+          "source_invalid_geometry_observations_repaired_in_copy": 2,
+          "projected_invalid_geometry_observations_repaired_in_copy": 0
+        }
+      },
+      "outside_ontario_tiles_skipped": 372,
+      "touched_cells": 679434,
+      "ontario_tiles_processed": 304,
+      "limitations": [
+        "250 m cells are regional screening units; a touched cell is not a feature footprint or parcel boundary.",
+        "Available publisher inventories may omit real-world features. Source-complete acquisition is not survey completeness.",
+        "6000 m projected-distance buffer is an explicit study review proxy, not a statutory setback or clearance.",
+        "Round buffer approximation is circumscribed to avoid missing the requested radius; maximum radial excess is radius*(sec(pi/64)-1)."
+      ]
+    },
+    "agriculture_historic": {
+      "algorithm": "native_spatial_blocks_v3_250m_2026-11-25",
+      "grid_sha256": "0ee56ce760ec4efcb6e379592ded170b7a1ca6d18c6be1ccc7adb181ee39b0b2",
+      "source_inputs": [
+        {
+          "id": "agriculture_historic",
+          "path": "data/screening/raw/2026-11-25/vectors/agricultural_land_base/AgriculturalLandBaseGGH.zip",
+          "sha256": "66e4e4811ef920103ebe37b01a1c39e01cc40d7340e31aebf30e448571641c66",
+          "layer": "Agricultural_Land_Base_GGH",
+          "feature_count": 2776,
+          "source_url": "https://www.arcgis.com/home/item.html?id=dcd2ec8a0da34f3fae280103a46b6a63",
+          "license": "Open Government Licence – Ontario",
+          "public": true,
+          "retrieved_utc": "2026-11-25T15:55:36+00:00",
+          "scope": "Complete 2018 Greater Golden Horseshoe native archive, not the former pilot subset",
+          "limitations": [
+            "Historical 2018 regional agricultural base, not current municipal designations or Ontario-wide absence evidence.",
+            "2018 Greater Golden Horseshoe planning snapshot, not current municipal official-plan confirmation.",
+            "Candidate agricultural classes are not automatically confirmed prime agricultural designations.",
+            "Outside the source's coverage, absent polygons do not mean agriculture is unrestricted.",
+            "A gap between mapped polygons does not independently establish land-use permission."
+          ]
+        }
+      ],
+      "buffer_m": 0,
+      "interior": false,
+      "status": "ok",
+      "path": "data/screening/prepared/ontario_siting/regional_v3_vectors/agriculture_historic.tif",
+      "sha256": "2f8951754388c2b852b684be3560a69705f451ac15b4ce12d995cb21254b03dd",
+      "bands": {
+        "touched": 1
+      },
+      "prepared_utc": "2026-11-25T18:19:12+00:00",
+      "runtime_seconds": 52.648,
+      "tile_size": 256,
+      "projection_crs": "EPSG:10820",
+      "coverage": {
+        "all_ontario_grid_tiles_processed": true,
+        "available_native_sources_complete": true,
+        "real_world_feature_completeness": false,
+        "legal_clearance": false
+      },
+      "source_processing": {
+        "agriculture_historic": {
+          "outside_source_extent_tiles": 283,
+          "spatial_queries": 21,
+          "feature_observations_including_tile_repeats": 3762,
+          "largest_query_features": 591,
+          "empty_geometry_observations": 0,
+          "source_invalid_geometry_observations_repaired_in_copy": 69,
+          "projected_invalid_geometry_observations_repaired_in_copy": 0
+        }
+      },
+      "outside_ontario_tiles_skipped": 372,
+      "touched_cells": 316235,
+      "ontario_tiles_processed": 304,
+      "limitations": [
+        "250 m cells are regional screening units; a touched cell is not a feature footprint or parcel boundary.",
+        "Available publisher inventories may omit real-world features. Source-complete acquisition is not survey completeness.",
+        "Full 2018 Greater Golden Horseshoe product is regional historical context; current municipal agricultural designations remain unverified."
+      ]
+    },
+    "crown_restrictive_review": {
+      "algorithm": "native_spatial_blocks_v3_250m_2026-11-25",
+      "grid_sha256": "0ee56ce760ec4efcb6e379592ded170b7a1ca6d18c6be1ccc7adb181ee39b0b2",
+      "source_inputs": [
+        {
+          "source_url": "https://www.ontario.ca/page/crown-land-use-policy-atlas",
+          "license": "Open Government Licence - Ontario",
+          "retrieved_utc": "2026-11-25T18:07:40+00:00",
+          "scope": "Complete publisher Ontario source layer",
+          "limitations": [
+            "Atlas policy polygons are illustrative planning boundaries, not cadastral proof of Crown ownership. Private, federal and Indigenous lands may occur within policy areas.",
+            "Yes means the activity may be considered subject to guidelines, applicable legislation, licences, tenure, consultation and site-specific approvals; it is never project approval.",
+            "No is a recorded commercial-power policy direction for the applicable Crown policy area, not an independently verified present-day legal opinion on every property within a polygon.",
+            "No row, missing report, conflicting rows, and absent geometry remain unknown; omission never means permitted.",
+            "Park reports commonly defer to separate approved management plans. Modifying policies and spatial overlays may add or change primary policy direction.",
+            "The table has a general commercial-power activity rather than separate wind and solar permissions. Hydro-only guidelines or technology-specific restrictions require review.",
+            "Public policy records warn that later legislation and management plans may supersede table content. Retrieval date does not replace policy update dates.",
+            "Complete source retrieval does not establish full Ontario legal/policy coverage, Far North plan coverage, ownership or survey completeness."
+          ],
+          "id": "clupa_primary_restrictive",
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/clupa_primary.geojson",
+          "layer": null,
+          "feature_count": 1261,
+          "public": true,
+          "sha256": "7fba4baca587197fb396a2198e05059cab7d6b80163fbc8e7ea9c18e603bd434",
+          "prepared_index": "data/screening/prepared/ontario_siting/regional_v3_vectors/indexes/clupa_primary.gpkg",
+          "prepared_index_sha256": "fa7951fd4b81d445dc4ccd5a638013c4979bf259247b11c042e2c40ff5776f23",
+          "filter": "POLICY_IDENT IN ('C10','C100','C101','C102','C103','C106','C107','C109','C11','C114','C114a','C115','C116','C117','C118','C120','C121','C124','C127','C130','C134','C136','C137','C138','C14','C142','C145','C149','C150','C1505','C1507','C1508','C1509','C1510','C1517','C1518','C1519','C152','C1520','C1521','C1526','C1527','C1531','C1533','C1534','C1535','C1538','C1548','C1553','C1558','C1562','C1565','C1566','C157','C1570','C1578','C1579','C1581','C1582','C1584','C1584a','C1586','C1587','C159','C1594','C1594a','C1595','C1596','C1597','C1598','C1599','C160','C1600','C1602','C1603','C1604','C1606','C1607','C1608','C1611','C1612','C1613','C1615','C1617','C1623','C1626','C1628','C1634','C164','C166','C167','C17','C1702','C1703','C1704','C1705','C1707','C171','C1711','C1712','C1714','C1763','C177','C178','C18','C182','C188','C1914','C194','C195','C2','C201','C2018','C202','C206','C21','C210','C212','C213','C215','C218','C2201','C2204','C2207','C2208','C2209','C2216','C2217','C2219','C2222','C2223','C2225','C2225a','C2228','C223','C2231','C2232','C2234','C2238','C2242','C2243','C2245','C2245a','C2247','C2247a','C2249','C2260','C2262','C2264','C2265','C2266','C2267','C2268','C2269','C227','C2279','C2285','C229','C2292','C2299','C23','C230','C2300','C2303','C2305','C2307','C2308','C2310','C2311','C2312','C2313','C2316','C2317','C2321','C2327','C2329','C2331','C2332','C2334','C2338','C2340','C2341','C2344','C2346','C2348','C2350','C2354','C2357','C2361e','C2362','C2365','C2366','C2368','C2372','C2373','C2375','C2382','C2383','C24','C2405','C2409','C241','C2410','C243','C2430','C244','C245','C246','C247','C248','C256','C257','C258','C2590','C2593','C2594','C2595','C2596','C260','C262','C263','C2638','C266','C2676','C27','C281','C284','C286','C289','C29','C291','C294','C298','C3','C30','C302','C307','C310','C32','C322','C323','C326','C327','C33','C35','C352','C36','C367','C368','C37','C371','C38','C40','C42','C43','C4380','C4381','C4382','C4383','C4384','C4385','C44','C4400','C46','C48','C50','C54','C55','C59','C61','C62','C69','C70','C71','C72','C73','C73a','C75','C76','C77','C78','C80','C81','C82','C84','C85','C87','C88','C89','C90','C91','C92','C93','C94','C96','C97','C98','C99','CR15','CR31b','CR32','CR3a','CR40b','CR4a','CR50','CR53','CR55','D3102b','D3106','D3107','D3108','E2260w','E2283a','E3207c','E51a','F140','F1506','F1509','F1519','F1524','F1527','F1557','F1569','F1597','F1614','F1715','F1715d','F175','F181','F192','F215','F219','F2220','F2234','F2238','F2239','F227','F228','F2311','F2354','F2366','F2370','F238','F244','F26','F331','F91','G1813h','G1815h','G2640h','G2704','G438','P1715d','P173d','P1930','P2250a','P2653s','P443','P4432a1','P4432d','P444','P4494a','P4719','PW4101','PW4102','PW4103','W1002','W1004','W1005','W1007','W1008','W1010','W16','W2001','W2004','W2016','W2019','W28','W3001','W3002','W3003','W4001','W4002','W4003','W4004','W4005','W4006','W4007','W4008')",
+          "selected_features": 389,
+          "selected_policy_id_count": 389,
+          "unmatched_policy_ids": [
+            "C136a",
+            "C138a",
+            "C14a",
+            "C1558a",
+            "C1596a",
+            "C1597a",
+            "C159a",
+            "C1603a",
+            "C1626a",
+            "C1704a",
+            "C1705a",
+            "C2267a",
+            "C2340a",
+            "C73d",
+            "F1517",
+            "F1578",
+            "F1600",
+            "F1621",
+            "F2332",
+            "F2350",
+            "F2363",
+            "F273"
+          ],
+          "mapped_identifiers_without_primary_policy_record": [
+            "C2269",
+            "C4380",
+            "C4381",
+            "C4382",
+            "C4383",
+            "C4384",
+            "C4385",
+            "D3102b",
+            "F1715d",
+            "P1715d",
+            "P173d",
+            "P1930",
+            "P2250a",
+            "P2653s",
+            "P443",
+            "P4432a1",
+            "P4432d",
+            "P444",
+            "P4494a",
+            "P4719",
+            "W1002",
+            "W1004",
+            "W1005",
+            "W1007",
+            "W1008",
+            "W1010",
+            "W16",
+            "W2001",
+            "W2004",
+            "W2016",
+            "W2019",
+            "W28",
+            "W3001",
+            "W3002",
+            "W3003",
+            "W4001",
+            "W4002",
+            "W4003",
+            "W4004",
+            "W4005",
+            "W4006",
+            "W4007",
+            "W4008"
+          ],
+          "selected_disposition_counts": {
+            "reported_no": 342,
+            "missing_primary_policy_record": 43,
+            "reported_maybe": 3,
+            "conflicting_or_duplicate_rows": 1
+          },
+          "policy_index_path": "data/screening/raw/2026-11-25/additional_crown/derived/policy_screening.json",
+          "policy_index_sha256": "bbd7a54277ad98722fc0af87659b2e4a21adcfc85c8e4d95a597cd4d3b4014fd",
+          "interpretation": "Published commercial power No/Maybe, duplicate-row ambiguity, or mapped policy identifiers missing their primary policy record require review; this polygon is not verified Crown ownership or a blanket legal prohibition"
+        },
+        {
+          "source_url": "https://www.ontario.ca/page/crown-land-use-policy-atlas",
+          "license": "Open Government Licence - Ontario",
+          "retrieved_utc": "2026-11-25T18:13:49+00:00",
+          "scope": "Complete publisher Ontario source layer",
+          "limitations": [
+            "Atlas policy polygons are illustrative planning boundaries, not cadastral proof of Crown ownership. Private, federal and Indigenous lands may occur within policy areas.",
+            "Yes means the activity may be considered subject to guidelines, applicable legislation, licences, tenure, consultation and site-specific approvals; it is never project approval.",
+            "No is a recorded commercial-power policy direction for the applicable Crown policy area, not an independently verified present-day legal opinion on every property within a polygon.",
+            "No row, missing report, conflicting rows, and absent geometry remain unknown; omission never means permitted.",
+            "Park reports commonly defer to separate approved management plans. Modifying policies and spatial overlays may add or change primary policy direction.",
+            "The table has a general commercial-power activity rather than separate wind and solar permissions. Hydro-only guidelines or technology-specific restrictions require review.",
+            "Public policy records warn that later legislation and management plans may supersede table content. Retrieval date does not replace policy update dates.",
+            "Complete source retrieval does not establish full Ontario legal/policy coverage, Far North plan coverage, ownership or survey completeness."
+          ],
+          "id": "clupa_overlay",
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_overlay/clupa_overlay.geojson",
+          "layer": null,
+          "feature_count": 36,
+          "public": true,
+          "sha256": "494e9fed581a52f70bf8badf10fd00e121232926603b164a625a6ff4fec6bf86",
+          "prepared_index": "data/screening/prepared/ontario_siting/regional_v3_vectors/indexes/clupa_overlay.gpkg",
+          "prepared_index_sha256": "0cca416913a86b952b7e1d557b84e675302e511e513e5f5812944f41609e0988",
+          "interpretation": "All mapped modifying overlays have unresolved project-specific energy-policy applicability; review only"
+        }
+      ],
+      "buffer_m": 0,
+      "interior": false,
+      "status": "ok",
+      "path": "data/screening/prepared/ontario_siting/regional_v3_vectors/crown_restrictive_review_policy_v2.tif",
+      "sha256": "331e1b8577e1cd9fe3bb38e30624e00b70d25b14ec821d57e59e3a73ca75e21a",
+      "bands": {
+        "touched": 1
+      },
+      "prepared_utc": "2026-11-25T18:20:01+00:00",
+      "runtime_seconds": 16.624,
+      "tile_size": 256,
+      "projection_crs": "EPSG:10820",
+      "coverage": {
+        "all_ontario_grid_tiles_processed": true,
+        "available_native_sources_complete": true,
+        "real_world_feature_completeness": false,
+        "legal_clearance": false
+      },
+      "source_processing": {
+        "clupa_primary_restrictive": {
+          "outside_source_extent_tiles": 3,
+          "nonempty_query_pages": 168,
+          "feature_observations_including_tile_repeats": 680,
+          "largest_query_page_features": 28,
+          "empty_geometry_observations": 0,
+          "source_invalid_geometry_observations_repaired_in_copy": 7,
+          "projected_invalid_geometry_observations_repaired_in_copy": 0
+        },
+        "clupa_overlay": {
+          "outside_source_extent_tiles": 175,
+          "nonempty_query_pages": 34,
+          "feature_observations_including_tile_repeats": 120,
+          "largest_query_page_features": 18,
+          "empty_geometry_observations": 0,
+          "source_invalid_geometry_observations_repaired_in_copy": 22,
+          "projected_invalid_geometry_observations_repaired_in_copy": 0
+        }
+      },
+      "outside_ontario_tiles_skipped": 372,
+      "touched_cells": 800718,
+      "ontario_tiles_processed": 304,
+      "limitations": [
+        "250 m cells are regional screening units; a touched cell is not a feature footprint or parcel boundary.",
+        "Available publisher inventories may omit real-world features. Source-complete acquisition is not survey completeness.",
+        "Crown land-use policy geography is not a current property-ownership map. No/Maybe policy rows and unresolved overlays are review flags, not blanket legal exclusions or proof of Crown tenure."
+      ]
+    },
+    "odb_buildings": {
+      "algorithm": "native_spatial_blocks_v3_250m_2026-11-25",
+      "grid_sha256": "0ee56ce760ec4efcb6e379592ded170b7a1ca6d18c6be1ccc7adb181ee39b0b2",
+      "source_inputs": [
+        {
+          "id": "ODB_v3_ON_1",
+          "path": "data/screening/raw/2026-11-25/additional_buildings/statcan_odb_v3/part_1/ODB_v3_ON_1.gpkg",
+          "sha256": "52f6209bff6a97cdd085507d5065111dd0d1b66ef669582489b15ec55672a203",
+          "layer": "ODB_v3_ON_1",
+          "feature_count": 2000000,
+          "source_url": "https://www150.statcan.gc.ca/n1/pub/34-26-0001/342600012018001-eng.htm",
+          "license": "Open Government Licence – Canada; bundled provider-specific provenance and licence records retained",
+          "public": true,
+          "retrieved_utc": "2026-11-25T18:02:56.888243+00:00",
+          "scope": "Complete available Ontario part of Statistics Canada ODB v3",
+          "limitations": [
+            "Inventory coverage is incomplete and concentrated in larger cities. Provider collection in 2024–2025 is not the observation date of every footprint.",
+            "Footprints do not establish dwelling use, current occupancy, present condition or legal noise receptor status."
+          ]
+        },
+        {
+          "id": "ODB_v3_ON_2",
+          "path": "data/screening/raw/2026-11-25/additional_buildings/statcan_odb_v3/part_2/ODB_v3_ON_2.gpkg",
+          "sha256": "a5143a7d6a577d7c434de61791728ce2f39e0d98abc60a6be7a7c4337c4d17aa",
+          "layer": "ODB_v3_ON_2",
+          "feature_count": 2000000,
+          "source_url": "https://www150.statcan.gc.ca/n1/pub/34-26-0001/342600012018001-eng.htm",
+          "license": "Open Government Licence – Canada; bundled provider-specific provenance and licence records retained",
+          "public": true,
+          "retrieved_utc": "2026-11-25T18:02:56.888243+00:00",
+          "scope": "Complete available Ontario part of Statistics Canada ODB v3",
+          "limitations": [
+            "Inventory coverage is incomplete and concentrated in larger cities. Provider collection in 2024–2025 is not the observation date of every footprint.",
+            "Footprints do not establish dwelling use, current occupancy, present condition or legal noise receptor status."
+          ]
+        },
+        {
+          "id": "ODB_v3_ON_3",
+          "path": "data/screening/raw/2026-11-25/additional_buildings/statcan_odb_v3/part_3/ODB_v3_ON_3.gpkg",
+          "sha256": "ba5d7760c0cb0fb7f1f6504153c701372ed5295c940d8a6be730e2f69288d4ea",
+          "layer": "ODB_v3_ON_3",
+          "feature_count": 1695485,
+          "source_url": "https://www150.statcan.gc.ca/n1/pub/34-26-0001/342600012018001-eng.htm",
+          "license": "Open Government Licence – Canada; bundled provider-specific provenance and licence records retained",
+          "public": true,
+          "retrieved_utc": "2026-11-25T18:02:56.888243+00:00",
+          "scope": "Complete available Ontario part of Statistics Canada ODB v3",
+          "limitations": [
+            "Inventory coverage is incomplete and concentrated in larger cities. Provider collection in 2024–2025 is not the observation date of every footprint.",
+            "Footprints do not establish dwelling use, current occupancy, present condition or legal noise receptor status."
+          ]
+        }
+      ],
+      "buffer_m": 0,
+      "interior": true,
+      "status": "ok",
+      "path": "data/screening/prepared/ontario_siting/regional_v3_vectors/odb_buildings.tif",
+      "sha256": "329fa324782ccca0304e9e78fbea31931a74a61d1ef64f651bca887600c5e4f0",
+      "bands": {
+        "touched": 1,
+        "strict_interior": 2
+      },
+      "prepared_utc": "2026-11-25T18:10:21+00:00",
+      "runtime_seconds": 263.39,
+      "tile_size": 256,
+      "projection_crs": "EPSG:10820",
+      "coverage": {
+        "all_ontario_grid_tiles_processed": true,
+        "available_native_sources_complete": true,
+        "real_world_feature_completeness": false,
+        "legal_clearance": false
+      },
+      "source_processing": {
+        "ODB_v3_ON_1": {
+          "outside_source_extent_tiles": 273,
+          "nonempty_query_pages": 61,
+          "feature_observations_including_tile_repeats": 2109562,
+          "largest_query_page_features": 50000,
+          "empty_geometry_observations": 0,
+          "source_invalid_geometry_observations_repaired_in_copy": 0,
+          "projected_invalid_geometry_observations_repaired_in_copy": 0
+        },
+        "ODB_v3_ON_2": {
+          "outside_source_extent_tiles": 289,
+          "nonempty_query_pages": 49,
+          "feature_observations_including_tile_repeats": 2111824,
+          "largest_query_page_features": 50000,
+          "empty_geometry_observations": 0,
+          "source_invalid_geometry_observations_repaired_in_copy": 0,
+          "projected_invalid_geometry_observations_repaired_in_copy": 0
+        },
+        "ODB_v3_ON_3": {
+          "outside_source_extent_tiles": 52,
+          "nonempty_query_pages": 159,
+          "feature_observations_including_tile_repeats": 1773746,
+          "largest_query_page_features": 50000,
+          "empty_geometry_observations": 0,
+          "source_invalid_geometry_observations_repaired_in_copy": 0,
+          "projected_invalid_geometry_observations_repaired_in_copy": 0
+        }
+      },
+      "outside_ontario_tiles_skipped": 372,
+      "touched_cells": 458081,
+      "interior_cells": 0,
+      "ontario_tiles_processed": 304,
+      "limitations": [
+        "250 m cells are regional screening units; a touched cell is not a feature footprint or parcel boundary.",
+        "Available publisher inventories may omit real-world features. Source-complete acquisition is not survey completeness."
+      ]
+    },
+    "building_review550": {
+      "algorithm": "native_spatial_blocks_v3_250m_2026-11-25",
+      "grid_sha256": "0ee56ce760ec4efcb6e379592ded170b7a1ca6d18c6be1ccc7adb181ee39b0b2",
+      "source_inputs": [
+        {
+          "source_url": "https://open.canada.ca/data/en/dataset/11c718a8-ee14-45b8-a89f-5ea9720abeb7",
+          "license": "Open Government Licence - Ontario",
+          "retrieved_utc": "2026-11-25T17:54:57+00:00",
+          "scope": "Complete native publisher Ontario archive; no regional clipping",
+          "limitations": [
+            "Publisher catalogue date range is 1977-01-01 to 2011-11-11; retrieval date does not make this a current building census.",
+            "Symbolized structures have no side larger than 50 m at 1:20,000 or 30 m at 1:10,000. Structures below 50 square metres are omitted unless a point of orientation.",
+            "Points may represent buildings or other permanent landmarks, including tanks and towers. They do not establish present occupancy, dwelling use, legal noise receptors or footprint extents.",
+            "Province-wide acquisition covers the complete available publisher inventory, not every real-world building. Any screening buffer is an explicit study proxy, not clearance from applicable noise requirements."
+          ],
+          "id": "building_symbols",
+          "path": "data/screening/raw/2026-11-25/additional/building_symbols/native/Non_Sensitive.gdb",
+          "layer": "BUILDING_AS_SYMBOL",
+          "feature_count": 2783068,
+          "public": true,
+          "native_files_manifest": "data/screening/raw/2026-11-25/additional/building_symbols/native_files.json",
+          "native_files_manifest_sha256": "09e7326b2972805e19e6eb0f7613ca6f39b76f9fb2ee1bfbd8bd94a70e4e0adf",
+          "archive": "data/screening/raw/2026-11-25/additional/building_symbols/BUILDSYM.zip",
+          "archive_sha256": "94c08c6eddc412bb19f26604b5595490dd59de02b1ed7cda996e946e0b9fea60"
+        },
+        {
+          "source_url": "https://data.ontario.ca/en/dataset/building-to-scale",
+          "license": "Open Government Licence – Ontario",
+          "retrieved_utc": "2026-11-25T17:21:24+00:00",
+          "scope": "Complete publisher Ontario source layer",
+          "limitations": [
+            "Public mapped buildings are not a complete or verified noise-receptor inventory; use/occupancy requires review.",
+            "Complete source query does not imply all real-world buildings/settlements are mapped or current.",
+            "Not a classified noise-receptor inventory or legal settlement/parcel boundary."
+          ],
+          "id": "buildings",
+          "path": "data/screening/raw/2026-11-25/provincial/buildings/buildings.geojson",
+          "layer": null,
+          "feature_count": 201238,
+          "public": true,
+          "sha256": "82f5dc7b7b20235f4d3d44544e05db3773b024ef4210159d5e8a9eb679668aaa",
+          "prepared_index": "data/screening/prepared/ontario_siting/regional_v3_vectors/indexes/buildings.gpkg",
+          "prepared_index_sha256": "3f9d30d5c3af2a178c75968aed6703f2e3990855f2984e6f0b72761e629947af"
+        },
+        {
+          "id": "ODB_v3_ON_1",
+          "path": "data/screening/raw/2026-11-25/additional_buildings/statcan_odb_v3/part_1/ODB_v3_ON_1.gpkg",
+          "sha256": "52f6209bff6a97cdd085507d5065111dd0d1b66ef669582489b15ec55672a203",
+          "layer": "ODB_v3_ON_1",
+          "feature_count": 2000000,
+          "source_url": "https://www150.statcan.gc.ca/n1/pub/34-26-0001/342600012018001-eng.htm",
+          "license": "Open Government Licence – Canada; bundled provider-specific provenance and licence records retained",
+          "public": true,
+          "retrieved_utc": "2026-11-25T18:02:56.888243+00:00",
+          "scope": "Complete available Ontario part of Statistics Canada ODB v3",
+          "limitations": [
+            "Inventory coverage is incomplete and concentrated in larger cities. Provider collection in 2024–2025 is not the observation date of every footprint.",
+            "Footprints do not establish dwelling use, current occupancy, present condition or legal noise receptor status."
+          ]
+        },
+        {
+          "id": "ODB_v3_ON_2",
+          "path": "data/screening/raw/2026-11-25/additional_buildings/statcan_odb_v3/part_2/ODB_v3_ON_2.gpkg",
+          "sha256": "a5143a7d6a577d7c434de61791728ce2f39e0d98abc60a6be7a7c4337c4d17aa",
+          "layer": "ODB_v3_ON_2",
+          "feature_count": 2000000,
+          "source_url": "https://www150.statcan.gc.ca/n1/pub/34-26-0001/342600012018001-eng.htm",
+          "license": "Open Government Licence – Canada; bundled provider-specific provenance and licence records retained",
+          "public": true,
+          "retrieved_utc": "2026-11-25T18:02:56.888243+00:00",
+          "scope": "Complete available Ontario part of Statistics Canada ODB v3",
+          "limitations": [
+            "Inventory coverage is incomplete and concentrated in larger cities. Provider collection in 2024–2025 is not the observation date of every footprint.",
+            "Footprints do not establish dwelling use, current occupancy, present condition or legal noise receptor status."
+          ]
+        },
+        {
+          "id": "ODB_v3_ON_3",
+          "path": "data/screening/raw/2026-11-25/additional_buildings/statcan_odb_v3/part_3/ODB_v3_ON_3.gpkg",
+          "sha256": "ba5d7760c0cb0fb7f1f6504153c701372ed5295c940d8a6be730e2f69288d4ea",
+          "layer": "ODB_v3_ON_3",
+          "feature_count": 1695485,
+          "source_url": "https://www150.statcan.gc.ca/n1/pub/34-26-0001/342600012018001-eng.htm",
+          "license": "Open Government Licence – Canada; bundled provider-specific provenance and licence records retained",
+          "public": true,
+          "retrieved_utc": "2026-11-25T18:02:56.888243+00:00",
+          "scope": "Complete available Ontario part of Statistics Canada ODB v3",
+          "limitations": [
+            "Inventory coverage is incomplete and concentrated in larger cities. Provider collection in 2024–2025 is not the observation date of every footprint.",
+            "Footprints do not establish dwelling use, current occupancy, present condition or legal noise receptor status."
+          ]
+        }
+      ],
+      "buffer_m": 550,
+      "interior": false,
+      "status": "ok",
+      "path": "data/screening/prepared/ontario_siting/regional_v3_vectors/building_review550.tif",
+      "sha256": "b321cf82182f1c8d47c52efc28992700c97d83ed990cb30cd8dabe06099096ea",
+      "bands": {
+        "touched": 1
+      },
+      "prepared_utc": "2026-11-25T18:19:01+00:00",
+      "runtime_seconds": 519.848,
+      "tile_size": 256,
+      "projection_crs": "EPSG:10820",
+      "coverage": {
+        "all_ontario_grid_tiles_processed": true,
+        "available_native_sources_complete": true,
+        "real_world_feature_completeness": false,
+        "legal_clearance": false
+      },
+      "source_processing": {
+        "building_symbols": {
+          "outside_source_extent_tiles": 3,
+          "nonempty_query_pages": 301,
+          "feature_observations_including_tile_repeats": 4031923,
+          "largest_query_page_features": 50000,
+          "empty_geometry_observations": 0,
+          "source_invalid_geometry_observations_repaired_in_copy": 0,
+          "projected_invalid_geometry_observations_repaired_in_copy": 0
+        },
+        "buildings": {
+          "outside_source_extent_tiles": 37,
+          "nonempty_query_pages": 157,
+          "feature_observations_including_tile_repeats": 299389,
+          "largest_query_page_features": 25951,
+          "empty_geometry_observations": 0,
+          "source_invalid_geometry_observations_repaired_in_copy": 5,
+          "projected_invalid_geometry_observations_repaired_in_copy": 0
+        },
+        "ODB_v3_ON_1": {
+          "outside_source_extent_tiles": 273,
+          "nonempty_query_pages": 63,
+          "feature_observations_including_tile_repeats": 2193019,
+          "largest_query_page_features": 50000,
+          "empty_geometry_observations": 0,
+          "source_invalid_geometry_observations_repaired_in_copy": 0,
+          "projected_invalid_geometry_observations_repaired_in_copy": 0
+        },
+        "ODB_v3_ON_2": {
+          "outside_source_extent_tiles": 289,
+          "nonempty_query_pages": 51,
+          "feature_observations_including_tile_repeats": 2186472,
+          "largest_query_page_features": 50000,
+          "empty_geometry_observations": 0,
+          "source_invalid_geometry_observations_repaired_in_copy": 0,
+          "projected_invalid_geometry_observations_repaired_in_copy": 0
+        },
+        "ODB_v3_ON_3": {
+          "outside_source_extent_tiles": 52,
+          "nonempty_query_pages": 160,
+          "feature_observations_including_tile_repeats": 1825932,
+          "largest_query_page_features": 50000,
+          "empty_geometry_observations": 0,
+          "source_invalid_geometry_observations_repaired_in_copy": 0,
+          "projected_invalid_geometry_observations_repaired_in_copy": 0
+        }
+      },
+      "outside_ontario_tiles_skipped": 372,
+      "touched_cells": 2140235,
+      "ontario_tiles_processed": 304,
+      "limitations": [
+        "250 m cells are regional screening units; a touched cell is not a feature footprint or parcel boundary.",
+        "Available publisher inventories may omit real-world features. Source-complete acquisition is not survey completeness.",
+        "550 m projected-distance buffer is an explicit study review proxy, not a statutory setback or clearance.",
+        "Round buffer approximation is circumscribed to avoid missing the requested radius; maximum radial excess is radius*(sec(pi/64)-1)."
+      ]
+    },
+    "crown_context": {
+      "algorithm": "native_spatial_blocks_v3_250m_2026-11-25",
+      "grid_sha256": "0ee56ce760ec4efcb6e379592ded170b7a1ca6d18c6be1ccc7adb181ee39b0b2",
+      "source_inputs": [
+        {
+          "source_url": "https://www.ontario.ca/page/crown-land-use-policy-atlas",
+          "license": "Open Government Licence - Ontario",
+          "retrieved_utc": "2026-11-25T18:07:40+00:00",
+          "scope": "Complete publisher Ontario source layer",
+          "limitations": [
+            "Atlas policy polygons are illustrative planning boundaries, not cadastral proof of Crown ownership. Private, federal and Indigenous lands may occur within policy areas.",
+            "Yes means the activity may be considered subject to guidelines, applicable legislation, licences, tenure, consultation and site-specific approvals; it is never project approval.",
+            "No is a recorded commercial-power policy direction for the applicable Crown policy area, not an independently verified present-day legal opinion on every property within a polygon.",
+            "No row, missing report, conflicting rows, and absent geometry remain unknown; omission never means permitted.",
+            "Park reports commonly defer to separate approved management plans. Modifying policies and spatial overlays may add or change primary policy direction.",
+            "The table has a general commercial-power activity rather than separate wind and solar permissions. Hydro-only guidelines or technology-specific restrictions require review.",
+            "Public policy records warn that later legislation and management plans may supersede table content. Retrieval date does not replace policy update dates.",
+            "Complete source retrieval does not establish full Ontario legal/policy coverage, Far North plan coverage, ownership or survey completeness."
+          ],
+          "id": "clupa_primary",
+          "path": "data/screening/raw/2026-11-25/additional_crown/clupa_primary/clupa_primary.geojson",
+          "layer": null,
+          "feature_count": 1261,
+          "public": true,
+          "sha256": "7fba4baca587197fb396a2198e05059cab7d6b80163fbc8e7ea9c18e603bd434",
+          "prepared_index": "data/screening/prepared/ontario_siting/regional_v3_vectors/indexes/clupa_primary.gpkg",
+          "prepared_index_sha256": "fa7951fd4b81d445dc4ccd5a638013c4979bf259247b11c042e2c40ff5776f23"
+        }
+      ],
+      "buffer_m": 0,
+      "interior": false,
+      "status": "ok",
+      "path": "data/screening/prepared/ontario_siting/regional_v3_vectors/crown_context.tif",
+      "sha256": "960dad95a932a1c471e98713767a8c9cc9cd00edb0414da2f1a69d6141dd424d",
+      "bands": {
+        "touched": 1
+      },
+      "prepared_utc": "2026-11-25T18:19:03+00:00",
+      "runtime_seconds": 165.17,
+      "tile_size": 256,
+      "projection_crs": "EPSG:10820",
+      "coverage": {
+        "all_ontario_grid_tiles_processed": true,
+        "available_native_sources_complete": true,
+        "real_world_feature_completeness": false,
+        "legal_clearance": false
+      },
+      "source_processing": {
+        "clupa_primary": {
+          "outside_source_extent_tiles": 3,
+          "nonempty_query_pages": 253,
+          "feature_observations_including_tile_repeats": 2972,
+          "largest_query_page_features": 70,
+          "empty_geometry_observations": 0,
+          "source_invalid_geometry_observations_repaired_in_copy": 212,
+          "projected_invalid_geometry_observations_repaired_in_copy": 62
+        }
+      },
+      "outside_ontario_tiles_skipped": 372,
+      "touched_cells": 8301552,
+      "ontario_tiles_processed": 304,
+      "saturated_tiles_short_circuited": 31,
+      "limitations": [
+        "250 m cells are regional screening units; a touched cell is not a feature footprint or parcel boundary.",
+        "Available publisher inventories may omit real-world features. Source-complete acquisition is not survey completeness.",
+        "Crown land-use policy geography is not a current property-ownership map. No/Maybe policy rows and unresolved overlays are review flags, not blanket legal exclusions or proof of Crown tenure."
+      ]
+    }
+  },
+  "grid_sha256": "0ee56ce760ec4efcb6e379592ded170b7a1ca6d18c6be1ccc7adb181ee39b0b2",
+  "prepared_utc": "2026-11-25T18:20:25+00:00",
+  "interpretation": "Unranked mapped evidence. No absence, legal clearance, scoring or statutory setback inference."
+}

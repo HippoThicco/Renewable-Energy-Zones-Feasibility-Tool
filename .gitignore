@@ -1,9 +1,10 @@
 # Local Claude Code settings
 .claude/
 
-# Screening map: credentials, large downloaded/prepared datasets, local caches, local output pointers, and generated output (built HTML embeds the CARTO key)
+# Screening map: credentials, large downloaded/prepared datasets, local caches, local output pointers, and archived pilot outputs
 map/assets/carto_basemaps.json
-map/outputs/
+map/outputs/archive/
+map/outputs/**/~$*
 map/data/screening/raw/
 map/data/screening/prepared/
 map/data/screening/config/current_siting_run.json

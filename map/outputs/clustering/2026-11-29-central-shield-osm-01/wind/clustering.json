@@ -1,0 +1,983 @@
+{
+  "metadata": {
+    "technology": "wind",
+    "candidate_count": 33,
+    "scoring_enabled": false,
+    "ranking_enabled": false,
+    "illustrative_mw_per_km2": 4.0
+  },
+  "models": {
+    "geographic": {
+      "labels": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        3,
+        4,
+        4,
+        4,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        7,
+        7,
+        8
+      ]
+    },
+    "two_stage": {
+      "labels": [
+        1,
+        2,
+        3,
+        4,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        5,
+        7,
+        8,
+        10,
+        8,
+        7,
+        10,
+        11,
+        11,
+        11,
+        12,
+        13,
+        13,
+        14,
+        15,
+        14,
+        15,
+        16,
+        17,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    "hdbscan": {
+      "labels": [
+        0,
+        3,
+        3,
+        3,
+        3,
+        2,
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        2,
+        2,
+        0
+      ]
+    }
+  },
+  "cluster_summaries": {
+    "geographic": [
+      {
+        "cluster_id": 1,
+        "node_count": 1,
+        "cell_count": 1,
+        "area_km2": 0.4925,
+        "n_components": 1,
+        "geographic_group_id": 1,
+        "means": {
+          "wind_mean_mps": 6.608858365093,
+          "slope_mean_deg": 0.204589535284,
+          "lc_forest_fraction": 0.0,
+          "lc_agriculture_fraction": 0.994923857868,
+          "lc_shrub_grass_bare_fraction": 0.005076142132,
+          "nearest_grid_line_km": 3.3772,
+          "nearest_grid_site_km": 0.3838
+        },
+        "representative_cell_id": "CS-R00-C01-F001",
+        "representative_row_index": 0,
+        "est_capacity_mw": 1.97,
+        "zone_label": "Geographic Group 1"
+      },
+      {
+        "cluster_id": 2,
+        "node_count": 4,
+        "cell_count": 4,
+        "area_km2": 1.0225,
+        "n_components": 3,
+        "geographic_group_id": 2,
+        "means": {
+          "wind_mean_mps": 5.910442671740692,
+          "slope_mean_deg": 3.313180224218619,
+          "lc_forest_fraction": 0.0,
+          "lc_agriculture_fraction": 0.995110024449829,
+          "lc_shrub_grass_bare_fraction": 0.004889975550171149,
+          "nearest_grid_line_km": 5.05160880195599,
+          "nearest_grid_site_km": 22.70891882640587
+        },
+        "representative_cell_id": "CS-R08-C01-F001",
+        "representative_row_index": 1,
+        "est_capacity_mw": 4.09,
+        "zone_label": "Geographic Group 2"
+      },
+      {
+        "cluster_id": 3,
+        "node_count": 3,
+        "cell_count": 3,
+        "area_km2": 0.7424999999999999,
+        "n_components": 2,
+        "geographic_group_id": 3,
+        "means": {
+          "wind_mean_mps": 5.364271486648465,
+          "slope_mean_deg": 1.9945263727647036,
+          "lc_forest_fraction": 0.0,
+          "lc_agriculture_fraction": 0.7979797979799496,
+          "lc_shrub_grass_bare_fraction": 0.20202020202005053,
+          "nearest_grid_line_km": 6.560485185185184,
+          "nearest_grid_site_km": 7.778842424242424
+        },
+        "representative_cell_id": "CS-R11-C44-F001",
+        "representative_row_index": 5,
+        "est_capacity_mw": 2.97,
+        "zone_label": "Geographic Group 3"
+      },
+      {
+        "cluster_id": 4,
+        "node_count": 15,
+        "cell_count": 15,
+        "area_km2": 2.325,
+        "n_components": 6,
+        "geographic_group_id": 4,
+        "means": {
+          "wind_mean_mps": 5.974187838646628,
+          "slope_mean_deg": 1.0074970423113698,
+          "lc_forest_fraction": 0.0,
+          "lc_agriculture_fraction": 0.9010752688172903,
+          "lc_shrub_grass_bare_fraction": 0.09892473118270967,
+          "nearest_grid_line_km": 11.198371612903223,
+          "nearest_grid_site_km": 13.606956989247308
+        },
+        "representative_cell_id": "CS-R13-C08-F003",
+        "representative_row_index": 13,
+        "est_capacity_mw": 9.3,
+        "zone_label": "Geographic Group 4"
+      },
+      {
+        "cluster_id": 5,
+        "node_count": 4,
+        "cell_count": 4,
+        "area_km2": 0.34750000000000003,
+        "n_components": 1,
+        "geographic_group_id": 5,
+        "means": {
+          "wind_mean_mps": 6.223241013588597,
+          "slope_mean_deg": 3.148089762214367,
+          "lc_forest_fraction": 0.0,
+          "lc_agriculture_fraction": 1.0,
+          "lc_shrub_grass_bare_fraction": 0.0,
+          "nearest_grid_line_km": 19.106612230215827,
+          "nearest_grid_site_km": 18.798050359712228
+        },
+        "representative_cell_id": "CS-R21-C41-F002",
+        "representative_row_index": 26,
+        "est_capacity_mw": 1.39,
+        "zone_label": "Geographic Group 5"
+      },
+      {
+        "cluster_id": 6,
+        "node_count": 3,
+        "cell_count": 3,
+        "area_km2": 0.6525000000000001,
+        "n_components": 2,
+        "geographic_group_id": 6,
+        "means": {
+          "wind_mean_mps": 6.027053701466436,
+          "slope_mean_deg": 2.00288218237005,
+          "lc_forest_fraction": 0.0,
+          "lc_agriculture_fraction": 0.9578544061300536,
+          "lc_shrub_grass_bare_fraction": 0.04214559386994635,
+          "nearest_grid_line_km": 8.485288888888888,
+          "nearest_grid_site_km": 16.15269272030651
+        },
+        "representative_cell_id": "CS-R23-C04-F001",
+        "representative_row_index": 27,
+        "est_capacity_mw": 2.61,
+        "zone_label": "Geographic Group 6"
+      },
+      {
+        "cluster_id": 7,
+        "node_count": 2,
+        "cell_count": 2,
+        "area_km2": 0.72,
+        "n_components": 2,
+        "geographic_group_id": 7,
+        "means": {
+          "wind_mean_mps": 5.640797773997239,
+          "slope_mean_deg": 3.128952429578278,
+          "lc_forest_fraction": 0.0,
+          "lc_agriculture_fraction": 0.927083333332927,
+          "lc_shrub_grass_bare_fraction": 0.07291666666707292,
+          "nearest_grid_line_km": 21.71492361111111,
+          "nearest_grid_site_km": 22.629553125
+        },
+        "representative_cell_id": "CS-R25-C38-F001",
+        "representative_row_index": 30,
+        "est_capacity_mw": 2.88,
+        "zone_label": "Geographic Group 7"
+      },
+      {
+        "cluster_id": 8,
+        "node_count": 1,
+        "cell_count": 1,
+        "area_km2": 0.25,
+        "n_components": 1,
+        "geographic_group_id": 8,
+        "means": {
+          "wind_mean_mps": 5.446775250435,
+          "slope_mean_deg": 2.004191963449,
+          "lc_forest_fraction": 0.0,
+          "lc_agriculture_fraction": 1.0,
+          "lc_shrub_grass_bare_fraction": 0.0,
+          "nearest_grid_line_km": 3.1013,
+          "nearest_grid_site_km": 29.5618
+        },
+        "representative_cell_id": "CS-R31-C20-F001",
+        "representative_row_index": 32,
+        "est_capacity_mw": 1.0,
+        "zone_label": "Geographic Group 8"
+      }
+    ],
+    "two_stage": [
+      {
+        "cluster_id": 1,
+        "node_count": 1,
+        "cell_count": 1,
+        "area_km2": 0.4925,
+        "n_components": 1,
+        "geographic_group_id": 1,
+        "means": {
+          "wind_mean_mps": 6.608858365093,
+          "slope_mean_deg": 0.204589535284,
+          "lc_forest_fraction": 0.0,
+          "lc_agriculture_fraction": 0.994923857868,
+          "lc_shrub_grass_bare_fraction": 0.005076142132,
+          "nearest_grid_line_km": 3.3772,
+          "nearest_grid_site_km": 0.3838
+        },
+        "representative_cell_id": "CS-R00-C01-F001",
+        "representative_row_index": 0,
+        "est_capacity_mw": 1.97,
+        "zone_label": "Ward Feature Group 1"
+      },
+      {
+        "cluster_id": 2,
+        "node_count": 1,
+        "cell_count": 1,
+        "area_km2": 0.305,
+        "n_components": 1,
+        "geographic_group_id": 2,
+        "means": {
+          "wind_mean_mps": 5.75774552783,
+          "slope_mean_deg": 3.431820034248,
+          "lc_forest_fraction": 0.0,
+          "lc_agriculture_fraction": 1.0,
+          "lc_shrub_grass_bare_fraction": 0.0,
+          "nearest_grid_line_km": 8.8171,
+          "nearest_grid_site_km": 17.8632
+        },
+        "representative_cell_id": "CS-R08-C01-F001",
+        "representative_row_index": 1,
+        "est_capacity_mw": 1.22,
+        "zone_label": "Ward Feature Group 2"
+      },
+      {
+        "cluster_id": 3,
+        "node_count": 1,
+        "cell_count": 1,
+        "area_km2": 0.39,
+        "n_components": 1,
+        "geographic_group_id": 2,
+        "means": {
+          "wind_mean_mps": 6.094959943722,
+          "slope_mean_deg": 2.143678686319,
+          "lc_forest_fraction": 0.0,
+          "lc_agriculture_fraction": 1.0,
+          "lc_shrub_grass_bare_fraction": 0.0,
+          "nearest_grid_line_km": 4.2692,
+          "nearest_grid_site_km": 22.8996
+        },
+        "representative_cell_id": "CS-R09-C01-F001",
+        "representative_row_index": 2,
+        "est_capacity_mw": 1.56,
+        "zone_label": "Ward Feature Group 3"
+      },
+      {
+        "cluster_id": 4,
+        "node_count": 2,
+        "cell_count": 2,
+        "area_km2": 0.3275,
+        "n_components": 1,
+        "geographic_group_id": 2,
+        "means": {
+          "wind_mean_mps": 5.8329186803515345,
+          "slope_mean_deg": 4.595380095125153,
+          "lc_forest_fraction": 0.0,
+          "lc_agriculture_fraction": 0.9847328244273283,
+          "lc_shrub_grass_bare_fraction": 0.015267175572671753,
+          "nearest_grid_line_km": 2.4765389312977097,
+          "nearest_grid_site_km": 26.994654961832058
+        },
+        "representative_cell_id": "CS-R09-C04-F001",
+        "representative_row_index": 4,
+        "est_capacity_mw": 1.31,
+        "zone_label": "Ward Feature Group 4"
+      },
+      {
+        "cluster_id": 5,
+        "node_count": 2,
+        "cell_count": 2,
+        "area_km2": 0.38,
+        "n_components": 1,
+        "geographic_group_id": 3,
+        "means": {
+          "wind_mean_mps": 5.602805219198546,
+          "slope_mean_deg": 2.8530487383865264,
+          "lc_forest_fraction": 0.0,
+          "lc_agriculture_fraction": 0.6052631578950329,
+          "lc_shrub_grass_bare_fraction": 0.3947368421049671,
+          "nearest_grid_line_km": 4.491073026315789,
+          "nearest_grid_site_km": 4.647073684210526
+        },
+        "representative_cell_id": "CS-R11-C44-F001",
+        "representative_row_index": 5,
+        "est_capacity_mw": 1.52,
+        "zone_label": "Ward Feature Group 5"
+      },
+      {
+        "cluster_id": 6,
+        "node_count": 1,
+        "cell_count": 1,
+        "area_km2": 0.1725,
+        "n_components": 1,
+        "geographic_group_id": 4,
+        "means": {
+          "wind_mean_mps": 5.967541148696999,
+          "slope_mean_deg": 1.151176449046,
+          "lc_forest_fraction": 0.0,
+          "lc_agriculture_fraction": 0.927536231884,
+          "lc_shrub_grass_bare_fraction": 0.072463768116,
+          "nearest_grid_line_km": 13.7414,
+          "nearest_grid_site_km": 16.4905
+        },
+        "representative_cell_id": "CS-R12-C08-F001",
+        "representative_row_index": 6,
+        "est_capacity_mw": 0.69,
+        "zone_label": "Ward Feature Group 6"
+      },
+      {
+        "cluster_id": 7,
+        "node_count": 3,
+        "cell_count": 3,
+        "area_km2": 0.3925,
+        "n_components": 1,
+        "geographic_group_id": 4,
+        "means": {
+          "wind_mean_mps": 5.956792773714114,
+          "slope_mean_deg": 0.43972855834828656,
+          "lc_forest_fraction": 0.0,
+          "lc_agriculture_fraction": 0.8598726114652994,
+          "lc_shrub_grass_bare_fraction": 0.14012738853470064,
+          "nearest_grid_line_km": 12.96896433121019,
+          "nearest_grid_site_km": 15.654670063694267
+        },
+        "representative_cell_id": "CS-R13-C08-F001",
+        "representative_row_index": 11,
+        "est_capacity_mw": 1.57,
+        "zone_label": "Ward Feature Group 7"
+      },
+      {
+        "cluster_id": 8,
+        "node_count": 3,
+        "cell_count": 3,
+        "area_km2": 0.26,
+        "n_components": 1,
+        "geographic_group_id": 4,
+        "means": {
+          "wind_mean_mps": 5.979860434165191,
+          "slope_mean_deg": 0.403945694319673,
+          "lc_forest_fraction": 0.0,
+          "lc_agriculture_fraction": 0.8076923076920097,
+          "lc_shrub_grass_bare_fraction": 0.19230769230799036,
+          "nearest_grid_line_km": 13.76738846153846,
+          "nearest_grid_site_km": 16.558579807692308
+        },
+        "representative_cell_id": "CS-R12-C09-F001",
+        "representative_row_index": 8,
+        "est_capacity_mw": 1.04,
+        "zone_label": "Ward Feature Group 8"
+      },
+      {
+        "cluster_id": 9,
+        "node_count": 1,
+        "cell_count": 1,
+        "area_km2": 0.3625,
+        "n_components": 1,
+        "geographic_group_id": 3,
+        "means": {
+          "wind_mean_mps": 5.114222332527,
+          "slope_mean_deg": 1.094558099837,
+          "lc_forest_fraction": 0.0,
+          "lc_agriculture_fraction": 1.0,
+          "lc_shrub_grass_bare_fraction": 0.0,
+          "nearest_grid_line_km": 8.7298,
+          "nearest_grid_site_km": 11.0618
+        },
+        "representative_cell_id": "CS-R12-C42-F001",
+        "representative_row_index": 9,
+        "est_capacity_mw": 1.45,
+        "zone_label": "Ward Feature Group 9"
+      },
+      {
+        "cluster_id": 10,
+        "node_count": 2,
+        "cell_count": 2,
+        "area_km2": 0.6575,
+        "n_components": 1,
+        "geographic_group_id": 4,
+        "means": {
+          "wind_mean_mps": 6.017693354603213,
+          "slope_mean_deg": 1.0334756498868631,
+          "lc_forest_fraction": 0.0,
+          "lc_agriculture_fraction": 0.9429657794678632,
+          "lc_shrub_grass_bare_fraction": 0.05703422053213688,
+          "nearest_grid_line_km": 10.80173764258555,
+          "nearest_grid_site_km": 13.434737642585551
+        },
+        "representative_cell_id": "CS-R13-C08-F003",
+        "representative_row_index": 13,
+        "est_capacity_mw": 2.63,
+        "zone_label": "Ward Feature Group 10"
+      },
+      {
+        "cluster_id": 11,
+        "node_count": 3,
+        "cell_count": 3,
+        "area_km2": 0.3125,
+        "n_components": 1,
+        "geographic_group_id": 4,
+        "means": {
+          "wind_mean_mps": 6.084937530517624,
+          "slope_mean_deg": 1.23690594768488,
+          "lc_forest_fraction": 0.0,
+          "lc_agriculture_fraction": 0.832000000000112,
+          "lc_shrub_grass_bare_fraction": 0.167999999999888,
+          "nearest_grid_line_km": 8.587769600000001,
+          "nearest_grid_site_km": 11.359022399999999
+        },
+        "representative_cell_id": "CS-R13-C09-F004",
+        "representative_row_index": 17,
+        "est_capacity_mw": 1.25,
+        "zone_label": "Ward Feature Group 11"
+      },
+      {
+        "cluster_id": 12,
+        "node_count": 1,
+        "cell_count": 1,
+        "area_km2": 0.2725,
+        "n_components": 1,
+        "geographic_group_id": 4,
+        "means": {
+          "wind_mean_mps": 5.934272853606,
+          "slope_mean_deg": 0.579346867637,
+          "lc_forest_fraction": 0.0,
+          "lc_agriculture_fraction": 0.9633027522940001,
+          "lc_shrub_grass_bare_fraction": 0.036697247706,
+          "nearest_grid_line_km": 7.1944,
+          "nearest_grid_site_km": 9.9048
+        },
+        "representative_cell_id": "CS-R14-C09-F003",
+        "representative_row_index": 20,
+        "est_capacity_mw": 1.09,
+        "zone_label": "Ward Feature Group 12"
+      },
+      {
+        "cluster_id": 13,
+        "node_count": 2,
+        "cell_count": 2,
+        "area_km2": 0.2575,
+        "n_components": 1,
+        "geographic_group_id": 4,
+        "means": {
+          "wind_mean_mps": 5.796175878024981,
+          "slope_mean_deg": 2.4944387431280095,
+          "lc_forest_fraction": 0.0,
+          "lc_agriculture_fraction": 0.9514563106791747,
+          "lc_shrub_grass_bare_fraction": 0.048543689320825235,
+          "nearest_grid_line_km": 12.620149514563108,
+          "nearest_grid_site_km": 12.659349514563107
+        },
+        "representative_cell_id": "CS-R17-C07-F001",
+        "representative_row_index": 22,
+        "est_capacity_mw": 1.03,
+        "zone_label": "Ward Feature Group 13"
+      },
+      {
+        "cluster_id": 14,
+        "node_count": 2,
+        "cell_count": 2,
+        "area_km2": 0.1175,
+        "n_components": 1,
+        "geographic_group_id": 5,
+        "means": {
+          "wind_mean_mps": 6.134677268089107,
+          "slope_mean_deg": 2.827965000842383,
+          "lc_forest_fraction": 0.0,
+          "lc_agriculture_fraction": 1.0,
+          "lc_shrub_grass_bare_fraction": 0.0,
+          "nearest_grid_line_km": 18.775846808510643,
+          "nearest_grid_site_km": 18.47721914893617
+        },
+        "representative_cell_id": "CS-R20-C41-F001",
+        "representative_row_index": 23,
+        "est_capacity_mw": 0.47,
+        "zone_label": "Ward Feature Group 14"
+      },
+      {
+        "cluster_id": 15,
+        "node_count": 2,
+        "cell_count": 2,
+        "area_km2": 0.23,
+        "n_components": 1,
+        "geographic_group_id": 5,
+        "means": {
+          "wind_mean_mps": 6.2684855357459455,
+          "slope_mean_deg": 3.3116317598717933,
+          "lc_forest_fraction": 0.0,
+          "lc_agriculture_fraction": 1.0,
+          "lc_shrub_grass_bare_fraction": 0.0,
+          "nearest_grid_line_km": 19.275590217391304,
+          "nearest_grid_site_km": 18.96195326086956
+        },
+        "representative_cell_id": "CS-R21-C41-F002",
+        "representative_row_index": 26,
+        "est_capacity_mw": 0.92,
+        "zone_label": "Ward Feature Group 15"
+      },
+      {
+        "cluster_id": 16,
+        "node_count": 1,
+        "cell_count": 1,
+        "area_km2": 0.38,
+        "n_components": 1,
+        "geographic_group_id": 6,
+        "means": {
+          "wind_mean_mps": 6.042155626573001,
+          "slope_mean_deg": 2.108161335125,
+          "lc_forest_fraction": 0.0,
+          "lc_agriculture_fraction": 0.927631578947,
+          "lc_shrub_grass_bare_fraction": 0.072368421053,
+          "nearest_grid_line_km": 7.962500000000001,
+          "nearest_grid_site_km": 15.2444
+        },
+        "representative_cell_id": "CS-R23-C04-F001",
+        "representative_row_index": 27,
+        "est_capacity_mw": 1.52,
+        "zone_label": "Ward Feature Group 16"
+      },
+      {
+        "cluster_id": 17,
+        "node_count": 2,
+        "cell_count": 2,
+        "area_km2": 0.2725,
+        "n_components": 1,
+        "geographic_group_id": 6,
+        "means": {
+          "wind_mean_mps": 6.005994136180219,
+          "slope_mean_deg": 1.856070886785165,
+          "lc_forest_fraction": 0.0,
+          "lc_agriculture_fraction": 1.0,
+          "lc_shrub_grass_bare_fraction": 0.0,
+          "nearest_grid_line_km": 9.214315596330273,
+          "nearest_grid_site_km": 17.41930275229358
+        },
+        "representative_cell_id": "CS-R23-C05-F001",
+        "representative_row_index": 29,
+        "est_capacity_mw": 1.09,
+        "zone_label": "Ward Feature Group 17"
+      },
+      {
+        "cluster_id": 18,
+        "node_count": 1,
+        "cell_count": 1,
+        "area_km2": 0.3725,
+        "n_components": 1,
+        "geographic_group_id": 7,
+        "means": {
+          "wind_mean_mps": 5.897796582856,
+          "slope_mean_deg": 3.898083431009,
+          "lc_forest_fraction": 0.0,
+          "lc_agriculture_fraction": 0.912751677852,
+          "lc_shrub_grass_bare_fraction": 0.087248322148,
+          "nearest_grid_line_km": 21.8518,
+          "nearest_grid_site_km": 22.7325
+        },
+        "representative_cell_id": "CS-R25-C38-F001",
+        "representative_row_index": 30,
+        "est_capacity_mw": 1.49,
+        "zone_label": "Ward Feature Group 18"
+      },
+      {
+        "cluster_id": 19,
+        "node_count": 1,
+        "cell_count": 1,
+        "area_km2": 0.3475,
+        "n_components": 1,
+        "geographic_group_id": 7,
+        "means": {
+          "wind_mean_mps": 5.365309842199,
+          "slope_mean_deg": 2.304488262577,
+          "lc_forest_fraction": 0.0,
+          "lc_agriculture_fraction": 0.942446043165,
+          "lc_shrub_grass_bare_fraction": 0.057553956835,
+          "nearest_grid_line_km": 21.5682,
+          "nearest_grid_site_km": 22.5192
+        },
+        "representative_cell_id": "CS-R26-C38-F001",
+        "representative_row_index": 31,
+        "est_capacity_mw": 1.39,
+        "zone_label": "Ward Feature Group 19"
+      },
+      {
+        "cluster_id": 20,
+        "node_count": 1,
+        "cell_count": 1,
+        "area_km2": 0.25,
+        "n_components": 1,
+        "geographic_group_id": 8,
+        "means": {
+          "wind_mean_mps": 5.446775250435,
+          "slope_mean_deg": 2.004191963449,
+          "lc_forest_fraction": 0.0,
+          "lc_agriculture_fraction": 1.0,
+          "lc_shrub_grass_bare_fraction": 0.0,
+          "nearest_grid_line_km": 3.1013,
+          "nearest_grid_site_km": 29.5618
+        },
+        "representative_cell_id": "CS-R31-C20-F001",
+        "representative_row_index": 32,
+        "est_capacity_mw": 1.0,
+        "zone_label": "Ward Feature Group 20"
+      }
+    ],
+    "hdbscan": [
+      {
+        "cluster_id": 1,
+        "is_outlier_pool": false,
+        "zone_label": "HDBSCAN REZ 1",
+        "node_count": 18,
+        "cell_count": 18,
+        "area_km2": 2.9775,
+        "est_capacity_mw": 11.91,
+        "n_components": 8,
+        "geographic_group_id": null,
+        "means": {
+          "wind_mean_mps": 5.985773052916964,
+          "slope_mean_deg": 1.2256293022234737,
+          "lc_forest_fraction": 0.0,
+          "lc_agriculture_fraction": 0.9135180520571151,
+          "lc_shrub_grass_bare_fraction": 0.08648194794288497,
+          "nearest_grid_line_km": 10.603816960537365,
+          "nearest_grid_site_km": 14.164838623005874
+        },
+        "representative_cell_id": "CS-R13-C08-F003",
+        "representative_row_index": 13
+      },
+      {
+        "cluster_id": 2,
+        "is_outlier_pool": false,
+        "zone_label": "HDBSCAN REZ 2",
+        "node_count": 9,
+        "cell_count": 9,
+        "area_km2": 1.8099999999999998,
+        "est_capacity_mw": 7.24,
+        "n_components": 5,
+        "geographic_group_id": null,
+        "means": {
+          "wind_mean_mps": 5.639183551567148,
+          "slope_mean_deg": 2.667261200797594,
+          "lc_forest_fraction": 0.0,
+          "lc_agriculture_fraction": 0.8881215469612267,
+          "lc_shrub_grass_bare_fraction": 0.1118784530387735,
+          "nearest_grid_line_km": 14.99748784530387,
+          "nearest_grid_site_km": 15.801873618784532
+        },
+        "representative_cell_id": "CS-R26-C38-F001",
+        "representative_row_index": 31
+      },
+      {
+        "cluster_id": 3,
+        "is_outlier_pool": false,
+        "zone_label": "HDBSCAN REZ 3",
+        "node_count": 4,
+        "cell_count": 4,
+        "area_km2": 1.0225,
+        "est_capacity_mw": 4.09,
+        "n_components": 3,
+        "geographic_group_id": null,
+        "means": {
+          "wind_mean_mps": 5.910442671740692,
+          "slope_mean_deg": 3.313180224218619,
+          "lc_forest_fraction": 0.0,
+          "lc_agriculture_fraction": 0.995110024449829,
+          "lc_shrub_grass_bare_fraction": 0.004889975550171149,
+          "nearest_grid_line_km": 5.05160880195599,
+          "nearest_grid_site_km": 22.70891882640587
+        },
+        "representative_cell_id": "CS-R08-C01-F001",
+        "representative_row_index": 1
+      },
+      {
+        "cluster_id": 0,
+        "is_outlier_pool": true,
+        "zone_label": "Standalone / Outlier Patches (Unclustered)",
+        "node_count": 2,
+        "cell_count": 2,
+        "area_km2": 0.7424999999999999,
+        "est_capacity_mw": 2.97,
+        "n_components": 2,
+        "geographic_group_id": null,
+        "means": {
+          "wind_mean_mps": 6.2175845891138755,
+          "slope_mean_deg": 0.8105162787738992,
+          "lc_forest_fraction": 0.0,
+          "lc_agriculture_fraction": 0.9966329966329832,
+          "lc_shrub_grass_bare_fraction": 0.0033670033670168352,
+          "nearest_grid_line_km": 3.284304377104378,
+          "nearest_grid_site_km": 10.208042424242425
+        },
+        "representative_cell_id": "CS-R00-C01-F001",
+        "representative_row_index": 0
+      }
+    ]
+  },
+  "diagnostics": {
+    "geographic_group_count": 8,
+    "feature_group_count": 20,
+    "hdbscan_rez_count": 3,
+    "hdbscan_outlier_patches": 2,
+    "connected_component_count": 18,
+    "largest_patch_km2": 0.6575,
+    "candidate_area_km2": 6.5525,
+    "est_total_capacity_mw": 26.21
+  },
+  "preprocessing": {
+    "population": "Only status-3 fragments for this technology",
+    "weight": "retained fragment area in km2",
+    "feature_names": [
+      "wind_mean_mps",
+      "slope_mean_deg",
+      "lc_agriculture_fraction",
+      "lc_shrub_grass_bare_fraction",
+      "soil_cli1_dominant_polygon=\"3\"",
+      "soil_cli1_dominant_polygon=\"4\"",
+      "soil_cli1_dominant_polygon=\"5\"",
+      "soil_cli1_dominant_polygon=\"6\"",
+      "soil_cli1_dominant_polygon=\"7\"",
+      "soil_cli1_dominant_polygon=\"O\"",
+      "soil_cli1_dominant_polygon=\"UNKNOWN\"",
+      "nearest_grid_line_km",
+      "nearest_grid_site_km"
+    ],
+    "dimension_count": 13,
+    "families": {
+      "resources": {
+        "status": "retained",
+        "columns": {
+          "wind_mean_mps": {
+            "type": "numeric",
+            "missing_count": 0,
+            "mean": 5.904547223604534,
+            "population_std": 0.33914793909330315,
+            "imputation_median": null,
+            "status": "retained"
+          }
+        },
+        "output_features": [
+          "wind_mean_mps"
+        ],
+        "family_divisor": 1.0,
+        "balanced_area_weighted_total_variance": 1.0
+      },
+      "terrain": {
+        "status": "retained",
+        "columns": {
+          "slope_mean_deg": {
+            "type": "numeric",
+            "missing_count": 0,
+            "mean": 1.9025698797508117,
+            "population_std": 1.2621957495788052,
+            "imputation_median": null,
+            "status": "retained"
+          }
+        },
+        "output_features": [
+          "slope_mean_deg"
+        ],
+        "family_divisor": 0.9999999999999999,
+        "balanced_area_weighted_total_variance": 1.0
+      },
+      "land_cover": {
+        "status": "retained",
+        "columns": {
+          "lc_forest_fraction": {
+            "type": "numeric",
+            "missing_count": 0,
+            "mean": 0.0,
+            "population_std": 0.0,
+            "imputation_median": null,
+            "status": "dropped_constant"
+          },
+          "lc_agriculture_fraction": {
+            "type": "numeric",
+            "missing_count": 0,
+            "mean": 0.9286531858069164,
+            "population_std": 0.11234571597329096,
+            "imputation_median": null,
+            "status": "retained"
+          },
+          "lc_shrub_grass_bare_fraction": {
+            "type": "numeric",
+            "missing_count": 0,
+            "mean": 0.07134681419308356,
+            "population_std": 0.11234571597329096,
+            "imputation_median": null,
+            "status": "retained"
+          }
+        },
+        "output_features": [
+          "lc_agriculture_fraction",
+          "lc_shrub_grass_bare_fraction"
+        ],
+        "family_divisor": 1.4142135623730951,
+        "balanced_area_weighted_total_variance": 1.0
+      },
+      "agriculture": {
+        "status": "retained",
+        "columns": {
+          "soil_cli1_dominant_polygon": {
+            "type": "categorical",
+            "categories": [
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "O",
+              "UNKNOWN"
+            ],
+            "status": "retained",
+            "encoding": "area-centred one-hot; no numeric class order"
+          }
+        },
+        "output_features": [
+          "soil_cli1_dominant_polygon=\"3\"",
+          "soil_cli1_dominant_polygon=\"4\"",
+          "soil_cli1_dominant_polygon=\"5\"",
+          "soil_cli1_dominant_polygon=\"6\"",
+          "soil_cli1_dominant_polygon=\"7\"",
+          "soil_cli1_dominant_polygon=\"O\"",
+          "soil_cli1_dominant_polygon=\"UNKNOWN\""
+        ],
+        "family_divisor": 0.8983025958644427,
+        "balanced_area_weighted_total_variance": 1.0
+      },
+      "grid_geography": {
+        "status": "retained",
+        "columns": {
+          "nearest_grid_line_km": {
+            "type": "numeric",
+            "missing_count": 0,
+            "mean": 10.121661045402515,
+            "population_std": 5.810991482569652,
+            "imputation_median": null,
+            "status": "retained"
+          },
+          "nearest_grid_site_km": {
+            "type": "numeric",
+            "missing_count": 0,
+            "mean": 15.50195181228539,
+            "population_std": 7.213135682597969,
+            "imputation_median": null,
+            "status": "retained"
+          }
+        },
+        "output_features": [
+          "nearest_grid_line_km",
+          "nearest_grid_site_km"
+        ],
+        "family_divisor": 1.4142135623730951,
+        "balanced_area_weighted_total_variance": 1.0
+      }
+    },
+    "coordinates": "Used only in geographic stage; absent from feature distance",
+    "family_influence": "Equal area-weighted total variance per retained family",
+    "raw_values_changed": false
+  },
+  "hdbscan_details": {
+    "status": "fitted",
+    "alpha_attribute_weight": 0.35,
+    "geo_scale_median_km": 93.2183,
+    "attr_scale_median": 2.9404,
+    "min_cluster_size": 3,
+    "min_samples": 2,
+    "patch_count": 18,
+    "rez_count": 3,
+    "outlier_patch_count": 2,
+    "outlier_fragment_count": 2,
+    "outlier_area_km2": 0.7425,
+    "clustered_area_km2": 5.81
+  }
+}

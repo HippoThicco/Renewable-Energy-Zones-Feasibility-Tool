@@ -1,0 +1,4 @@
+wind_zone,wind_municipality,solar_hdbscan_rez,separation_km,wind_area_km2,wind_est_mw,solar_area_km2,solar_est_mw,wind_nearest_grid_site_km,solar_nearest_grid_site_km
+HDBSCAN REZ 1,,HDBSCAN REZ 2,0.0,2.98,11.9,47.67,1668.5,14.16,10.83
+HDBSCAN REZ 2,,HDBSCAN REZ 1,0.0,1.81,7.2,57.2,2001.8,15.8,13.83
+HDBSCAN REZ 3,,HDBSCAN REZ 2,0.0,1.02,4.1,47.67,1668.5,22.71,10.83

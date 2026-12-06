@@ -1,0 +1,15 @@
+{
+  "basemaps_unchanged": 10,
+  "existing_public_layers_unchanged": 24,
+  "ontario_surround_source_unchanged": true,
+  "references_unchanged": true,
+  "no_template_tokens": true,
+  "generated_scripts_parsed": 4,
+  "exact_rebuild_match": true,
+  "embedded_run": "2026-11-25-ontario-siting-02",
+  "embedded_bundle_exact_match": true,
+  "wind_default_and_mutually_selected_solar": true,
+  "source_records": 24,
+  "site_due_diligence_retained": true,
+  "browser_render_verified": false
+}

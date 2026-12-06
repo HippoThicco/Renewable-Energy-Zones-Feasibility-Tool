@@ -1,0 +1,21 @@
+{
+  "run_id": "2026-11-25-ontario-siting-02",
+  "run_sha256": "8ffcfd6e200faf8605dfef958f38130509584202d78c2b32f240e06545f5d457",
+  "resampling": "nearest categorical samples; no continuous interpolation",
+  "profile_encoding": "24-bit RGB integer; alpha zero means outside analysis domain",
+  "tile_count": {
+    "wind": 1919,
+    "solar": 1919
+  },
+  "bounds_wgs84": [
+    -95.31141173080785,
+    40.54707408672858,
+    -69.60208255361461,
+    57.04703094419765
+  ],
+  "files": {
+    "map_bundle.json": "57dbbff21612300b9acb4695f2f805c25a32e3cc614752ee204eda6f024cb0e9",
+    "Ontario Siting Overview.png": "b0924a41cc2fab707205c4620e26e8d455e6fa1fcade9aacae421b65d7955817",
+    "Ontario Siting Results.html": "5de90669879e1ff1b4b12eef6344b3605be58f0532e26d74b55fdaac6e27e514"
+  }
+}
